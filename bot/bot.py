@@ -538,6 +538,15 @@ def main():
                 ip = fetch_json("https://ipinfo.io/json", proxy=True)
                 if ip.get("country") != "PL":
                     ip = fetch_json("https://ipinfo.io/json", proxy=True)
+                if not ip.get("country"):  # tunnel did not come up: connect again one time
+                    log("  no answer through the VPN - reconnect one time")
+                    tun[0].close()
+                    tun[0] = make_tunnel(conf)
+                    ip = fetch_json("https://ipinfo.io/json", proxy=True)
+                if not ip.get("country"):
+                    entry["note"] = VPN_DOWN
+                    log("  VPN did not answer")
+                    continue
                 if ip.get("country") != "PL":
                     entry["note"] = "Adres IP serwera VPN nie jest polski"
                     log("  exit IP is not Polish:", ip.get("country"))

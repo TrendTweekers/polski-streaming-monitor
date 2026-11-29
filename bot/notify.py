@@ -3,13 +3,15 @@
 import json, os, sys, urllib.request, pathlib
 
 ICON = {"ok": "✅", "unstable": "⚠️", "blocked": "❌", "none": "➖"}
-WHY = [("Film nie ruszył w ciągu", "the film did not start in time"), ("Film nie ruszył", "the film did not start"),
-       ("Pierwsza próba nieudana", "first try failed, second try OK"), ("Serwer VPN nie odpowiadał", "the VPN server did not answer"),
+WHY = [("Pierwsza próba nieudana", "first try failed, second try OK"), ("tylko przycisk logowania", "Player showed only a log-in button, no play button"),
+       ("Film nie ruszył w ciągu", "the film did not start in time"), ("Film nie ruszył", "the film did not start"),
+       ("Serwer VPN nie odpowiadał", "the VPN server did not answer"),
        ("blokowaniu reklam", "the service showed an ad-block message"), ("blokadzie regionalnej", "the service showed a region block"),
        ("wykrył VPN", "the service detected the VPN"), ("błąd odtwarzania", "the service showed a player error"),
        ("Film grał", "the film stopped early"), ("Błąd bota", "bot error"),
        ("wymagał logowania", "the service asked for a login (not counted)"), ("płatnego pakietu", "the service asked for a paid plan (not counted)"),
        ("awaria po stronie serwisu", "the service was down (not counted)")]
+NOTE_EN = {"Serwer VPN nie odpowiadał": "the VPN server did not answer", "Adres IP serwera VPN nie jest polski": "the VPN exit IP was not Polish", "Brak konfiguracji VPN": "no VPN config"}
 PLAN = {"plan płatny": "paid", "plan darmowy": "free"}
 
 
@@ -37,6 +39,8 @@ def main():
     lines = [f'📺 <b>Polski Streaming · daily test {run["date"]}</b>']
     for p in run["providers"]:
         if not p.get("tested"):
+            if p.get("note"):  # enabled but not tested today: say why
+                lines.append(f'\n<b>{p["name"]}</b> · not tested today <i>({NOTE_EN.get(p["note"], p["note"])})</i>')
             continue
         rs = p["services"]
         ok = sum(1 for r in rs.values() if r["status"] == "ok")
