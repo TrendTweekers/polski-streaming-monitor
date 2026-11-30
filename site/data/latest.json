@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "started_at": "2026-11-29T06:39:59+01:00",
+ "date": "2026-11-30",
+ "started_at": "2026-11-30T06:40:14+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,40 +16,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T06:40:19+01:00",
+     "tested_at": "2026-11-30T06:40:33+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3657,S01E3657,3568187",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.8,
-     "wait_seconds": 171,
+     "played_seconds": 60.7,
+     "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-11-29/nord-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-11-30/nord-tvpvod.webp"
     },
     "player": {
      "status": "unstable",
      "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-11-29T06:53:57+01:00",
+     "tested_at": "2026-11-30T06:50:27+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.9,
-     "wait_seconds": 25,
+     "played_seconds": 60.8,
+     "wait_seconds": 30,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-11-29/nord-player.webp",
+     "shot": "data/shots/2026-11-30/nord-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T06:55:36+01:00",
-     "url": "https://sport.tvp.pl/96766128/hubert-hurkacz-nominowany-w-plebiscycie-ps-wideo",
+     "tested_at": "2026-11-30T06:52:11+01:00",
+     "url": "https://sport.tvp.pl/96780096/zyciowy-sukces-kamili-zuk-podczas-sprintu-kobiet-na-75-km-w-kontiolahti-stanela-na-podium-wideo",
      "played_seconds": 60.8,
-     "wait_seconds": 55,
+     "wait_seconds": 70,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/nord-tvpsport.webp"
+     "shot": "data/shots/2026-11-30/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -57,27 +56,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:00:00+01:00",
+     "tested_at": "2026-11-30T06:56:57+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-11-29/nord-wppilot.webp"
+     "shot": "data/shots/2026-11-30/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:00:15+01:00",
+     "tested_at": "2026-11-30T06:57:12+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-11-29/nord-polsat.webp"
+     "shot": "data/shots/2026-11-30/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.161.x",
+    "ip": "187.15.162.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 48.1
+   "speed_mbps": 52.1
   },
   {
    "id": "proton",
@@ -89,38 +88,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:00:52+01:00",
+     "tested_at": "2026-11-30T06:57:49+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3657,S01E3657,3568187",
-     "played_seconds": 60.9,
-     "wait_seconds": 106,
+     "played_seconds": 60.8,
+     "wait_seconds": 90,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/proton-tvpvod.webp"
+     "shot": "data/shots/2026-11-30/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:04:09+01:00",
+     "tested_at": "2026-11-30T07:00:50+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
+     "played_seconds": 60.6,
      "wait_seconds": 30,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-11-29/proton-player.webp"
+     "shot": "data/shots/2026-11-30/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:06:08+01:00",
-     "url": "https://sport.tvp.pl/96766128/hubert-hurkacz-nominowany-w-plebiscycie-ps-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 20,
+     "tested_at": "2026-11-30T07:02:49+01:00",
+     "url": "https://sport.tvp.pl/96780096/zyciowy-sukces-kamili-zuk-podczas-sprintu-kobiet-na-75-km-w-kontiolahti-stanela-na-podium-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/proton-tvpsport.webp"
+     "shot": "data/shots/2026-11-30/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -128,18 +127,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:09:17+01:00",
+     "tested_at": "2026-11-30T07:05:39+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-11-29/proton-wppilot.webp"
+     "shot": "data/shots/2026-11-30/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:09:32+01:00",
+     "tested_at": "2026-11-30T07:05:54+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-11-29/proton-polsat.webp"
+     "shot": "data/shots/2026-11-30/proton-polsat.webp"
     }
    },
    "exit": {
@@ -148,7 +147,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 53.9
+   "speed_mbps": 55.0
   },
   {
    "id": "protonfree",
@@ -160,38 +159,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:10:36+01:00",
+     "tested_at": "2026-11-30T07:06:57+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3657,S01E3657,3568187",
-     "played_seconds": 60.7,
-     "wait_seconds": 161,
+     "played_seconds": 60.6,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-11-30/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:14:33+01:00",
+     "tested_at": "2026-11-30T07:08:31+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 45,
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-11-29/protonfree-player.webp"
+     "shot": "data/shots/2026-11-30/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:16:32+01:00",
-     "url": "https://sport.tvp.pl/96766128/hubert-hurkacz-nominowany-w-plebiscycie-ps-wideo",
+     "tested_at": "2026-11-30T07:10:24+01:00",
+     "url": "https://sport.tvp.pl/96776756/kamila-zuk-po-pierwszym-podium-w-karierze-wszystko-dzieje-sie-po-cos-wideo",
      "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-11-30/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -199,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:18:02+01:00",
+     "tested_at": "2026-11-30T07:17:50+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-11-29/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-11-30/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:18:17+01:00",
+     "tested_at": "2026-11-30T07:18:05+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-11-29/protonfree-polsat.webp"
+     "shot": "data/shots/2026-11-30/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -219,7 +218,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 52.7
+   "speed_mbps": 55.4
   },
   {
    "id": "surf",
@@ -235,10 +234,71 @@
    "name": "ExpressVPN",
    "plan": "plan płatny",
    "server": "ExpressVPN Polska",
-   "tested": false,
-   "services": {},
-   "checks": {},
-   "note": "Adres IP serwera VPN nie jest polski"
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-11-30T07:18:48+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3657,S01E3657,3568187",
+     "played_seconds": 60.5,
+     "wait_seconds": 66,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-11-30/expr-tvpvod.webp"
+    },
+    "player": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-11-30T07:21:25+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.5,
+     "wait_seconds": 35,
+     "resolution": "960x540",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-11-30/expr-player.webp"
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-11-30T07:23:33+01:00",
+     "url": "https://sport.tvp.pl/96776756/kamila-zuk-po-pierwszym-podium-w-karierze-wszystko-dzieje-sie-po-cos-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 5,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-11-30/expr-tvpsport.webp"
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-11-30T07:26:17+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-11-30/expr-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-11-30T07:26:32+01:00",
+     "country": "PL",
+     "vpn_flag": true,
+     "shot": "data/shots/2026-11-30/expr-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "188.212.135.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
+   },
+   "speed_mbps": 59.9
   },
   {
    "id": "cybr",
@@ -250,38 +310,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:19:17+01:00",
+     "tested_at": "2026-11-30T07:27:17+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3657,S01E3657,3568187",
-     "played_seconds": 60.8,
-     "wait_seconds": 20,
+     "played_seconds": 60.7,
+     "wait_seconds": 51,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-11-30/cybr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:20:52+01:00",
+     "tested_at": "2026-11-30T07:29:22+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.9,
-     "wait_seconds": 50,
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-11-29/cybr-player.webp"
+     "shot": "data/shots/2026-11-30/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:23:03+01:00",
-     "url": "https://sport.tvp.pl/96764166/kamila-zuk-i-jan-gunka-po-sztafecie-mieszanej-wiem-ze-stac-nas-na-wiecej-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-11-30T07:31:16+01:00",
+     "url": "https://sport.tvp.pl/96776756/kamila-zuk-po-pierwszym-podium-w-karierze-wszystko-dzieje-sie-po-cos-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-11-30/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -289,16 +349,16 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:34:34+01:00",
+     "tested_at": "2026-11-30T07:32:45+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-11-29/cybr-wppilot.webp"
+     "shot": "data/shots/2026-11-30/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "none",
      "reason": "Serwis nie podał lokalizacji",
      "kind": "bot",
-     "tested_at": "2026-11-29T07:35:13+01:00",
-     "shot": "data/shots/2026-11-29/cybr-polsat.webp",
+     "tested_at": "2026-11-30T07:33:25+01:00",
+     "shot": "data/shots/2026-11-30/cybr-polsat.webp",
      "attempts": 2
     }
    },
@@ -308,7 +368,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 68.8
+   "speed_mbps": 70.5
   },
   {
    "id": "pia",
@@ -320,36 +380,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:35:54+01:00",
+     "tested_at": "2026-11-30T07:34:06+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3657,S01E3657,3568187",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.9,
-     "wait_seconds": 55,
+     "played_seconds": 60.6,
+     "wait_seconds": 45,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-11-29/pia-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-11-30/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-11-29T07:40:58+01:00",
+     "tested_at": "2026-11-30T07:37:17+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-11-29/pia-player.webp",
+     "shot": "data/shots/2026-11-30/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-11-29T07:42:11+01:00",
-     "url": "https://sport.tvp.pl/96764166/kamila-zuk-i-jan-gunka-po-sztafecie-mieszanej-wiem-ze-stac-nas-na-wiecej-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 30,
+     "tested_at": "2026-11-30T07:38:31+01:00",
+     "url": "https://sport.tvp.pl/96776756/kamila-zuk-po-pierwszym-podium-w-karierze-wszystko-dzieje-sie-po-cos-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 15,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-11-29/pia-tvpsport.webp"
+     "shot": "data/shots/2026-11-30/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -357,18 +416,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:44:05+01:00",
+     "tested_at": "2026-11-30T07:40:09+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-11-29/pia-wppilot.webp"
+     "shot": "data/shots/2026-11-30/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-11-29T07:44:20+01:00",
+     "tested_at": "2026-11-30T07:40:24+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-11-29/pia-polsat.webp"
+     "shot": "data/shots/2026-11-30/pia-polsat.webp"
     }
    },
    "exit": {
@@ -377,7 +436,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 49.1
+   "speed_mbps": 48.6
   }
  ],
  "services": [
@@ -412,5 +471,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-11-29T07:44:42+01:00"
+ "finished_at": "2026-11-30T07:40:46+01:00"
 }
