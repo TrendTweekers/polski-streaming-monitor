@@ -503,7 +503,7 @@ FACTS = [
 # Ranking: points for published facts only (no test results, no commission). Columns:
 # serwery w Polsce, cena, urządzenia, zwrot, aplikacje TV, płatność w zł
 REFUND = {f[0]: re.match(r"\d+ dni", f[4]).group(0) for f in FACTS}
-POINTS = {"surf": (1, 3, 3, 2, 3, 1), "nord": (3, 2, 2, 2, 3, 1), "proton": (1, 3, 2, 2, 3, 1), "cybr": (1, 3, 1, 3, 3, 0), "expr": (1, 2, 3, 2, 3, 0), "pia": (1, 3, 3, 2, 3, 0)}  # 19.11.2026: Black Friday prices moved both one price step up
+POINTS = {"surf": (1, 3, 3, 2, 3, 1), "nord": (3, 2, 2, 2, 3, 1), "proton": (1, 3, 2, 2, 3, 1), "cybr": (1, 3, 1, 3, 3, 0), "expr": (1, 1, 3, 2, 3, 0), "pia": (1, 3, 3, 2, 3, 0)}  # 19.11.2026: Black Friday prices moved both one price step up; 2.12.2026: expr holiday 2,49 € = 10,93 zł, back to 1
 WEIGHTS = (2, 1, 1, 1, 1, 1)  # servers in Poland count double: the most important fact for Polish TV
 MAXPTS = 19
 
@@ -512,7 +512,7 @@ def wpts(pid):
     return [x * w for x, w in zip(POINTS[pid], WEIGHTS)]
 
 
-RANK = {pid: i + 1 for i, pid in enumerate(["nord", "surf", "proton", "pia", "cybr", "expr"])}  # ties (proton/pia 13, cybr/expr 12): cheaper plan first
+RANK = {pid: i + 1 for i, pid in enumerate(["nord", "surf", "proton", "pia", "cybr", "expr"])}  # ties (proton/pia 13): cheaper plan first
 assert sorted(RANK, key=lambda p: -sum(wpts(p)))[:3] == ["nord", "surf", "proton"]
 EUR = "4,3895 zł (kurs średni NBP z 10.11.2026)"
 
@@ -658,8 +658,8 @@ PROFILE = {
                  terms="242,73 zł za pierwsze 27 miesięcy, plus VAT, jeśli dotyczy.",
                  pros=["Bez limitu urządzeń", "8,99 zł za miesiąc w planie na 27 miesięcy", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Do ceny może dojść VAT"]),
-    "expr": dict(tag="Najwięcej urządzeń z limitem: 14", badge="", price="ok. 10,49 zł", unit="za miesiąc (2,39 €)",
-                 terms="66,92 € za pierwsze 28 miesięcy, potem 79,95 € za rok. Cena z oferty Black Friday, sprawdzona 19.11.2026. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
+    "expr": dict(tag="Najwięcej urządzeń z limitem: 14", badge="", price="ok. 10,93 zł", unit="za miesiąc (2,49 €)",
+                 terms="69,72 € za pierwsze 28 miesięcy, potem 79,95 € za rok. Cena z oferty świątecznej (2–15.12.2026), sprawdzona 2.12.2026. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
                  pros=["Do 14 urządzeń jednocześnie", "Serwer w Warszawie", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Cena tylko w euro", "Zwrot w 30 dni tylko dla nowych klientów"]),
     "pia": dict(tag="Private Internet Access: bez limitu urządzeń", badge="", price="ok. 7,42 zł", unit="za miesiąc (1,69 €)",
@@ -685,7 +685,7 @@ BF = {  # as shown on each provider's Polish pricing page on PRICED: (discount, 
     "proton": ("−75% w planie na 2 lata", "150,96 zł za pierwsze 24 miesiące", "24,99 zł za miesiąc", "209,88 zł co 12 miesięcy"),
     "cybr": ("−83%, 2 lata i 4 miesiące", "55,72 € za pierwsze 28 miesięcy", "11,99 € za miesiąc (plan miesięczny)", "55,72 € za rok"),
     "pia": ("−85%, 3 lata i 4 miesiące", "67,60 € za pierwsze 40 miesięcy", "11,69 € za miesiąc", "67,60 € co 3 lata"),
-    "expr": ("−81%, 2 lata i 4 miesiące", "66,92 € za pierwsze 28 miesięcy", "12,99 € za miesiąc", "79,95 € za rok"),
+    "expr": ("−80%, 2 lata i 4 miesiące", "69,72 € za pierwsze 28 miesięcy", "12,99 € za miesiąc", "79,95 € za rok"),
 }
 
 
@@ -2066,6 +2066,7 @@ PAGES["/jak-testujemy"] = ("Jak testujemy VPN z polskimi serwisami | Polski Stre
 
 <h2>Dziennik zmian</h2>
 <ul>
+  <li><b>2.12.2026:</b> ExpressVPN ma nową cenę z oferty świątecznej: 2,49 € (ok. 10,93 zł) za miesiąc. To powyżej 10,50 zł, więc ma o jeden punkt mniej za cenę (11 punktów). Kolejność w rankingu się nie zmieniła.</li>
   <li><b>19.11.2026:</b> nowe ceny Black Friday. CyberGhost (1,99 €) i ExpressVPN (2,39 €) dostały po jednym punkcie więcej za cenę i mają teraz równo po 12 punktów. Przy równej liczbie punktów wyżej jest tańszy plan. Kolejność w rankingu się nie zmieniła.</li>
   <li><b>20.11.2026:</b> do rankingu i codziennego testu dochodzi PIA (Private Internet Access, konto testowe od dostawcy). Ma 12 punktów, tyle co CyberGhost i ExpressVPN, i jest przed nimi, bo ma tańszy plan. Dopisaliśmy regułę: 2 punkty za aplikacje na dwie z trzech platform telewizyjnych.</li>
   <li><b>27.11.2026:</b> PIA ma aplikację na Fire TV w Amazon Appstore. Wcześniej jej nie znaleźliśmy. PIA dostaje 3 punkty za aplikacje na telewizor i ma teraz 13 punktów, tyle co Proton VPN. Proton VPN jest wyżej, bo ma tańszy plan. Kolejność w rankingu się nie zmieniła.</li>
