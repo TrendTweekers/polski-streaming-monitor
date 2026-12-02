@@ -35,7 +35,7 @@
       "id": "surf",
       "name": "Surfshark",
       "secret_env": "SURFSHARK_PL_WG",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "expr",
