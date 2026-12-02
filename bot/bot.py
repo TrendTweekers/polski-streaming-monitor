@@ -441,6 +441,13 @@ def check_service(browser, svc, shot_path):
             body = page.evaluate("()=>document.body.innerText.slice(0,20000)")
         except Exception:
             pass
+        if svc["check"] == "pbg" and "groups" not in seen:
+            # Since 2.12.2026 the session token is in the cookie client-context-token (no longer in /rpc/system/)
+            for c in ctx.cookies():
+                if c["name"] == "client-context-token":
+                    g = jwt_groups(json.dumps({"result": c["value"]}))
+                    if g:
+                        seen["groups"] = g
         if svc["check"] == "wppilot":
             loc = seen.get("loc")
             if re.search(r"nie możesz oglądać poza", body, re.I) or (loc and loc.get("iso_code") != "PL"):
