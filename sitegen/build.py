@@ -21,7 +21,7 @@ PUBLISHED = "2026-11-10"
 MODIFIED = "2026-11-10"
 INDEXABLE = True  # set True when the owner opens the site to search engines
 # Pages kept out of search until they have enough substance of their own.
-NOINDEX = {"/polsat-box-go-za-granica", "/wyniki-testow", "/prywatnosc", "/odznaka"}
+NOINDEX = {"/wyniki-testow", "/prywatnosc", "/odznaka"}
 _latest = SITE / "data" / "latest.json"
 RUN = json.loads(_latest.read_text()) if _latest.exists() else {"providers": [], "services": []}
 SVON = [x for x in RUN.get("services", []) if x.get("enabled")]
@@ -1819,31 +1819,74 @@ PAGES["/polska-telewizja-w-uk"] = ("Polska telewizja w UK: co działa po brexici
            ("Czy VPN jest legalny w UK?", "Tak. Regulamin serwisu streamingowego może jednak zabraniać omijania blokad regionalnych.")]),
     "article", [("/", "Polska telewizja za granicą"), ("/polska-telewizja-w-uk", "Polska telewizja w UK")])
 
-PAGES["/polsat-box-go-za-granica"] = ("Jak oglądać Polsat Box Go za granicą | Polski Streaming",
-    "Polsat Box Go za granicą: co działa w UE, pakiet Polonia i dlaczego jeszcze nie testujemy tego serwisu.",
-    band('<a href="/">Polska telewizja za granicą</a> / Polsat Box Go', "Jak oglądać Polsat Box Go za granicą",
-         "Polsat Box Go wymaga konta, a większość treści jest płatna. Tego serwisu jeszcze nie testujemy, więc na tej stronie są tylko sprawdzone fakty i źródła.",
-         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>{UPDATED}</b></span></div>', image="livingroom")
+_pbg = SITE / "data" / "polsat_checks.json"
+PBG = json.loads(_pbg.read_text()) if _pbg.exists() else {"days": {}}
+if RUN.get("date"):  # add today's access check from the daily run (kept in the file, so history grows)
+    _today = {p["id"]: {"s": c["status"], "vpn": bool(c.get("vpn_flag")), "c": c.get("country")}
+              for p in RUN.get("providers", []) for c in [(p.get("checks") or {}).get("polsat") or {}] if c.get("status") in ("ok", "blocked")}
+    if _today:
+        PBG["days"][RUN["date"]] = _today
+        _pbg.write_text(json.dumps({"days": dict(sorted(PBG["days"].items()))}, ensure_ascii=False, indent=0))
+PBG_NAMES = [("nord", "NordVPN"), ("surf", "Surfshark"), ("proton", "Proton VPN"), ("protonfree", "Proton VPN (darmowy)"),
+             ("pia", "PIA"), ("cybr", "CyberGhost"), ("expr", "ExpressVPN")]
+
+
+def pbg_table():
+    days = sorted(PBG["days"])
+    if not days:
+        return ""
+    rows = ""
+    for pid, nm in PBG_NAMES:
+        rs = [PBG["days"][d][pid] for d in days if pid in PBG["days"][d]]
+        if not rs:
+            continue
+        last_d = max(d for d in days if pid in PBG["days"][d])
+        last = PBG["days"][last_d][pid]
+        now = "Zagraniczny" if last["s"] == "blocked" else ("Polski, oznaczony jako VPN" if last["vpn"] else "Polski, bez oznaczenia VPN")
+        pl = sum(1 for r in rs if r["s"] == "ok")
+        fl = sum(1 for r in rs if r["s"] == "ok" and r["vpn"])
+        rows += (f"<tr><td><b>{nm}</b></td><td>{pl} z {len(rs)}</td><td>{fl} z {len(rs)}</td>"
+                 f"<td>{now} <small class=\"muted\">({last_d[8:10]}.{last_d[5:7]})</small></td></tr>")
+    return f'''<div class="scrollx keep"><table class="mini3"><thead><tr><th>VPN</th><th>Polski adres</th><th>Oznaczony jako VPN</th><th>Ostatni test</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="muted small">Liczby to dni testu. „Polski adres”: Polsat Box Go uznał adres z VPN za polski. „Oznaczony jako VPN”: w danych sesji Polsat zapisał, że to adres VPN. Surfshark i CyberGhost nie mają jeszcze wyniku: Surfshark testujemy od 3.12.2026.</p>'''
+
+
+def pbg_summary():
+    days = sorted(PBG["days"])
+    if not days:
+        return ""
+    n = len(days)
+    pl = sum(1 for d in days for r in PBG["days"][d].values() if r["s"] == "ok")
+    tot = sum(len(PBG["days"][d]) for d in days)
+    fl = sum(1 for d in days for r in PBG["days"][d].values() if r["s"] == "ok" and r["vpn"])
+    return f"{n} dni testów ({days[0][8:10]}.{days[0][5:7]}–{days[-1][8:10]}.{days[-1][5:7]}): {pl} z {tot} sprawdzeń dało polski adres, w {fl} z nich Polsat oznaczył adres jako VPN."
+
+
+PAGES["/polsat-box-go-za-granica"] = ("Polsat Box Go za granicą: test VPN każdego dnia | Polski Streaming",
+    "Polsat Box Go przez VPN: codzienny test, czy serwis uznaje adres z VPN za polski i czy oznacza go jako VPN. Wyniki dla NordVPN, Surfshark, Proton VPN, PIA i ExpressVPN.",
+    band('<a href="/">Polska telewizja za granicą</a> / Polsat Box Go', "Polsat Box Go za granicą: test VPN",
+         "Codziennie sprawdzamy, czy Polsat Box Go uznaje adres z każdego VPN za polski. Mamy płatny pakiet Polsat Lovers i niedługo dodamy test odtwarzania filmu.",
+         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>2 grudnia 2026</b></span></div>', image="livingroom")
     + prose(f"""
-<p class="note"><b>Nie testujemy jeszcze Polsat Box Go.</b> Do testu potrzebny jest płatny pakiet. Nie publikujemy wyników, których sami nie zmierzyliśmy. Gdy zaczniemy testy, wynik pojawi się na tej stronie.</p>
+<h2>Wynik testu</h2>
+<p><b>{pbg_summary()}</b></p>
+{pbg_table()}
 
-<h2>Co sprawdziliśmy sami ({CHECKED})</h2>
-<ul>
-  <li>Adres polsatgo.pl przekierowuje teraz do polsatboxgo.pl. Osobnego darmowego serwisu Polsat Go już tam nie ma.</li>
-  <li>Próba odtworzenia serialu „Świat według Kiepskich” bez konta kończy się przekierowaniem na stronę logowania.</li>
-</ul>
+<h2>Co dokładnie testujemy</h2>
+<p>Bot łączy się z serwerem VPN w Polsce i otwiera polsatboxgo.pl. Polsat zapisuje w danych sesji, z jakiego kraju jest adres i czy uważa go za adres VPN. Bot odczytuje te dwie informacje. To pierwszy warunek oglądania: gdy Polsat uzna adres za zagraniczny, film nie ruszy.</p>
+<p>To jeszcze nie jest test odtwarzania. 2.12.2026 kupiliśmy pakiet Polsat Lovers (20 zł za 30 dni). Logowanie bota zatrzymała ochrona przed botami (reCAPTCHA), więc konto zalogujemy ręcznie. Wtedy bot zacznie codziennie włączać film, tak jak w <a href="/tvp-vod-za-granica">TVP VOD</a> i <a href="/player-za-granica">Playerze</a>, a wynik pojawi się na tej stronie.</p>
+<p>Bez VPN, z serwera w USA (19.11.2026), Polsat Box Go uznał adres za zagraniczny.</p>
 
-<h2>Sposoby</h2>
-<h3>1. Wyjazd w Unii Europejskiej</h3>
-<p>Płatny pakiet działa podczas czasowego pobytu w innym kraju UE na mocy rozporządzenia 2017/1128. Kluczowe jest słowo „czasowo”: chodzi o wyjazd, a nie o stałe mieszkanie za granicą. Zasada nie obejmuje Wielkiej Brytanii ani USA.</p>
-<h3>2. Pakiet dla widzów za granicą</h3>
-<p>Według serwisów <a href="https://bezprawnik.pl/jak-ogladac-tv-za-granica/" target="_blank" rel="noopener">Bezprawnik</a> i <a href="https://android.com.pl/sponsorowany/436490-polsat-box-go-co-wybrac-roznice-grupa-plus/" target="_blank" rel="noopener">Android.com.pl</a> Polsat Box Go ma pakiet „Polonia” dla osób przebywających poza Polską. Nie potwierdziliśmy tego w oficjalnym cenniku. Aktualną ofertę sprawdź na <a href="https://polsatboxgo.pl/pakiety" target="_blank" rel="noopener">polsatboxgo.pl/pakiety</a>.</p>
-<h3>3. VPN z serwerem w Polsce</h3>
+<h2>Inne sposoby</h2>
+<h3>Wyjazd w Unii Europejskiej</h3>
+<p>Płatny pakiet działa podczas czasowego pobytu w innym kraju UE na mocy rozporządzenia 2017/1128. Chodzi o wyjazd, a nie o stałe mieszkanie za granicą. Zasada nie obejmuje Wielkiej Brytanii ani USA.</p>
+<h3>Pakiet dla widzów za granicą</h3>
+<p>Polsat Box Go ma osobny pakiet dla osób mieszkających poza Polską, z mniejszą liczbą kanałów niż pakiety w Polsce. Aktualną ofertę sprawdź na <a href="https://polsatboxgo.pl/pakiety" target="_blank" rel="noopener">polsatboxgo.pl/pakiety</a>.</p>
+<h3>VPN z serwerem w Polsce</h3>
 <!--flow:polsat-->
-<p>Inne serwisy opisują VPN jako sposób na Polsat Box Go. My tego nie sprawdziliśmy, więc nie podajemy, który VPN działa. Wyniki mamy dla <a href="/tvp-vod-za-granica">TVP VOD</a> i <a href="/player-za-granica">Playera</a>.</p>
 <p><a class="btn" href="/porownanie-vpn">Zobacz ranking VPN z serwerem w Polsce</a></p>
-""", "prosec", brief([("Konto", "Wymagane"), ("Darmowe treści bez konta", "Nie znaleźliśmy"), ("W Unii Europejskiej", "Działa na czasowym wyjeździe"), ("Nasz test", "Jeszcze nie testujemy")],
-                     [("/tvp-vod-za-granica", "TVP VOD za granicą"), ("/player-za-granica", "Player za granicą"), ("/porownanie-vpn", "Porównanie VPN")])),
+""", "prosec", brief([("Konto", "Wymagane"), ("Nasz pakiet", "Polsat Lovers, 20 zł"), ("Test dostępu", "Codziennie"), ("Test odtwarzania", "Wkrótce")],
+                     [("/wyniki-testow", "Wszystkie wyniki"), ("/tvp-vod-za-granica", "TVP VOD za granicą"), ("/porownanie-vpn", "Porównanie VPN")])),
     "article", [("/", "Polska telewizja za granicą"), ("/polsat-box-go-za-granica", "Polsat Box Go")])
 
 PAGES["/promocje-vpn"] = ("Promocje VPN na Black Friday 2026: ceny sprawdzone " + PRICED + " | Polski Streaming",

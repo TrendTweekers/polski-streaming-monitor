@@ -1,0 +1,325 @@
+{
+"days": {
+"2026-11-19": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-20": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-21": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-22": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-23": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-24": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-25": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-26": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-27": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-28": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-29": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-11-30": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+},
+"2026-12-01": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
+}
+}
+}
