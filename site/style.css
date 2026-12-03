@@ -362,6 +362,7 @@ footer a{color:var(--navy-muted)}
   .mcols li{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 
+.pic{margin:20px 0 24px}.pic img{display:block;width:100%;height:auto;border-radius:10px}.pic figcaption{font-size:12px;color:var(--muted);margin-top:6px}
 /* today box on /wyniki-testow */
 .tdy{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:22px 24px}
 .tbig{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:6px}

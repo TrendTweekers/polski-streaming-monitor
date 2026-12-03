@@ -1962,10 +1962,12 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
 <tr><td><b>Puchar Świata za granicą</b></td><td>Eurosport 1, wybrane konkursy w TVN</td><td>Player, HBO Max</td></tr>
 <tr><td><b>Turniej Czterech Skoczni</b></td><td>Eurosport 1, TVN</td><td>Player, HBO Max</td></tr>
 </tbody></table></div>
+<figure class="pic"><img src="/img/skoki-gory.webp" width="1206" height="335" loading="lazy" alt="Skoczek narciarski w locie nad skocznią w Alpach"><figcaption>Ilustracja. To nie jest zdjęcie z zawodów.</figcaption></figure>
 <p>Przykład z 2026 roku: w Ruce konkurs był w TVN, Eurosporcie 1, HBO Max i Playerze, a kwalifikacje tylko w Eurosporcie 1, HBO Max i Playerze. TVP ma prawa do konkursów w Polsce do sezonu 2029/2030.</p>
 <p class="muted small">Źródła: <a href="https://eurosport.tvn24.pl/skoki-narciarskie/ruka/2026/skoki-narciarskie-ruka-2026.-o-ktorej-godzinie-dzisiaj-konkurs-pucharu-swiata-i-gdzie-ogladac_sto23359821/story.shtml" target="_blank" rel="nofollow noopener">Eurosport, Ruka 2026</a>, <a href="https://www.press.pl/tresc/89785,tvp-przedluzyla-prawa-do-krajowych-zawodow-pS-w-skokach-narciarskich-do-sezonu-2029-2030" target="_blank" rel="nofollow noopener">press.pl o prawach TVP</a>, <a href="https://sport.tvp.pl/96775324/skoki-narciarskie-w-wisle-2026-terminarz-zawodow-ps-4-6-grudnia-o-ktorej-kwalifikacje-i-konkursy-gdzie-transmisja-daty-godziny" target="_blank" rel="nofollow noopener">TVP Sport o Wiśle 2026</a>. Sprawdzone 3.12.2026.</p>
 
 <h2>Najbliższe konkursy</h2>
+<figure class="pic"><img src="/img/skoki-kibice.webp" width="600" height="334" loading="lazy" alt="Kibice z biało-czerwonymi flagami pod skocznią podczas konkursu Pucharu Świata"><figcaption>Ilustracja. To nie jest zdjęcie z zawodów.</figcaption></figure>
 <ul>
   <li><b>Wisła, 4–6 grudnia:</b> kobiety w piątek i sobotę, mężczyźni w sobotę i niedzielę. TVP.</li>
   <li><b>Titisee-Neustadt, 11–13 grudnia</b> i <b>Engelberg, 19–20 grudnia:</b> Eurosport, Player, HBO Max.</li>
@@ -1985,6 +1987,7 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
 <p class="muted small">Źródła: <a href="https://pomoc.player.pl/" target="_blank" rel="nofollow noopener">Centrum Pomocy Playera</a>, <a href="https://www.hbomax.com/pl/pl" target="_blank" rel="nofollow noopener">hbomax.com/pl</a>, sprawdzone 3.12.2026. <a href="/player-za-granica">Player International opisujemy na stronie o Playerze</a>.</p>
 
 <h2>Oglądasz z zagranicy: 3 sytuacje</h2>
+<figure class="pic"><img src="/img/skoki-laptop.webp" width="600" height="334" loading="lazy" alt="Oglądanie transmisji skoków narciarskich na laptopie w domu za granicą"><figcaption>Ilustracja. To nie jest zdjęcie z zawodów.</figcaption></figure>
 <h3>1. Krótki wyjazd w Unii Europejskiej</h3>
 <p>Pakiet kupiony w Polsce działa też w innych krajach. Player pisze: pakiety zakupione w Polsce „dają Ci również możliwość oglądania ulubionych treści podczas wakacji i wyjazdów w całej Unii Europejskiej, a także w Norwegii, Islandii i Lichtensteinie”. Nie dotyczy to TVP Sport, bo tam nie ma pakietu.</p>
 <h3>2. Mieszkasz za granicą</h3>
@@ -2298,6 +2301,7 @@ PAGES["/prywatnosc"] = ("Prywatność | Polski Streaming",
     "page", [("/", "Polska telewizja za granicą"), ("/prywatnosc", "Prywatność")])
 
 EXTRA_CSS = """
+.pic{margin:20px 0 24px}.pic img{display:block;width:100%;height:auto;border-radius:10px}.pic figcaption{font-size:12px;color:var(--muted);margin-top:6px}
 /* today box on /wyniki-testow */
 .tdy{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:22px 24px}
 .tbig{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:6px}
