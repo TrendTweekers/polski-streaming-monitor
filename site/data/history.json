@@ -548,17 +548,17 @@
     "tvpsport": "ok"
    },
    "proton": {
-    "tvpvod": "okr",
-    "player": "blocked",
-    "tvpsport": "ok"
-   },
-   "protonfree": {
-    "tvpvod": "okr",
+    "tvpvod": "ok",
     "player": "ok",
     "tvpsport": "ok"
    },
+   "protonfree": {
+    "tvpvod": "ok",
+    "player": "unstable",
+    "tvpsport": "ok"
+   },
    "surf": {
-    "tvpvod": "okr",
+    "tvpvod": "ok",
     "player": "ok",
     "tvpsport": "ok"
    },
@@ -568,8 +568,8 @@
     "tvpsport": "okr"
    },
    "cybr": {
-    "tvpvod": "okr",
-    "player": "blocked",
+    "tvpvod": "ok",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "pia": {
