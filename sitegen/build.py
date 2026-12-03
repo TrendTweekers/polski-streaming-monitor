@@ -1950,7 +1950,9 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
     "Skoki narciarskie za granicą w sezonie 2026/27: Wisła i Zakopane w TVP, Turniej Czterech Skoczni w TVN, Eurosporcie i Playerze. Ceny i codzienny test VPN.",
     band('<a href="/">Polska telewizja za granicą</a> / Skoki narciarskie', "Skoki narciarskie za granicą: gdzie oglądać",
          "Konkursy w Polsce pokazuje TVP, a zagraniczne Eurosport, TVN, Player i HBO Max. Codziennie testujemy TVP Sport i Player przez VPN z serwerem w Polsce.",
-         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>3 grudnia 2026</b></span><span>Ostatni test: <b id="last">{LAST}</b></span></div>', image="livingroom")
+         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>3 grudnia 2026</b></span><span>Ostatni test: <b id="last">{LAST}</b></span></div>',
+         figure='<div><img class="hero" src="/img/skoki-hero.webp" srcset="/img/skoki-hero-sm.webp 887w, /img/skoki-hero.webp 1672w" sizes="(max-width:820px) 100vw, 640px" width="1672" height="836" '
+                'alt="Skoki narciarskie: skoczek w locie podczas wieczornego konkursu Pucharu Świata"><div class="credit">Ilustracja. To nie jest zdjęcie z zawodów.</div></div>')
     + prose("""
 <p class="answer"><b>Krótka odpowiedź.</b> Wisłę (4–6 grudnia) i Zakopane (16–17 stycznia) obejrzysz za darmo w TVP Sport i na sport.tvp.pl, ale tylko z polskim adresem IP. Turniej Czterech Skoczni i inne konkursy za granicą pokazują Eurosport 1, TVN, Player i HBO Max. Z zagranicy masz trzy drogi: pakiet kupiony w Polsce na krótki wyjazd w UE, Player International albo VPN z serwerem w Polsce.</p>
 
