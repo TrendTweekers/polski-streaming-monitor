@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "started_at": "2026-12-02T00:15:51+01:00",
+ "date": "2026-12-03",
+ "started_at": "2026-12-03T03:27:53+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:16:06+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3659,S01E3659,3583060",
-     "played_seconds": 61.0,
-     "wait_seconds": 181,
+     "tested_at": "2026-12-03T03:28:10+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.8,
+     "wait_seconds": 186,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-03/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:20:21+01:00",
+     "tested_at": "2026-12-03T03:32:30+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
+     "played_seconds": 60.7,
      "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-02/nord-player.webp"
+     "shot": "data/shots/2026-12-03/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:22:14+01:00",
-     "url": "https://sport.tvp.pl/96817947/wilfredo-leon-nominowany-w-plebiscycie-ps-wideo",
-     "played_seconds": 60.9,
+     "tested_at": "2026-12-03T03:34:23+01:00",
+     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-03/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,17 +55,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-02T00:26:40+01:00",
+     "tested_at": "2026-12-03T03:38:55+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-02/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-03/nord-wppilot.webp"
     },
     "polsat": {
-     "status": "none",
-     "reason": "Serwis nie podał lokalizacji",
-     "kind": "bot",
-     "tested_at": "2026-12-02T00:27:17+01:00",
-     "shot": "data/shots/2026-12-02/nord-polsat.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T03:39:09+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/nord-polsat.webp"
     }
    },
    "exit": {
@@ -74,7 +75,7 @@
     "country": "PL",
     "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 68.8
+   "speed_mbps": 51.7
   },
   {
    "id": "proton",
@@ -84,40 +85,38 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-02T00:27:51+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3659,S01E3659,3583060",
-     "played_seconds": 60.9,
-     "wait_seconds": 90,
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-03T03:42:48+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.8,
+     "wait_seconds": 106,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-03/proton-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-02T00:30:52+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-03T03:51:34+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 25,
-     "resolution": "960x540",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-02/proton-player.webp"
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-03/proton-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:32:45+01:00",
-     "url": "https://sport.tvp.pl/96817947/wilfredo-leon-nominowany-w-plebiscycie-ps-wideo",
+     "tested_at": "2026-12-03T03:57:21+01:00",
+     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
      "played_seconds": 60.7,
-     "wait_seconds": 5,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-03/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -125,17 +124,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-02T00:35:41+01:00",
+     "tested_at": "2026-12-03T03:59:11+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-02/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-03/proton-wppilot.webp"
     },
     "polsat": {
-     "status": "none",
-     "reason": "Serwis nie podał lokalizacji",
-     "kind": "bot",
-     "tested_at": "2026-12-02T00:36:44+01:00",
-     "shot": "data/shots/2026-12-02/proton-polsat.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T03:59:26+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/proton-polsat.webp"
     }
    },
    "exit": {
@@ -144,7 +144,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 70.1
+   "speed_mbps": 51.8
   },
   {
    "id": "protonfree",
@@ -156,38 +156,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:37:44+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3659,S01E3659,3583060",
-     "played_seconds": 61.0,
-     "wait_seconds": 101,
+     "tested_at": "2026-12-03T04:00:03+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.9,
+     "wait_seconds": 115,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-02/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-03/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:40:38+01:00",
+     "tested_at": "2026-12-03T04:05:54+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 46,
+     "played_seconds": 60.6,
+     "wait_seconds": 45,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-02/protonfree-player.webp"
+     "shot": "data/shots/2026-12-03/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T00:42:37+01:00",
-     "url": "https://sport.tvp.pl/96816314/paulina-dudek-wierzy-w-awans-polek-na-mundial-nie-mamy-nic-do-stracenia-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-03T04:07:53+01:00",
+     "url": "https://sport.tvp.pl/96839014/jakub-bielecki-chce-pokazac-ze-dalej-potrafie-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-03/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -195,17 +196,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-02T00:54:25+01:00",
+     "tested_at": "2026-12-03T04:23:57+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-02/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-03/protonfree-wppilot.webp"
     },
     "polsat": {
-     "status": "none",
-     "reason": "Serwis nie podał lokalizacji",
-     "kind": "bot",
-     "tested_at": "2026-12-02T00:55:01+01:00",
-     "shot": "data/shots/2026-12-02/protonfree-polsat.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T04:24:12+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -214,26 +216,151 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 70.8
+   "speed_mbps": 52.4
   },
   {
    "id": "surf",
    "name": "Surfshark",
    "plan": null,
    "server": null,
-   "tested": false,
-   "services": {},
-   "checks": {}
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-03T04:24:49+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.8,
+     "wait_seconds": 191,
+     "resolution": "1920x1080",
+     "drm": false,
+     "shot": "data/shots/2026-12-03/surf-tvpvod.webp"
+    },
+    "player": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-03T04:33:23+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-03/surf-player.webp"
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-03T04:35:18+01:00",
+     "url": "https://sport.tvp.pl/96839014/jakub-bielecki-chce-pokazac-ze-dalej-potrafie-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 55,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-03/surf-tvpsport.webp"
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T04:37:37+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-03/surf-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T04:37:52+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/surf-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "45.134.212.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS212238 Datacamp Limited"
+   },
+   "speed_mbps": 47.9
   },
   {
    "id": "expr",
    "name": "ExpressVPN",
    "plan": "plan płatny",
    "server": "ExpressVPN Polska",
-   "tested": false,
-   "services": {},
-   "checks": {},
-   "note": "Serwer VPN nie odpowiadał"
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-03T04:38:34+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.8,
+     "wait_seconds": 61,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-03/expr-tvpvod.webp"
+    },
+    "player": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-03T04:40:51+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.7,
+     "wait_seconds": 55,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-03/expr-player.webp"
+    },
+    "tvpsport": {
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-03T05:09:12+01:00",
+     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 5,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-03/expr-tvpsport.webp",
+     "attempts": 2
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T05:12:58+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-03/expr-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T05:13:14+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/expr-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "188.212.135.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
+   },
+   "speed_mbps": 63.1
   },
   {
    "id": "cybr",
@@ -243,41 +370,38 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-02T00:55:50+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3659,S01E3659,3583060",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 61.0,
-     "wait_seconds": 101,
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-03T05:16:57+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.8,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-02/cybr-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-03/cybr-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-02T01:01:32+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-03T05:24:48+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.9,
-     "wait_seconds": 40,
-     "resolution": "640x360",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-02/cybr-player.webp"
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-03/cybr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T01:03:26+01:00",
-     "url": "https://sport.tvp.pl/96816314/paulina-dudek-wierzy-w-awans-polek-na-mundial-nie-mamy-nic-do-stracenia-wideo",
-     "played_seconds": 60.8,
+     "tested_at": "2026-12-03T05:30:35+01:00",
+     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-03/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -285,17 +409,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-02T01:05:10+01:00",
+     "tested_at": "2026-12-03T05:32:20+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-02/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-03/cybr-wppilot.webp"
     },
     "polsat": {
-     "status": "none",
-     "reason": "Serwis nie podał lokalizacji",
-     "kind": "bot",
-     "tested_at": "2026-12-02T01:05:48+01:00",
-     "shot": "data/shots/2026-12-02/cybr-polsat.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T05:32:35+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -304,7 +429,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 87.9
+   "speed_mbps": 67.7
   },
   {
    "id": "pia",
@@ -316,35 +441,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T01:06:26+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3659,S01E3659,3583060",
-     "played_seconds": 60.8,
+     "tested_at": "2026-12-03T05:33:16+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.7,
      "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-03/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-02T01:09:01+01:00",
+     "tested_at": "2026-12-03T05:35:52+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-02/pia-player.webp",
+     "shot": "data/shots/2026-12-03/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-02T01:10:13+01:00",
-     "url": "https://sport.tvp.pl/96816314/paulina-dudek-wierzy-w-awans-polek-na-mundial-nie-mamy-nic-do-stracenia-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-03T05:37:05+01:00",
+     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 30,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-02/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-03/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -352,17 +477,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-02T01:12:06+01:00",
+     "tested_at": "2026-12-03T05:38:59+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-02/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-03/pia-wppilot.webp"
     },
     "polsat": {
-     "status": "none",
-     "reason": "Serwis nie podał lokalizacji",
-     "kind": "bot",
-     "tested_at": "2026-12-02T01:12:43+01:00",
-     "shot": "data/shots/2026-12-02/pia-polsat.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-03T05:39:14+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-03/pia-polsat.webp"
     }
    },
    "exit": {
@@ -371,7 +497,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 62.7
+   "speed_mbps": 48.6
   }
  ],
  "services": [
@@ -406,5 +532,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-02T01:13:04+01:00"
+ "finished_at": "2026-12-03T05:39:36+01:00"
 }
