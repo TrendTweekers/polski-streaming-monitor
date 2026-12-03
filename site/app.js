@@ -172,13 +172,13 @@
 
 (function(){
   var q=document.getElementById('quiz');if(!q)return;
-  var P={proton:['Proton VPN','/logos/proton.svg','https://protonvpn.com'],nord:['NordVPN','/logos/nord.svg','https://nordvpn.com'],surf:['Surfshark','/logos/surf.svg','https://surfshark.com'],expr:['ExpressVPN','/logos/expr.svg','https://www.expressvpn.com'],cybr:['CyberGhost','/logos/cyberghost-icon.png','https://www.cyberghostvpn.com']};
+  var P={proton:['Proton VPN','/logos/proton.svg','https://protonvpn.com'],nord:['NordVPN','/logos/nord.svg','https://nordvpn.com'],surf:['Surfshark','/logos/surf.svg','https://surfshark.com'],expr:['ExpressVPN','/logos/expr.svg','https://www.expressvpn.com'],cybr:['CyberGhost','/logos/cyberghost-icon.png','https://www.cyberghostvpn.com'],pia:['PIA','/logos/pia.svg','https://www.privateinternetaccess.com']};
   var a={},order=['pay','dev','prio'];
   function step(n){return q.querySelector('[data-q="'+n+'"]')}
   function pick(){
     if(a.pay==='free')return ['proton','Jedyny w zestawieniu z darmowym serwerem w Polsce. Plan darmowy działa na jednym urządzeniu, a kraj trzeba ustawić ręcznie.','/darmowy-vpn-polska-telewizja','Jak ustawić darmowy serwer'];
-    if(a.dev==='many')return ['surf','Jedyny w zestawieniu bez limitu urządzeń. ExpressVPN pozwala na 14.'];
-    if(a.prio==='price')return ['proton','Najniższa cena w zestawieniu: 6,29 zł za miesiąc w planie na 2 lata.'];
+    if(a.dev==='many')return ['surf','Bez limitu urządzeń, z płatnością w złotych. PIA też nie ma limitu, ExpressVPN pozwala na 14.'];
+    if(a.prio==='price')return ['pia','Najniższa cena w zestawieniu: 1,39 € (ok. 6,10 zł) za miesiąc w planie na 3 lata i 4 miesiące. Uwaga: w naszym codziennym teście Player z PIA nie działa.'];
     if(a.prio==='pl')return ['nord','Podaje 61 serwerów w Polsce, najwięcej w zestawieniu. Gdy jeden jest zablokowany, łatwiej zmienić na inny.'];
     return ['cybr','Daje 45 dni na zwrot pieniędzy, najdłużej w zestawieniu. Masz czas, żeby sprawdzić go ze swoim serwisem.'];
   }

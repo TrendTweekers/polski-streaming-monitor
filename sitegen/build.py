@@ -16,7 +16,7 @@ SITE = HERE.parent / "site"
 DOMAIN = "https://polskistreaming.pl"
 UPDATED = "10 listopada 2026"
 CHECKED = "16.11.2026"
-PRICED = "19.11.2026"  # prices and Black Friday offers read from the provider pages (out/bf.py)
+PRICED = "3.12.2026"  # prices and Black Friday offers read from the provider pages (out/bf.py)
 PUBLISHED = "2026-11-10"
 MODIFIED = "2026-11-10"
 PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-02"}  # pages changed after MODIFIED
@@ -504,7 +504,7 @@ FACTS = [
 # Ranking: points for published facts only (no test results, no commission). Columns:
 # serwery w Polsce, cena, urządzenia, zwrot, aplikacje TV, płatność w zł
 REFUND = {f[0]: re.match(r"\d+ dni", f[4]).group(0) for f in FACTS}
-POINTS = {"surf": (1, 3, 3, 2, 3, 1), "nord": (3, 2, 2, 2, 3, 1), "proton": (1, 3, 2, 2, 3, 1), "cybr": (1, 3, 1, 3, 3, 0), "expr": (1, 1, 3, 2, 3, 0), "pia": (1, 3, 3, 2, 3, 0)}  # 19.11.2026: Black Friday prices moved both one price step up; 2.12.2026: expr holiday 2,49 € = 10,93 zł, back to 1
+POINTS = {"surf": (1, 2, 3, 2, 3, 1), "nord": (3, 2, 2, 2, 3, 1), "proton": (1, 2, 2, 2, 3, 1), "cybr": (1, 3, 1, 3, 3, 0), "expr": (1, 1, 3, 2, 3, 0), "pia": (1, 3, 3, 2, 3, 0)}  # 19.11.2026: Black Friday prices moved both one price step up; 2.12.2026: expr holiday 2,49 € = 10,93 zł, back to 1
 WEIGHTS = (2, 1, 1, 1, 1, 1)  # servers in Poland count double: the most important fact for Polish TV
 MAXPTS = 19
 
@@ -513,8 +513,8 @@ def wpts(pid):
     return [x * w for x, w in zip(POINTS[pid], WEIGHTS)]
 
 
-RANK = {pid: i + 1 for i, pid in enumerate(["nord", "surf", "proton", "pia", "cybr", "expr"])}  # ties (proton/pia 13): cheaper plan first
-assert sorted(RANK, key=lambda p: -sum(wpts(p)))[:3] == ["nord", "surf", "proton"]
+RANK = {pid: i + 1 for i, pid in enumerate(["nord", "pia", "surf", "cybr", "proton", "expr"])}  # 3.12.2026 ties (pia/surf 13, cybr/proton 12): cheaper plan first
+assert sorted(RANK, key=lambda p: -sum(wpts(p)))[:3] == ["nord", "pia", "surf"]
 EUR = "4,3895 zł (kurs średni NBP z 10.11.2026)"
 
 
@@ -647,32 +647,32 @@ DISCLOSE = ('<p class="disc">Przyciski __PARTNERS__ to linki partnerskie. Gdy ku
 
 
 PROFILE = {
-    "proton": dict(tag="Najniższa cena w zestawieniu", badge="", price="6,29 zł", unit="za miesiąc",
-                   terms="Plan na 2 lata w ofercie Black Friday (−75%), płatny z góry: 6,29 zł × 24 miesiące. Cena z oferty dla partnerów, sprawdzona 16.11.2026. Bez promocji 24,99 zł za miesiąc.",
-                   pros=["Najniższa cena w zestawieniu", "10 urządzeń jednocześnie", "Aplikacje na Android TV, Apple TV i Fire TV"],
-                   cons=["Najniższa cena tylko w planie na 2 lata, odnowienie jest droższe"]),
+    "proton": dict(tag="Jedyny z darmowym serwerem w Polsce", badge="", price="10,29 zł", unit="za miesiąc",
+                   terms="Plan na 2 lata (−63%), płatny z góry: 246,96 zł za pierwsze 24 miesiące, potem 235,08 zł co 12 miesięcy. Cena sprawdzona 3.12.2026. Plan na 1 miesiąc: 27,99 zł.",
+                   pros=["Jest też plan darmowy z serwerem w Polsce", "10 urządzeń jednocześnie", "Aplikacje na Android TV, Apple TV i Fire TV"],
+                   cons=["Cena 10,29 zł tylko w planie na 2 lata, odnowienie jest droższe"]),
     "nord": dict(tag="Najwięcej serwerów w Polsce", badge="", price="9,39 zł", unit="za miesiąc",
                  terms="253,53 zł za pierwsze 27 miesięcy.",
                  pros=["61 serwerów w Polsce, najwięcej w zestawieniu", "10 urządzeń jednocześnie", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Najniższa cena tylko w planie na 27 miesięcy"]),
-    "surf": dict(tag="Bez limitu urządzeń", badge="", price="8,99 zł", unit="za miesiąc",
-                 terms="242,73 zł za pierwsze 27 miesięcy, plus VAT, jeśli dotyczy.",
-                 pros=["Bez limitu urządzeń", "8,99 zł za miesiąc w planie na 27 miesięcy", "Aplikacje na Android TV, Apple TV i Fire TV"],
+    "surf": dict(tag="Bez limitu urządzeń", badge="", price="9,49 zł", unit="za miesiąc",
+                 terms="256,23 zł za pierwsze 27 miesięcy, plus VAT, jeśli dotyczy. Cena sprawdzona 3.12.2026.",
+                 pros=["Bez limitu urządzeń", "9,49 zł za miesiąc w planie na 27 miesięcy", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Do ceny może dojść VAT"]),
     "expr": dict(tag="Najwięcej urządzeń z limitem: 14", badge="", price="ok. 10,93 zł", unit="za miesiąc (2,49 €)",
                  terms="69,72 € za pierwsze 28 miesięcy, potem 79,95 € za rok. Cena z oferty świątecznej (2–15.12.2026), sprawdzona 2.12.2026. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
                  pros=["Do 14 urządzeń jednocześnie", "Serwer w Warszawie", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Cena tylko w euro", "Zwrot w 30 dni tylko dla nowych klientów"]),
-    "pia": dict(tag="Private Internet Access: bez limitu urządzeń", badge="", price="ok. 7,42 zł", unit="za miesiąc (1,69 €)",
-                terms="67,60 € za pierwsze 40 miesięcy (3 lata i 4 miesiące), potem 67,60 € co 3 lata. Cena z oferty Black Friday, sprawdzona 19.11.2026. Plan na 1 miesiąc: 11,69 €. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
+    "pia": dict(tag="Private Internet Access: bez limitu urządzeń", badge="", price="ok. 6,10 zł", unit="za miesiąc (1,39 €)",
+                terms="1,39 € za miesiąc, czyli 55,60 € za pierwsze 40 miesięcy (3 lata i 4 miesiące), potem 55,60 € co 3 lata. Cena z oferty Black Friday, sprawdzona 3.12.2026. Plan na 1 miesiąc: 11,69 €. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
                 pros=["Bez limitu urządzeń", "Odnowienie w tej samej cenie co 3 lata", "Aplikacje na Android TV, Apple TV i Fire TV"],
                 cons=["Jedna lokalizacja w Polsce", "Cena tylko w euro"]),
-    "cybr": dict(tag="Najdłuższy zwrot pieniędzy: 45 dni", badge="", price="ok. 8,74 zł", unit="za miesiąc (1,99 €)",
-                 terms="55,72 € za pierwsze 28 miesięcy. Cena z oferty Black Friday, sprawdzona 19.11.2026. Plan na 1 miesiąc: 11,99 €. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
+    "cybr": dict(tag="Najdłuższy zwrot pieniędzy: 45 dni", badge="", price="ok. 6,98 zł", unit="za miesiąc (1,59 €)",
+                 terms="44,52 € za pierwsze 28 miesięcy, potem 44,52 € za rok. Cena z oferty Black Friday, sprawdzona 3.12.2026. Plan na 1 miesiąc: 11,99 €. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
                  pros=["45 dni na zwrot (14 dni w planie miesięcznym)", "7 urządzeń jednocześnie", "Jest plan na jeden miesiąc"],
                  cons=["Jedna lokalizacja w Polsce", "Cena tylko w euro"]),
 }
-PRICE_SRC = {"pia": ("https://www.privateinternetaccess.com/buy-vpn-online", "privateinternetaccess.com/buy-vpn-online"),"proton": ("https://protonvpn.com/pl/l/bf-vpn-offers-2026", "protonvpn.com, oferta Black Friday"), "nord": ("https://nordvpn.com/pl/pricing/", "nordvpn.com/pl/pricing"),
+PRICE_SRC = {"pia": ("https://www.privateinternetaccess.com/buy-vpn-online", "privateinternetaccess.com/buy-vpn-online"),"proton": ("https://protonvpn.com/pl/pricing", "protonvpn.com/pl/pricing"), "nord": ("https://nordvpn.com/pl/pricing/", "nordvpn.com/pl/pricing"),
              "surf": ("https://surfshark.com/pl/pricing", "surfshark.com/pl/pricing"), "expr": ("https://www.expressvpn.com/pl/pricing", "expressvpn.com/pl/pricing"),
              "cybr": ("https://www.cyberghostvpn.com/pl/buy/cyberghost-vpn-3", "cyberghostvpn.com")}
 CHECK = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'
@@ -682,10 +682,10 @@ MINUS = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="cur
 BF_ON = True  # switch off when the Black Friday offers end
 BF = {  # as shown on each provider's Polish pricing page on PRICED: (discount, paid up front, price without the offer, after the first period)
     "nord": ("−75% i 3 miesiące ekstra", "253,53 zł za pierwsze 27 miesięcy", "37,59 zł za miesiąc", "Dostawca podaje cenę odnowienia przy zamówieniu"),
-    "surf": ("−90% i 3 miesiące ekstra", "242,73 zł za pierwsze 27 miesięcy, plus VAT", "33,18 zł za miesiąc", "Dostawca podaje cenę odnowienia przy zamówieniu"),
-    "proton": ("−75% w planie na 2 lata", "150,96 zł za pierwsze 24 miesiące", "24,99 zł za miesiąc", "209,88 zł co 12 miesięcy"),
-    "cybr": ("−83%, 2 lata i 4 miesiące", "55,72 € za pierwsze 28 miesięcy", "11,99 € za miesiąc (plan miesięczny)", "55,72 € za rok"),
-    "pia": ("−85%, 3 lata i 4 miesiące", "67,60 € za pierwsze 40 miesięcy", "11,69 € za miesiąc", "67,60 € co 3 lata"),
+    "surf": ("−89% i 3 miesiące ekstra", "256,23 zł za pierwsze 27 miesięcy, plus VAT", "2313,63 zł za 27 miesięcy", "Dostawca podaje cenę odnowienia przy zamówieniu"),
+    "proton": ("−63% w planie na 2 lata", "246,96 zł za pierwsze 24 miesiące", "27,99 zł za miesiąc", "235,08 zł co 12 miesięcy"),
+    "cybr": ("−87%, 2 lata i 4 miesiące", "44,52 € za pierwsze 28 miesięcy", "11,99 € za miesiąc (plan miesięczny)", "44,52 € za rok"),
+    "pia": ("−88%, 3 lata i 4 miesiące", "55,60 € za pierwsze 40 miesięcy", "11,69 € za miesiąc", "55,60 € co 3 lata"),
     "expr": ("−80%, 2 lata i 4 miesiące", "69,72 € za pierwsze 28 miesięcy", "12,99 € za miesiąc", "79,95 € za rok"),
 }
 
@@ -719,7 +719,8 @@ def bf_bar():
 TOP3_WHY = {
     "nord": "61 polskich serwerów, najwięcej w zestawieniu",
     "surf": "Jeden plan na dowolną liczbę urządzeń",
-    "proton": "Najniższa cena przy planie na 2 lata",
+    "proton": "Jedyny z darmowym serwerem w Polsce",
+    "pia": "Najniższa cena w zestawieniu i bez limitu urządzeń",
 }
 
 
@@ -857,7 +858,7 @@ def brand_slot():
     return f"""<aside class="brand">
   <div><span class="brandk">Wyróżnienie redakcji · to nie jest miejsce w rankingu</span>
     <h3><img src="{LOGOS[pid]}" alt="" width="34" height="34">Znana marka premium: ExpressVPN</h3>
-    <p>ExpressVPN to jedna z najbardziej znanych marek VPN na świecie. Ma serwer w Warszawie, aplikacje na Android TV, Apple TV i Fire TV oraz do 14 urządzeń w najwyższym planie.{deal} W naszym rankingu punktowym ma miejsce {RANK[pid]}, bo płaci się w euro i ma mniej serwerów w Polsce niż NordVPN. Jeszcze go nie testujemy z polskimi serwisami.</p></div>
+    <p>ExpressVPN to jedna z najbardziej znanych marek VPN na świecie. Ma serwer w Warszawie, aplikacje na Android TV, Apple TV i Fire TV oraz do 14 urządzeń w najwyższym planie.{deal} W naszym rankingu punktowym ma miejsce {RANK[pid]}, bo płaci się w euro i ma mniej serwerów w Polsce niż NordVPN.</p></div>
   <div class="pcta"><b>{pr["price"]}</b><span>{pr["unit"]}</span><a class="btn big" {plink(pid, url)}>Zobacz ofertę ExpressVPN</a>{aff_note(pid)}</div>
 </aside>"""
 
@@ -1027,9 +1028,9 @@ def featured():
 
 
 def highlights():
-    items = [("nord", "Najwięcej serwerów w Polsce", "61 serwerów"), ("surf", "Bez limitu urządzeń", "8,99 zł za miesiąc"),
+    items = [("nord", "Najwięcej serwerów w Polsce", "61 serwerów"), ("surf", "Bez limitu urządzeń", "9,49 zł za miesiąc"),
              ("cybr", "Najdłuższy zwrot pieniędzy", "45 dni"), ("expr", "Najwięcej urządzeń z limitem", "do 14 naraz"),
-             ("proton", "Najniższa cena", "6,29 zł za miesiąc")]
+             ("pia", "Najniższa cena", "ok. 6,10 zł za miesiąc")]
     names = {f[0]: f[1] for f in FACTS}
     tiles = "".join(f'<a class="hl" href="/porownanie-vpn#{pid}"><span class="hlk">{k}</span><span class="hlv"><img src="{LOGOS[pid]}" alt="" width="26" height="26">{names[pid]}</span><span class="hld">{d}</span></a>'
                     for pid, k, d in items)
@@ -1450,7 +1451,7 @@ PAGES["/polska-telewizja-w-niemczech"] = ("Polska telewizja w Niemczech: 5 sposo
 <tr><td>Telekom MagentaTV, pakiet „Polski”</td><td>ITVN, TVP Polonia</td><td>4,94 € za miesiąc</td></tr>
 <tr><td>Vodafone, „TV International Polnisch”</td><td>TVP Polonia, ITVN, ITVN Extra HD, TVN24 HD, iTVS</td><td>8,99 € za miesiąc</td></tr>
 <tr><td>Player International</td><td>Biblioteka Playera bez reklam, ITVN, ITVN Extra, TVN24</td><td>50 zł za 30 dni</td></tr>
-<tr><td>VPN z serwerem w Polsce</td><td>Polska wersja serwisów: TVP VOD, Player, TVP Sport</td><td>od 6,29 zł za miesiąc</td></tr>
+<tr><td>VPN z serwerem w Polsce</td><td>Polska wersja serwisów: TVP VOD, Player, TVP Sport</td><td>od ok. 6,10 zł za miesiąc</td></tr>
 </tbody></table></div>
 
 <h2>1. Satelita: polskie kanały za darmo</h2>
@@ -1765,7 +1766,7 @@ PAGES["/polska-telewizja-w-uk"] = ("Polska telewizja w UK: co działa po brexici
 <tr><td>Sky, Virgin Media</td><td>Brak polskich kanałów na listach z czerwca 2026</td><td>Nie dotyczy</td></tr>
 <tr><td>Satelita Hot Bird 13°E</td><td>TVP Polonia, Polonia 1, Tele 5 i inne kanały niekodowane</td><td>Jednorazowo antena i montaż</td></tr>
 <tr><td>Player International</td><td>Biblioteka Playera bez reklam, ITVN, ITVN Extra, TVN24</td><td>50 zł za 30 dni</td></tr>
-<tr><td>VPN z serwerem w Polsce</td><td>Polska wersja serwisów: TVP VOD, Player, TVP Sport</td><td>od 6,29 zł za miesiąc</td></tr>
+<tr><td>VPN z serwerem w Polsce</td><td>Polska wersja serwisów: TVP VOD, Player, TVP Sport</td><td>od ok. 6,10 zł za miesiąc</td></tr>
 </tbody></table></div>
 
 <h2>1. Sky i Virgin Media: polskich kanałów brak</h2>
@@ -1951,7 +1952,7 @@ PAGES["/promocje-vpn"] = ("Promocje VPN na Black Friday 2026: ceny sprawdzone " 
     + faq([("Kiedy kończą się promocje VPN na Black Friday 2026?", f"Black Friday wypada 27 listopada 2026. Żaden z sześciu dostawców nie podaje na stronie cennika daty końca promocji. Ceny na tej stronie odczytaliśmy {PRICED}."),
            ("Czy cena z promocji zostaje na zawsze?", "Nie. Cena z promocji dotyczy pierwszego okresu, zwykle 24 do 28 miesięcy. Potem plan odnawia się po wyższej cenie. Odnowienie można wyłączyć na koncie u dostawcy."),
            ("Czy mogę oddać VPN kupiony w promocji?", "Tak. W długich planach NordVPN, Surfshark, Proton VPN i ExpressVPN dają 30 dni na zwrot pieniędzy, a CyberGhost 45 dni. ExpressVPN daje zwrot tylko nowym klientom."),
-           ("Który VPN z promocji jest najtańszy?", f"Na {PRICED} najniższą cenę za miesiąc ma Proton VPN: 6,29 zł w planie na 2 lata, razem 150,96 zł z góry."),
+           ("Który VPN z promocji jest najtańszy?", f"Na {PRICED} najniższą cenę za miesiąc ma PIA: 1,39 € (ok. 6,10 zł) w planie na 3 lata i 4 miesiące, razem 55,60 € z góry. W naszym codziennym teście Player z PIA nie działa."),
            ("Jak zarabia ta strona?", "Część linków na stronie to linki partnerskie. Dziś partnerami są __PARTNERS__: gdy kupisz przez nasz link, dostajemy prowizję, a Ty płacisz tyle samo. Prowizja nie zmienia kolejności ani cen na tej stronie.")]),
     "article", [("/", "Polska telewizja za granicą"), ("/promocje-vpn", "Promocje VPN")])
 
@@ -2144,6 +2145,7 @@ PAGES["/jak-testujemy"] = ("Jak testujemy VPN z polskimi serwisami | Polski Stre
 
 <h2>Dziennik zmian</h2>
 <ul>
+  <li><b>3.12.2026:</b> nowe ceny ze stron dostawców. Proton VPN zakończył ofertę Black Friday: 10,29 zł za miesiąc. Surfshark: 9,49 zł. Oba mają teraz o jeden punkt mniej za cenę. CyberGhost (1,59 €) i PIA (1,39 €) są tańsze w ofercie Black Friday. Nowa kolejność: NordVPN 16 punktów, PIA i Surfshark po 13, CyberGhost i Proton VPN po 12, ExpressVPN 11. Przy równej liczbie punktów wyżej jest tańszy plan.</li>
   <li><b>2.12.2026:</b> ExpressVPN ma nową cenę z oferty świątecznej: 2,49 € (ok. 10,93 zł) za miesiąc. To powyżej 10,50 zł, więc ma o jeden punkt mniej za cenę (11 punktów). Kolejność w rankingu się nie zmieniła.</li>
   <li><b>19.11.2026:</b> nowe ceny Black Friday. CyberGhost (1,99 €) i ExpressVPN (2,39 €) dostały po jednym punkcie więcej za cenę i mają teraz równo po 12 punktów. Przy równej liczbie punktów wyżej jest tańszy plan. Kolejność w rankingu się nie zmieniła.</li>
   <li><b>20.11.2026:</b> do rankingu i codziennego testu dochodzi PIA (Private Internet Access, konto testowe od dostawcy). Ma 12 punktów, tyle co CyberGhost i ExpressVPN, i jest przed nimi, bo ma tańszy plan. Dopisaliśmy regułę: 2 punkty za aplikacje na dwie z trzech platform telewizyjnych.</li>
@@ -2671,13 +2673,13 @@ def build_js():
     s += """
 (function(){
   var q=document.getElementById('quiz');if(!q)return;
-  var P={proton:['Proton VPN','/logos/proton.svg','https://protonvpn.com'],nord:['NordVPN','/logos/nord.svg','https://nordvpn.com'],surf:['Surfshark','/logos/surf.svg','https://surfshark.com'],expr:['ExpressVPN','/logos/expr.svg','https://www.expressvpn.com'],cybr:['CyberGhost','/logos/cyberghost-icon.png','https://www.cyberghostvpn.com']};
+  var P={proton:['Proton VPN','/logos/proton.svg','https://protonvpn.com'],nord:['NordVPN','/logos/nord.svg','https://nordvpn.com'],surf:['Surfshark','/logos/surf.svg','https://surfshark.com'],expr:['ExpressVPN','/logos/expr.svg','https://www.expressvpn.com'],cybr:['CyberGhost','/logos/cyberghost-icon.png','https://www.cyberghostvpn.com'],pia:['PIA','/logos/pia.svg','https://www.privateinternetaccess.com']};
   var a={},order=['pay','dev','prio'];
   function step(n){return q.querySelector('[data-q="'+n+'"]')}
   function pick(){
     if(a.pay==='free')return ['proton','Jedyny w zestawieniu z darmowym serwerem w Polsce. Plan darmowy działa na jednym urządzeniu, a kraj trzeba ustawić ręcznie.','/darmowy-vpn-polska-telewizja','Jak ustawić darmowy serwer'];
-    if(a.dev==='many')return ['surf','Jedyny w zestawieniu bez limitu urządzeń. ExpressVPN pozwala na 14.'];
-    if(a.prio==='price')return ['proton','Najniższa cena w zestawieniu: 6,29 zł za miesiąc w planie na 2 lata.'];
+    if(a.dev==='many')return ['surf','Bez limitu urządzeń, z płatnością w złotych. PIA też nie ma limitu, ExpressVPN pozwala na 14.'];
+    if(a.prio==='price')return ['pia','Najniższa cena w zestawieniu: 1,39 € (ok. 6,10 zł) za miesiąc w planie na 3 lata i 4 miesiące. Uwaga: w naszym codziennym teście Player z PIA nie działa.'];
     if(a.prio==='pl')return ['nord','Podaje 61 serwerów w Polsce, najwięcej w zestawieniu. Gdy jeden jest zablokowany, łatwiej zmienić na inny.'];
     return ['cybr','Daje 45 dni na zwrot pieniędzy, najdłużej w zestawieniu. Masz czas, żeby sprawdzić go ze swoim serwisem.'];
   }
