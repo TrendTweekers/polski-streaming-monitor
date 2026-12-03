@@ -19,7 +19,7 @@ CHECKED = "16.11.2026"
 PRICED = "3.12.2026"  # prices and Black Friday offers read from the provider pages (out/bf.py)
 PUBLISHED = "2026-11-10"
 MODIFIED = "2026-11-10"
-PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-02"}  # pages changed after MODIFIED
+PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-02", "/skoki-narciarskie-za-granica": "2026-12-03"}  # pages changed after MODIFIED
 INDEXABLE = True  # set True when the owner opens the site to search engines
 # Pages kept out of search until they have enough substance of their own.
 NOINDEX = {"/wyniki-testow", "/prywatnosc", "/odznaka"}
@@ -918,7 +918,8 @@ def guides_grid():
                      ("/player-za-granica", "Jak oglądać Player za granicą", "Darmowe odcinki, pakiet Player International i test z VPN."),
                      ("/tvp-sport-za-granica", "Jak oglądać TVP Sport za granicą", "Materiały wideo a transmisje na żywo, wynik testu i liczby z pomiarów."),
                      ("/tvp-na-zywo-za-granica", "TVP 1 i TVP 2 na żywo za granicą", "Test z USA: co jest zablokowane, co gra bez VPN i dwie próby przez VPN."),
-                     ("/polsat-box-go-za-granica", "Jak oglądać Polsat Box Go za granicą", "Co działa w Unii Europejskiej i pakiet dla widzów za granicą.")]),
+                     ("/polsat-box-go-za-granica", "Jak oglądać Polsat Box Go za granicą", "Co działa w Unii Europejskiej i pakiet dla widzów za granicą."),
+                     ("/skoki-narciarskie-za-granica", "Skoki narciarskie za granicą", "Wisła i Zakopane w TVP, Turniej Czterech Skoczni w TVN i Eurosporcie, ceny i test.")]),
         ("Komunikaty błędów", [("/tvp-vod-material-niedostepny-w-twoim-kraju", "TVP VOD: „materiał jest niedostępny w Twoim kraju”", "Jak wygląda komunikat, skąd się bierze i trzy wyjścia."),
                                ("/player-niedostepny-w-twojej-lokalizacji", "„Player jest niedostępny w Twojej lokalizacji”", "Blokada całego serwisu poza Unią i co da się zrobić."),
                                ("/tvp-sport-material-niedostepny", "TVP Sport: „materiał jest niedostępny”", "Trzy wersje komunikatu i próba przed meczem.")]),
@@ -1346,7 +1347,7 @@ PAGES["/tvp-sport-za-granica"] = ("Jak oglądać TVP Sport za granicą: test VPN
 <h3>3. Transmisje na żywo</h3>
 <p>Nie mamy jeszcze wyniku testu dla transmisji na żywo. Jeśli zależy Ci na konkretnym meczu, sprawdź połączenie wcześniej na innej transmisji i miej w zapasie drugi polski serwer.</p>
 """, "prosec", brief([("Cena", "Darmowy, z reklamami"), ("Konto", "W teście niepotrzebne"), ("Reklamy przed wideo", "Zwykle poniżej minuty"), ("Nasz test", "Codziennie, najnowsze wideo")],
-                     [("/tvp-vod-za-granica", "TVP VOD za granicą"), ("/wyniki-testow", "Wyniki testów"), ("/porownanie-vpn", "Porównanie VPN")]))
+                     [("/skoki-narciarskie-za-granica", "Skoki narciarskie za granicą"), ("/tvp-vod-za-granica", "TVP VOD za granicą"), ("/wyniki-testow", "Wyniki testów"), ("/porownanie-vpn", "Porównanie VPN")]))
     + prose("<h3>Wyniki TVP Sport dzień po dniu</h3><p>Od 13.11.2026 materiał wideo zagrał przez każdy testowany serwer, także darmowy. Bot co dzień bierze inny, najnowszy materiał.</p>" + svc_days("tvpsport", "TVP Sport, jeden materiał dziennie. „—” przed datą dodania dostawcy do testu."), "prosec")
     + tested_cta("TVP Sport", "Wideo z TVP Sport bot włącza każdego dnia przez oba płatne plany. Pozostałe VPN opisujemy w <a href=\"/porownanie-vpn\">rankingu</a> tylko na podstawie danych ze stron firm.")
     + svc_result("tvpsport", "TVP Sport", "Bot otwiera dział „Wideo”, wybiera najnowszy materiał dłuższy niż 80 sekund i sprawdza, czy gra 60 sekund.")
@@ -1924,6 +1925,88 @@ PAGES["/polsat-box-go-za-granica"] = ("Polsat Box Go za granicą: codzienny test
                      [("/wyniki-testow", "Wszystkie wyniki"), ("/tvp-vod-za-granica", "TVP VOD za granicą"), ("/porownanie-vpn", "Porównanie VPN")]))
     + pbg_cta(),
     "article", [("/", "Polska telewizja za granicą"), ("/polsat-box-go-za-granica", "Polsat Box Go")])
+
+def ski_cta():
+    """Partner buttons for the paid VPNs where TVP Sport and Player both worked in the last test. Ranking order, never commission order."""
+    rows = ""
+    for p in sorted([x for x in tested() if x["id"] in RANK and x.get("plan") == "plan płatny"], key=lambda x: RANK[x["id"]]):
+        rs = [p["services"].get(k) for k in ("tvpsport", "player")]
+        if not all(rs) or any(shown(p, r) not in ("ok", "okr") for r in rs):
+            continue
+        pid, pr = p["id"], PROFILE[p["id"]]
+        url = next(f[2] for f in FACTS if f[0] == pid)
+        rows += (f'<div class="prow"><img src="{LOGOS[pid]}" alt="" width="34" height="34"><b>{AFF_NAMES[pid]}</b>'
+                 f'<span><em>TVP Sport i Player</em>działały w teście {LAST[:10]}</span><span><em>Cena</em>{pr["price"]} {pr["unit"]}</span>'
+                 f'<span class="pcta"><a class="btn" {plink(pid, url)}>Zobacz ofertę {AFF_NAMES[pid]}</a>{aff_note(pid)}</span></div>')
+    if not rows:
+        return ""
+    return f"""<section class="results"><div class="wrap narrowpad">
+  <div class="shead"><h2>VPN, z którymi działały TVP Sport i Player</h2><p>Płatne VPN, z którymi w ostatnim teście zagrały oba serwisy. Kolejność jak w <a href="/porownanie-vpn">rankingu</a>.</p></div>
+  <div class="pstrip">{rows}</div>
+</div></section>"""
+
+
+PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie oglądać 2026/27 | Polski Streaming",
+    "Skoki narciarskie za granicą w sezonie 2026/27: Wisła i Zakopane w TVP, Turniej Czterech Skoczni w TVN, Eurosporcie i Playerze. Ceny i codzienny test VPN.",
+    band('<a href="/">Polska telewizja za granicą</a> / Skoki narciarskie', "Skoki narciarskie za granicą: gdzie oglądać",
+         "Konkursy w Polsce pokazuje TVP, a zagraniczne Eurosport, TVN, Player i HBO Max. Codziennie testujemy TVP Sport i Player przez VPN z serwerem w Polsce.",
+         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>3 grudnia 2026</b></span><span>Ostatni test: <b id="last">{LAST}</b></span></div>', image="livingroom")
+    + prose("""
+<p class="answer"><b>Krótka odpowiedź.</b> Wisłę (4–6 grudnia) i Zakopane (16–17 stycznia) obejrzysz za darmo w TVP Sport i na sport.tvp.pl, ale tylko z polskim adresem IP. Turniej Czterech Skoczni i inne konkursy za granicą pokazują Eurosport 1, TVN, Player i HBO Max. Z zagranicy masz trzy drogi: pakiet kupiony w Polsce na krótki wyjazd w UE, Player International albo VPN z serwerem w Polsce.</p>
+
+<h2>Kto pokazuje skoki w sezonie 2026/27</h2>
+<div class="scrollx keep"><table class="mini3"><thead><tr><th>Zawody</th><th>Telewizja</th><th>Internet</th></tr></thead><tbody>
+<tr><td><b>Puchar Świata w Polsce</b> (Wisła, Zakopane)</td><td>TVP1, TVP2, TVP Sport</td><td>sport.tvp.pl, aplikacja TVP Sport. Bez opłat</td></tr>
+<tr><td><b>Puchar Świata za granicą</b></td><td>Eurosport 1, wybrane konkursy w TVN</td><td>Player, HBO Max</td></tr>
+<tr><td><b>Turniej Czterech Skoczni</b></td><td>Eurosport 1, TVN</td><td>Player, HBO Max</td></tr>
+</tbody></table></div>
+<p>Przykład z 2026 roku: w Ruce konkurs był w TVN, Eurosporcie 1, HBO Max i Playerze, a kwalifikacje tylko w Eurosporcie 1, HBO Max i Playerze. TVP ma prawa do konkursów w Polsce do sezonu 2029/2030.</p>
+<p class="muted small">Źródła: <a href="https://eurosport.tvn24.pl/skoki-narciarskie/ruka/2026/skoki-narciarskie-ruka-2026.-o-ktorej-godzinie-dzisiaj-konkurs-pucharu-swiata-i-gdzie-ogladac_sto23359821/story.shtml" target="_blank" rel="nofollow noopener">Eurosport, Ruka 2026</a>, <a href="https://www.press.pl/tresc/89785,tvp-przedluzyla-prawa-do-krajowych-zawodow-pS-w-skokach-narciarskich-do-sezonu-2029-2030" target="_blank" rel="nofollow noopener">press.pl o prawach TVP</a>, <a href="https://sport.tvp.pl/96775324/skoki-narciarskie-w-wisle-2026-terminarz-zawodow-ps-4-6-grudnia-o-ktorej-kwalifikacje-i-konkursy-gdzie-transmisja-daty-godziny" target="_blank" rel="nofollow noopener">TVP Sport o Wiśle 2026</a>. Sprawdzone 3.12.2026.</p>
+
+<h2>Najbliższe konkursy</h2>
+<ul>
+  <li><b>Wisła, 4–6 grudnia:</b> kobiety w piątek i sobotę, mężczyźni w sobotę i niedzielę. TVP.</li>
+  <li><b>Titisee-Neustadt, 11–13 grudnia</b> i <b>Engelberg, 19–20 grudnia:</b> Eurosport, Player, HBO Max.</li>
+  <li><b>Turniej Czterech Skoczni, mężczyźni:</b> 29.12 Oberstdorf, 1.01 Garmisch-Partenkirchen, 3.01 Innsbruck, 6.01 Bischofshofen.</li>
+  <li><b>Turniej Czterech Skoczni, kobiety:</b> 28.12, 31.12, 2.01 i 5.01.</li>
+  <li><b>Zakopane, 16–17 stycznia:</b> konkurs drużynowy i indywidualny. TVP.</li>
+</ul>
+<p class="muted small">Kalendarz Pucharu Świata według <a href="https://polskieradio24.pl/sport/kalendarz-pucharu-swiata-20262027-w-skokach-wiadomo-gdzie-i-kiedy-konkursy" target="_blank" rel="nofollow noopener">Polskiego Radia</a>. Godziny konkursów podają nadawcy kilka dni przed zawodami.</p>
+
+<h2>Ile to kosztuje</h2>
+<div class="scrollx keep"><table class="mini3"><tbody>
+<tr><td><b>TVP Sport, sport.tvp.pl</b></td><td>Bez opłat. Potrzebny polski adres IP.</td></tr>
+<tr><td><b>Player</b></td><td>Pakiet Player z reklamami 15 zł za 30 dni, bez reklam 25 zł. Kanały na żywo to opcja dodatkowa: 20 zł za 30 dni. Eurosport jest w Playerze osobną ofertą, a cenę Player pokazuje przy zakupie.</td></tr>
+<tr><td><b>HBO Max</b></td><td>Od 29,99 zł za miesiąc. Pakiet dodatkowy Sport: 15 zł za miesiąc.</td></tr>
+<tr><td><b>Player International</b></td><td>50 zł za 30 dni. Na żywo TVN24, iTVN i iTVN Extra. Na liście kanałów nie ma TVN ani Eurosportu.</td></tr>
+</tbody></table></div>
+<p class="muted small">Źródła: <a href="https://pomoc.player.pl/" target="_blank" rel="nofollow noopener">Centrum Pomocy Playera</a>, <a href="https://www.hbomax.com/pl/pl" target="_blank" rel="nofollow noopener">hbomax.com/pl</a>, sprawdzone 3.12.2026. <a href="/player-za-granica">Player International opisujemy na stronie o Playerze</a>.</p>
+
+<h2>Oglądasz z zagranicy: 3 sytuacje</h2>
+<h3>1. Krótki wyjazd w Unii Europejskiej</h3>
+<p>Pakiet kupiony w Polsce działa też w innych krajach. Player pisze: pakiety zakupione w Polsce „dają Ci również możliwość oglądania ulubionych treści podczas wakacji i wyjazdów w całej Unii Europejskiej, a także w Norwegii, Islandii i Lichtensteinie”. Nie dotyczy to TVP Sport, bo tam nie ma pakietu.</p>
+<h3>2. Mieszkasz za granicą</h3>
+<p>Player odsyła wtedy do pakietu Player International. Na jego liście kanałów na żywo nie ma TVN ani Eurosportu, więc skoków z TVN i Eurosportu w nim nie ma.</p>
+<h3>3. VPN z serwerem w Polsce</h3>
+<!--flow:tvpsport-->
+<p>Z polskim adresem IP TVP Sport i Player działają jak w kraju. Dla konkursów w Wiśle i Zakopanem nie potrzebujesz żadnego pakietu. Jeśli zobaczysz komunikat o niedostępności w Twoim kraju, <a href="/tvp-sport-material-niedostepny">tu opisujemy, co zrobić</a>.</p>
+""", "prosec", brief([("Wisła i Zakopane", "TVP Sport, bez opłat"), ("Turniej Czterech Skoczni", "Eurosport 1, TVN, Player, HBO Max"), ("Najbliższe zawody", "Wisła, 4–6 grudnia"), ("Nasz test", "TVP Sport i Player, codziennie")],
+                     [("/tvp-sport-za-granica", "TVP Sport za granicą"), ("/player-za-granica", "Player za granicą"), ("/porownanie-vpn", "Ranking VPN")]))
+    + svc_result("tvpsport", "TVP Sport", "Bot włącza najnowszy materiał wideo z sport.tvp.pl i sprawdza, czy gra. To ten sam serwis, który pokaże konkursy w Wiśle i Zakopanem.")
+    + svc_result("player", "Player", "Bot włącza najnowszy darmowy odcinek „Faktów” bez logowania i sprawdza, czy gra 60 sekund.")
+    + prose('<p class="note">Testujemy codziennie materiały wideo z TVP Sport i Playera, a nie transmisje skoków na żywo. Transmisje na żywo sprawdzimy podczas Turnieju Czterech Skoczni i dopiszemy wynik na tej stronie.</p>', "prosec")
+    + ski_cta()
+    + steps("Jak obejrzeć konkurs w Wiśle z zagranicy", "TVP Sport nie wymaga konta.", [
+        ("Włącz VPN i wybierz serwer w Polsce", "TVP Sport sprawdza adres IP przy starcie transmisji, więc VPN musi działać wcześniej."),
+        ("Otwórz sport.tvp.pl", "Transmisje są w dziale z relacjami na żywo i w aplikacji TVP Sport."),
+        ("Wybierz transmisję ze skoków", "Kwalifikacje i konkursy kobiet są zwykle w TVP Sport, konkursy mężczyzn także w TVP1."),
+        ("Gdy obraz się nie włączy, odśwież stronę", "W naszych testach czasem pomagało jedno odświeżenie albo zmiana serwera na inny polski.")])
+    + faq([("Gdzie obejrzeć skoki za granicą za darmo?", "Konkursy w Wiśle i Zakopanem pokazuje bez opłat TVP Sport na sport.tvp.pl. Z zagranicy potrzebny jest polski adres IP."),
+           ("Kto pokazuje Turniej Czterech Skoczni 2026/27?", "Eurosport 1 i TVN, a w internecie Player i HBO Max. Konkursy mężczyzn: 29 grudnia Oberstdorf, 1 stycznia Garmisch-Partenkirchen, 3 stycznia Innsbruck, 6 stycznia Bischofshofen."),
+           ("Czy Player International ma skoki narciarskie?", "Na liście kanałów na żywo Player International nie ma TVN ani Eurosportu. Są TVN24, iTVN i iTVN Extra."),
+           ("Czy pakiet Playera działa na wyjeździe?", "Tak, w całej Unii Europejskiej, w Norwegii, Islandii i Liechtensteinie, jeśli pakiet kupiono w Polsce. Przy stałym pobycie za granicą Player odsyła do Player International."),
+           ("Kiedy są skoki w Wiśle?", "4–6 grudnia 2026. Kobiety skaczą w piątek i sobotę, mężczyźni w sobotę i niedzielę. Pokazuje TVP.")]),
+    "article", [("/", "Polska telewizja za granicą"), ("/skoki-narciarskie-za-granica", "Skoki narciarskie")])
 
 PAGES["/promocje-vpn"] = ("Promocje VPN na Black Friday 2026: ceny sprawdzone " + PRICED + " | Polski Streaming",
     "Promocje VPN na Black Friday 2026: NordVPN, Surfshark, Proton VPN, CyberGhost i ExpressVPN. Cena w promocji, cena bez promocji, ile płacisz z góry i ile po pierwszym okresie.",
