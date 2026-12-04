@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "started_at": "2026-12-03T05:40:26+01:00",
+ "date": "2026-12-04",
+ "started_at": "2026-12-04T05:24:43+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T05:40:40+01:00",
+     "tested_at": "2026-12-04T05:24:57+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 61.0,
+     "played_seconds": 61.1,
      "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T05:44:48+01:00",
+     "tested_at": "2026-12-04T05:29:06+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
+     "played_seconds": 60.9,
      "wait_seconds": 35,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-03/nord-player.webp"
+     "shot": "data/shots/2026-12-04/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T05:46:35+01:00",
-     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 55,
+     "tested_at": "2026-12-04T05:30:54+01:00",
+     "url": "https://sport.tvp.pl/96808920/polskie-szczypiornistki-rozpoczynaja-walke-na-me-arne-senstad-musimy-byc-gotowi-wideo",
+     "played_seconds": 61.1,
+     "wait_seconds": 71,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-04/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,18 +55,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T05:51:01+01:00",
+     "tested_at": "2026-12-04T05:36:43+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-04/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T05:51:16+01:00",
+     "tested_at": "2026-12-04T05:36:57+01:00",
      "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/nord-polsat.webp"
+     "vpn_flag": true,
+     "shot": "data/shots/2026-12-04/nord-polsat.webp"
     }
    },
    "exit": {
@@ -75,7 +75,7 @@
     "country": "PL",
     "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 73.3
+   "speed_mbps": 79.9
   },
   {
    "id": "proton",
@@ -87,38 +87,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T05:51:49+01:00",
+     "tested_at": "2026-12-04T05:37:30+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 60,
+     "played_seconds": 61.0,
+     "wait_seconds": 106,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T05:54:19+01:00",
+     "tested_at": "2026-12-04T05:40:46+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
+     "played_seconds": 60.7,
      "wait_seconds": 25,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-03/proton-player.webp"
+     "shot": "data/shots/2026-12-04/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T05:56:12+01:00",
-     "url": "https://sport.tvp.pl/96840121/jakub-budnicki-po-awansie-liczylismy-na-stale-fragmenty-wideo",
-     "played_seconds": 60.7,
-     "wait_seconds": 20,
+     "tested_at": "2026-12-04T05:42:39+01:00",
+     "url": "https://sport.tvp.pl/96857203/damian-hilbrycht-mam-nadzieje-ze-nie-zostawilismy-po-sobie-zlego-wrazenia-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-04/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -126,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T05:59:08+01:00",
+     "tested_at": "2026-12-04T05:51:08+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-04/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T05:59:27+01:00",
+     "tested_at": "2026-12-04T05:51:28+01:00",
      "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/proton-polsat.webp"
+     "vpn_flag": true,
+     "shot": "data/shots/2026-12-04/proton-polsat.webp"
     }
    },
    "exit": {
@@ -146,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 76.5
+   "speed_mbps": 79.9
   },
   {
    "id": "protonfree",
@@ -158,39 +158,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:00:27+01:00",
+     "tested_at": "2026-12-04T05:52:27+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 116,
+     "played_seconds": 61.1,
+     "wait_seconds": 151,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "unstable",
      "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-03T06:09:19+01:00",
+     "tested_at": "2026-12-04T06:01:56+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 45,
+     "played_seconds": 60.8,
+     "wait_seconds": 46,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-03/protonfree-player.webp",
+     "shot": "data/shots/2026-12-04/protonfree-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:11:17+01:00",
-     "url": "https://sport.tvp.pl/96839014/jakub-bielecki-chce-pokazac-ze-dalej-potrafie-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-04T06:03:54+01:00",
+     "url": "https://sport.tvp.pl/96851960/sts-puchar-polski-gornik-leczna-pozegnal-sie-z-rozgrywkami-kuba-wilk-to-boli-najbardziej-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-04/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -198,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T06:26:33+01:00",
+     "tested_at": "2026-12-04T06:20:01+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-04/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T06:26:53+01:00",
+     "tested_at": "2026-12-04T06:20:21+01:00",
      "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/protonfree-polsat.webp"
+     "vpn_flag": true,
+     "shot": "data/shots/2026-12-04/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -218,50 +218,51 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 72.8
+   "speed_mbps": 81.0
   },
   {
    "id": "surf",
    "name": "Surfshark",
-   "plan": null,
+   "plan": "plan płatny",
    "server": null,
    "tested": true,
    "services": {
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:27:26+01:00",
+     "tested_at": "2026-12-04T06:20:55+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 61.0,
      "wait_seconds": 181,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-03/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:31:40+01:00",
+     "tested_at": "2026-12-04T06:29:01+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
+     "played_seconds": 60.9,
      "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-03/surf-player.webp"
+     "shot": "data/shots/2026-12-04/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:33:33+01:00",
-     "url": "https://sport.tvp.pl/96840015/patryk-makuch-po-odpadnieciu-z-pucharu-polski-gorzka-porazka-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-04T06:30:55+01:00",
+     "url": "https://sport.tvp.pl/96851960/sts-puchar-polski-gornik-leczna-pozegnal-sie-z-rozgrywkami-kuba-wilk-to-boli-najbardziej-wideo",
+     "played_seconds": 61.0,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-04/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -269,27 +270,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T06:45:52+01:00",
+     "tested_at": "2026-12-04T06:33:08+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-04/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T06:46:07+01:00",
+     "tested_at": "2026-12-04T06:33:23+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/surf-polsat.webp"
+     "shot": "data/shots/2026-12-04/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "138.199.17.x",
+    "ip": "185.246.208.x",
     "city": "Warsaw",
     "country": "PL",
     "org": "AS60068 Datacamp Limited"
    },
-   "speed_mbps": 68.3
+   "speed_mbps": 72.6
   },
   {
    "id": "expr",
@@ -301,39 +302,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:46:45+01:00",
+     "tested_at": "2026-12-04T06:34:02+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 10,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 61.3,
+     "wait_seconds": 36,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-03/expr-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/expr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T06:48:09+01:00",
+     "tested_at": "2026-12-04T06:37:22+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "played_seconds": 60.9,
+     "wait_seconds": 55,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-03/expr-player.webp"
+     "shot": "data/shots/2026-12-04/expr-player.webp"
     },
     "tvpsport": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-03T07:15:53+01:00",
-     "url": "https://sport.tvp.pl/96840015/patryk-makuch-po-odpadnieciu-z-pucharu-polski-gorzka-porazka-wideo",
-     "played_seconds": 60.7,
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-04T06:39:31+01:00",
+     "url": "https://sport.tvp.pl/96851960/sts-puchar-polski-gornik-leczna-pozegnal-sie-z-rozgrywkami-kuba-wilk-to-boli-najbardziej-wideo",
+     "played_seconds": 60.9,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/expr-tvpsport.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-04/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -341,18 +342,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T07:23:17+01:00",
+     "tested_at": "2026-12-04T06:40:55+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-04/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T07:23:31+01:00",
+     "tested_at": "2026-12-04T06:41:09+01:00",
      "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/expr-polsat.webp"
+     "vpn_flag": true,
+     "shot": "data/shots/2026-12-04/expr-polsat.webp"
     }
    },
    "exit": {
@@ -361,7 +362,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 85.0
+   "speed_mbps": 87.2
   },
   {
    "id": "cybr",
@@ -373,38 +374,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T07:24:03+01:00",
+     "tested_at": "2026-12-04T06:41:43+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 105,
+     "played_seconds": 61.0,
+     "wait_seconds": 136,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/cybr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T07:27:02+01:00",
+     "tested_at": "2026-12-04T06:45:12+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "played_seconds": 60.9,
+     "wait_seconds": 46,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-03/cybr-player.webp"
+     "shot": "data/shots/2026-12-04/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T07:28:55+01:00",
-     "url": "https://sport.tvp.pl/96840015/patryk-makuch-po-odpadnieciu-z-pucharu-polski-gorzka-porazka-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-04T06:47:11+01:00",
+     "url": "https://sport.tvp.pl/96851960/sts-puchar-polski-gornik-leczna-pozegnal-sie-z-rozgrywkami-kuba-wilk-to-boli-najbardziej-wideo",
+     "played_seconds": 60.9,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-04/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -412,18 +413,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T07:30:26+01:00",
+     "tested_at": "2026-12-04T06:48:49+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-04/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T07:30:41+01:00",
+     "tested_at": "2026-12-04T06:49:04+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-04/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -432,7 +433,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 98.6
+   "speed_mbps": 78.8
   },
   {
    "id": "pia",
@@ -444,35 +445,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T07:31:16+01:00",
+     "tested_at": "2026-12-04T06:49:39+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 45,
+     "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-04/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-03T07:34:25+01:00",
+     "tested_at": "2026-12-04T06:52:14+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-03/pia-player.webp",
+     "shot": "data/shots/2026-12-04/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-03T07:35:37+01:00",
-     "url": "https://sport.tvp.pl/96840015/patryk-makuch-po-odpadnieciu-z-pucharu-polski-gorzka-porazka-wideo",
-     "played_seconds": 60.7,
-     "wait_seconds": 20,
+     "tested_at": "2026-12-04T06:53:26+01:00",
+     "url": "https://sport.tvp.pl/96851960/sts-puchar-polski-gornik-leczna-pozegnal-sie-z-rozgrywkami-kuba-wilk-to-boli-najbardziej-wideo",
+     "played_seconds": 61.1,
+     "wait_seconds": 25,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-03/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-04/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -480,18 +481,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T07:37:14+01:00",
+     "tested_at": "2026-12-04T06:55:14+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-03/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-04/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-03T07:37:29+01:00",
+     "tested_at": "2026-12-04T06:55:28+01:00",
      "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-03/pia-polsat.webp"
+     "vpn_flag": true,
+     "shot": "data/shots/2026-12-04/pia-polsat.webp"
     }
    },
    "exit": {
@@ -500,7 +501,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 74.2
+   "speed_mbps": 73.7
   }
  ],
  "services": [
@@ -535,5 +536,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-03T07:37:50+01:00"
+ "finished_at": "2026-12-04T06:55:50+01:00"
 }
