@@ -590,22 +590,22 @@
     "tvpsport": "ok"
    },
    "protonfree": {
-    "tvpvod": "ok",
-    "player": "unstable",
+    "tvpvod": "okr",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "surf": {
-    "tvpvod": "okr",
+    "tvpvod": "ok",
     "player": "ok",
     "tvpsport": "ok"
    },
    "expr": {
-    "tvpvod": "okr",
+    "tvpvod": "ok",
     "player": "ok",
     "tvpsport": "ok"
    },
    "cybr": {
-    "tvpvod": "ok",
+    "tvpvod": "okr",
     "player": "ok",
     "tvpsport": "ok"
    },
