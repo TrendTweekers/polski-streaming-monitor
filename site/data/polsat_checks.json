@@ -394,6 +394,43 @@
 "vpn": true,
 "c": "PL"
 }
+},
+"2026-12-05": {
+"nord": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"proton": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"protonfree": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"surf": {
+"s": "ok",
+"vpn": false,
+"c": "PL"
+},
+"expr": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+},
+"cybr": {
+"s": "ok",
+"vpn": false,
+"c": "PL"
+},
+"pia": {
+"s": "ok",
+"vpn": true,
+"c": "PL"
+}
 }
 }
 }
