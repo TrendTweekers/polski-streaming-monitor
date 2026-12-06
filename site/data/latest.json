@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "started_at": "2026-12-05T06:40:05+01:00",
+ "date": "2026-12-06",
+ "started_at": "2026-12-06T06:40:02+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T06:40:22+01:00",
+     "tested_at": "2026-12-06T06:40:19+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.9,
-     "wait_seconds": 181,
+     "wait_seconds": 186,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-06/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T06:44:36+01:00",
+     "tested_at": "2026-12-06T06:44:38+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "wait_seconds": 31,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-05/nord-player.webp"
+     "shot": "data/shots/2026-12-06/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T06:46:28+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
-     "played_seconds": 60.8,
+     "tested_at": "2026-12-06T06:46:21+01:00",
+     "url": "https://sport.tvp.pl/96895069/kinga-seweryn-po-przegranych-barazach-takie-momenty-nas-zbuduja-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-06/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,27 +55,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T06:51:02+01:00",
+     "tested_at": "2026-12-06T06:50:55+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-06/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T06:51:17+01:00",
+     "tested_at": "2026-12-06T06:51:10+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-05/nord-polsat.webp"
+     "shot": "data/shots/2026-12-06/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.162.x",
+    "ip": "187.15.160.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS137409 GSL Networks Pty LTD"
+    "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 69.5
+   "speed_mbps": 61.5
   },
   {
    "id": "proton",
@@ -87,39 +87,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T06:51:50+01:00",
+     "tested_at": "2026-12-06T06:51:44+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 20,
+     "played_seconds": 60.9,
+     "wait_seconds": 151,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-06/proton-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-05T06:53:40+01:00",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 25,
-     "resolution": "960x540",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-05/proton-player.webp"
-    },
-    "tvpsport": {
      "status": "unstable",
      "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-05T07:20:29+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
+     "tested_at": "2026-12-06T07:01:14+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
+     "wait_seconds": 41,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-06/proton-player.webp",
+     "attempts": 2
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-06T07:03:08+01:00",
+     "url": "https://sport.tvp.pl/96895069/kinga-seweryn-po-przegranych-barazach-takie-momenty-nas-zbuduja-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/proton-tvpsport.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-06/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -127,18 +127,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:25:13+01:00",
+     "tested_at": "2026-12-06T07:04:36+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-06/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:25:33+01:00",
+     "tested_at": "2026-12-06T07:04:51+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-05/proton-polsat.webp"
+     "shot": "data/shots/2026-12-06/proton-polsat.webp"
     }
    },
    "exit": {
@@ -147,7 +147,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 78.6
+   "speed_mbps": 67.6
   },
   {
    "id": "protonfree",
@@ -159,38 +159,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:26:32+01:00",
+     "tested_at": "2026-12-06T07:05:25+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 75,
+     "played_seconds": 60.9,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-06/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:29:17+01:00",
+     "tested_at": "2026-12-06T07:07:28+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 25,
-     "resolution": "960x540",
+     "played_seconds": 60.8,
+     "wait_seconds": 56,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-05/protonfree-player.webp"
+     "shot": "data/shots/2026-12-06/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:31:11+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
+     "tested_at": "2026-12-06T07:09:37+01:00",
+     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
      "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-06/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -198,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:34:22+01:00",
+     "tested_at": "2026-12-06T07:18:05+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-06/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:34:42+01:00",
+     "tested_at": "2026-12-06T07:18:20+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-05/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-06/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -218,7 +218,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 77.1
+   "speed_mbps": 69.9
   },
   {
    "id": "surf",
@@ -230,39 +230,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:35:41+01:00",
+     "tested_at": "2026-12-06T07:18:55+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
      "played_seconds": 60.8,
-     "wait_seconds": 181,
+     "wait_seconds": 186,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-05/surf-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-06/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:43:27+01:00",
+     "tested_at": "2026-12-06T07:23:14+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "wait_seconds": 41,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-05/surf-player.webp"
+     "shot": "data/shots/2026-12-06/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:45:20+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
-     "played_seconds": 60.8,
+     "tested_at": "2026-12-06T07:25:08+01:00",
+     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
+     "played_seconds": 60.9,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-06/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -270,18 +269,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:49:14+01:00",
+     "tested_at": "2026-12-06T07:27:22+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-06/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:49:29+01:00",
+     "tested_at": "2026-12-06T07:27:37+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-05/surf-polsat.webp"
+     "shot": "data/shots/2026-12-06/surf-polsat.webp"
     }
    },
    "exit": {
@@ -290,7 +289,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 71.2
+   "speed_mbps": 58.5
   },
   {
    "id": "expr",
@@ -300,40 +299,41 @@
    "tested": true,
    "services": {
     "tvpvod": {
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-06T07:31:15+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.5,
+     "wait_seconds": 15,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-06/expr-tvpvod.webp",
+     "attempts": 2
+    },
+    "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:50:08+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "tested_at": "2026-12-06T07:32:44+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-06/expr-player.webp"
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-06T07:34:40+01:00",
+     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
      "played_seconds": 60.5,
      "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/expr-tvpvod.webp"
-    },
-    "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-05T07:51:48+01:00",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 25,
-     "resolution": "960x540",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-05/expr-player.webp"
-    },
-    "tvpsport": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-05T07:53:42+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 5,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-05/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-06/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -341,18 +341,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:56:46+01:00",
+     "tested_at": "2026-12-06T07:37:37+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-06/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T07:57:01+01:00",
+     "tested_at": "2026-12-06T07:37:52+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-05/expr-polsat.webp"
+     "shot": "data/shots/2026-12-06/expr-polsat.webp"
     }
    },
    "exit": {
@@ -361,7 +361,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 82.7
+   "speed_mbps": 80.2
   },
   {
    "id": "cybr",
@@ -373,38 +373,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T07:58:01+01:00",
+     "tested_at": "2026-12-06T07:38:51+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 91,
+     "wait_seconds": 111,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-06/cybr-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-05T08:00:45+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-06T07:47:41+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 55,
+     "wait_seconds": 35,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-05/cybr-player.webp"
+     "shot": "data/shots/2026-12-06/cybr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T08:02:53+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
+     "tested_at": "2026-12-06T07:49:29+01:00",
+     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
      "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-06/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -412,18 +413,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T08:04:16+01:00",
+     "tested_at": "2026-12-06T07:50:57+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-06/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T08:04:30+01:00",
+     "tested_at": "2026-12-06T07:51:12+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-05/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-06/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -432,7 +433,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 97.6
+   "speed_mbps": 82.9
   },
   {
    "id": "pia",
@@ -444,35 +445,36 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T08:05:11+01:00",
+     "tested_at": "2026-12-06T07:51:50+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
      "played_seconds": 60.8,
-     "wait_seconds": 25,
+     "wait_seconds": 75,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-05/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-06/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-05T08:08:00+01:00",
+     "tested_at": "2026-12-06T07:57:11+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-05/pia-player.webp",
+     "shot": "data/shots/2026-12-06/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-05T08:09:12+01:00",
-     "url": "https://sport.tvp.pl/96880235/maciej-ambrosiewicz-po-remisie-ze-stala-mielec-cala-polska-przejechana-punkty-stracone-jest-niedosyt-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 25,
+     "tested_at": "2026-12-06T07:58:23+01:00",
+     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-05/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-06/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -480,18 +482,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T08:11:00+01:00",
+     "tested_at": "2026-12-06T08:00:27+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-05/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-06/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-05T08:11:15+01:00",
+     "tested_at": "2026-12-06T08:00:41+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-05/pia-polsat.webp"
+     "shot": "data/shots/2026-12-06/pia-polsat.webp"
     }
    },
    "exit": {
@@ -500,7 +502,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 70.5
+   "speed_mbps": 59.6
   }
  ],
  "services": [
@@ -535,5 +537,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-05T08:11:36+01:00"
+ "finished_at": "2026-12-06T08:01:02+01:00"
 }
