@@ -19,7 +19,7 @@ CHECKED = "16.11.2026"
 PRICED = "3.12.2026"  # prices and Black Friday offers read from the provider pages (out/bf.py)
 PUBLISHED = "2026-11-10"
 MODIFIED = "2026-11-10"
-PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-02", "/skoki-narciarskie-za-granica": "2026-12-03"}  # pages changed after MODIFIED
+PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-07", "/skoki-narciarskie-za-granica": "2026-12-03"}  # pages changed after MODIFIED
 INDEXABLE = True  # set True when the owner opens the site to search engines
 # Pages kept out of search until they have enough substance of their own.
 NOINDEX = {"/wyniki-testow", "/prywatnosc", "/odznaka"}
@@ -1854,6 +1854,39 @@ def pbg_table():
 <p class="muted small">Liczby to dni testu. „Polski adres”: Polsat Box Go uznał adres z VPN za polski. „Oznaczony jako VPN”: w danych sesji Polsat zapisał, że to adres VPN. Surfshark i CyberGhost nie mają jeszcze wyniku: Surfshark testujemy od 3.12.2026.</p>'''
 
 
+_pbgp = SITE / "data" / "pbg_play.json"
+PBGP = json.loads(_pbgp.read_text()) if _pbgp.exists() else {"days": {}}
+PBGP_TXT = {"ok": "Kanał działał", "blocked": "Błąd, kanał nie ruszył", "noload": "Strona się nie wczytała", "noplay": "Kanał nie ruszył"}
+
+
+def pbg_play_table():
+    days = sorted(PBGP["days"])
+    if not days:
+        return ""
+    rows = ""
+    for pid, nm in PBG_NAMES:
+        rs = [(d, PBGP["days"][d][pid]) for d in days if pid in PBGP["days"][d]]
+        if not rs:
+            continue
+        ok = sum(1 for _, r in rs if r == "ok")
+        cells = "".join(f'<td class="{'ok' if r == 'ok' else 'bad'}">{'✓' if r == 'ok' else '✗'}</td>' for _, r in rs)
+        ld, lr = rs[-1]
+        rows += f"<tr><td><b>{nm}</b></td><td>{ok} z {len(rs)}</td>{cells}<td>{PBGP_TXT[lr]}</td></tr>"
+    head = "".join(f"<th>{d[8:10]}.{d[5:7]}</th>" for d in days)
+    untested = ", ".join(nm for pid, nm in PBG_NAMES if not any(pid in PBGP["days"][d] for d in days))
+    return f'''<div class="scrollx keep"><table class="mini3"><thead><tr><th>VPN</th><th>Kanał działał</th>{head}<th>Ostatni test</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="muted small">Zalogowane konto z pakietem Polsat Lovers, kanał Polsat na żywo, serwer VPN w Polsce, test codziennie ok. 19:15. „Błąd”: Polsat Box Go pokazał komunikat „Wystąpił błąd”, a serwer wideo odmówił wysłania obrazu. „Strona się nie wczytała”: strona kanału ładowała się bez końca i nie pokazała przycisku „Oglądam”. 7.12.2026 sprawdziliśmy to jeszcze raz, z czekaniem 2 minuty: wynik ten sam.{(" " + untested + ": bez testu odtwarzania.") if untested else ""}</p>'''
+
+
+def pbg_play_summary():
+    days = sorted(PBGP["days"])
+    if not days:
+        return ""
+    tot = sum(len(PBGP["days"][d]) for d in days)
+    ok = sum(1 for d in days for r in PBGP["days"][d].values() if r == "ok")
+    return f"{len(days)} dni testu odtwarzania ({days[0][8:10]}.{days[0][5:7]}–{days[-1][8:10]}.{days[-1][5:7]}): kanał Polsat ruszył w {ok} z {tot} prób. Wynik zmienia się z dnia na dzień, także dla tego samego VPN."
+
+
 def pbg_cta():
     """Partner buttons for the paid VPNs that Polsat Box Go saw as Polish in the last check. Ranking order, never commission order."""
     days = sorted(PBG["days"])
@@ -1862,16 +1895,20 @@ def pbg_cta():
         ds = [d for d in days if pid in PBG["days"][d]]
         if not ds or PBG["days"][ds[-1]][pid]["s"] != "ok":
             continue
+        pd = [d for d in sorted(PBGP["days"]) if pid in PBGP["days"][d]]
+        if not pd or PBGP["days"][pd[-1]][pid] != "ok":
+            continue
         pl = sum(1 for d in ds if PBG["days"][d][pid]["s"] == "ok")
+        pok = sum(1 for d in pd if PBGP["days"][d][pid] == "ok")
         pr = PROFILE[pid]
         url = next(f[2] for f in FACTS if f[0] == pid)
         rows += (f'<div class="prow"><img src="{LOGOS[pid]}" alt="" width="34" height="34"><b>{AFF_NAMES[pid]}</b>'
-                 f'<span><em>Polski adres w Polsat Box Go</em>{pl} z {len(ds)} dni testu</span><span><em>Cena</em>{pr["price"]} {pr["unit"]}</span>'
+                 f'<span><em>Kanał działał</em>{pok} z {len(pd)} dni testu</span><span><em>Cena</em>{pr["price"]} {pr["unit"]}</span>'
                  f'<span class="pcta"><a class="btn" {plink(pid, url)}>Zobacz ofertę {AFF_NAMES[pid]}</a>{aff_note(pid)}</span></div>')
     if not rows:
         return ""
     return f"""<section class="results"><div class="wrap narrowpad">
-  <div class="shead"><h2>VPN, które testujemy z Polsat Box Go</h2><p>Płatne VPN, które w ostatnim teście dały polski adres w Polsat Box Go. Kolejność jak w <a href="/porownanie-vpn">rankingu</a>.</p></div>
+  <div class="shead"><h2>VPN, które testujemy z Polsat Box Go</h2><p>Płatne VPN, z którymi kanał Polsat działał w ostatnim teście odtwarzania. Kolejność jak w <a href="/porownanie-vpn">rankingu</a>.</p></div>
   <div class="pstrip">{rows}</div>
 </div></section>"""
 
@@ -1888,29 +1925,34 @@ def pbg_summary():
 
 
 PAGES["/polsat-box-go-za-granica"] = ("Polsat Box Go za granicą: codzienny test VPN | Polski Streaming",
-    "Polsat Box Go za granicą przez VPN: codzienny test, czy serwis uznaje adres z VPN za polski. Wyniki dla NordVPN, Proton VPN, PIA i ExpressVPN, pakiet Polonia.",
+    "Polsat Box Go za granicą przez VPN: test odtwarzania na zalogowanym koncie i codzienny test adresu. Wyniki dla NordVPN, Proton VPN, PIA i Surfshark, pakiet Polonia.",
     band('<a href="/">Polska telewizja za granicą</a> / Polsat Box Go', "Polsat Box Go za granicą: test VPN",
-         "Codziennie sprawdzamy, czy Polsat Box Go uznaje adres z każdego VPN za polski. Mamy płatny pakiet Polsat Lovers i niedługo dodamy test odtwarzania filmu.",
-         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>2 grudnia 2026</b></span></div>', image="livingroom")
+         "Na płatnym koncie Polsat Lovers włączamy kanał Polsat przez każdy VPN. Codziennie sprawdzamy też, czy Polsat Box Go uznaje adres z VPN za polski.",
+         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>7 grudnia 2026</b></span></div>', image="livingroom")
     + prose(f"""
-<h2>Polsat Box Go przez VPN: wynik testu</h2>
+<h2>Polsat Box Go przez VPN: test odtwarzania</h2>
+<p><b>{pbg_play_summary()}</b></p>
+{pbg_play_table()}
+<p>Najlepiej wypadły Proton VPN (płatny) i PIA. NordVPN działał w 2 z 4 dni. Z darmowym Proton VPN kanał nie ruszył ani razu. Z Surfshark strona kanału nie wczytała się w żadnym z naszych testów. Polsat zapisuje też, że adres należy do VPN, ale to samo oznaczenie widzieliśmy w dni, w które kanał działał, i w dni, w które nie działał.</p>
+
+<h2>Codzienny test adresu</h2>
 <p><b>{pbg_summary()}</b></p>
 {pbg_table()}
 
 <h2>Jak zacząć: 3 kroki</h2>
 <ol>
   <li><b>Konto i pakiet.</b> Załóż konto na polsatboxgo.pl i kup pakiet. My kupiliśmy najtańszy, Polsat Lovers (20 zł za 30 dni, 77 kanałów).</li>
-  <li><b>VPN z serwerem w Polsce.</b> Włącz w aplikacji VPN serwer w Polsce, najlepiej w Warszawie. W tabeli wyżej widać, które VPN Polsat Box Go uznaje za polski adres.</li>
-  <li><b>Otwórz Polsat Box Go.</b> Zaloguj się dopiero po włączeniu VPN. Gdy serwis nadal widzi Cię za granicą, wybierz inny serwer w Polsce i odśwież stronę.</li>
+  <li><b>VPN z serwerem w Polsce.</b> Włącz w aplikacji VPN serwer w Polsce. W tabeli wyżej widać, z którymi VPN kanał działał w naszym teście.</li>
+  <li><b>Otwórz Polsat Box Go.</b> Zaloguj się dopiero po włączeniu VPN. Gdy pojawi się „Wystąpił błąd”, wybierz inny serwer w Polsce i odśwież stronę.</li>
 </ol>
 
 <h2>Polsat Box Go nie działa za granicą?</h2>
 <p>Najczęstsza przyczyna to zagraniczny adres IP. Polsat Box Go sprawdza, z jakiego kraju jest adres. W naszym teście bez VPN, z serwera w USA (19.11.2026), Polsat uznał adres za zagraniczny. Przez VPN z serwerem w Polsce ten sam test daje polski adres, co widać w tabeli wyżej.</p>
-<p>Gdy serwis nie działa mimo VPN, sprawdź, czy VPN jest naprawdę połączony z serwerem w Polsce, i odśwież stronę po zmianie serwera. Jeśli to nie pomoże, wybierz inny serwer w Polsce albo inny VPN z tabeli.</p>
+<p>Polski adres to jednak nie wszystko. W naszym teście odtwarzania Polsat Box Go kilka razy uznał adres za polski, a mimo to pokazał „Wystąpił błąd” i kanał nie ruszył. Gdy tak się stanie, zmień serwer w Polsce i odśwież stronę. Jeśli to nie pomoże, spróbuj innego VPN z tabeli.</p>
 
 <h2>Co dokładnie testujemy</h2>
-<p>Bot łączy się z serwerem VPN w Polsce i otwiera polsatboxgo.pl. Polsat zapisuje w danych sesji, z jakiego kraju jest adres i czy uważa go za adres VPN. Bot odczytuje te dwie informacje. To pierwszy warunek oglądania: gdy Polsat uzna adres za zagraniczny, film nie ruszy.</p>
-<p>To jeszcze nie jest test odtwarzania. 2.12.2026 kupiliśmy pakiet Polsat Lovers (20 zł za 30 dni). Logowanie bota zatrzymała ochrona przed botami (reCAPTCHA), więc konto zalogujemy ręcznie. Wtedy bot zacznie codziennie włączać film, tak jak w <a href="/tvp-vod-za-granica">TVP VOD</a> i <a href="/player-za-granica">Playerze</a>, a wynik pojawi się na tej stronie.</p>
+<p><b>Test odtwarzania.</b> 2.12.2026 kupiliśmy pakiet Polsat Lovers (20 zł za 30 dni). 3.12.2026 zalogowaliśmy konto ręcznie, w zwykłym oknie przeglądarki. Potem bot przez każdy VPN otwierał kanał Polsat, klikał „Oglądam” i przez 15 sekund sprawdzał, czy obraz leci. Zapisywał też, czy serwer wideo wysłał obraz, czy odmówił. ExpressVPN i CyberGhost nie mają jeszcze tego testu.</p>
+<p><b>Test adresu.</b> Bot łączy się z serwerem VPN w Polsce i otwiera polsatboxgo.pl. Polsat zapisuje w danych sesji, z jakiego kraju jest adres i czy uważa go za adres VPN. Bot odczytuje te dwie informacje każdego dnia.</p>
 <p>Bez VPN, z serwera w USA (19.11.2026), Polsat Box Go uznał adres za zagraniczny.</p>
 
 <h2>Inne sposoby</h2>
@@ -1921,7 +1963,7 @@ PAGES["/polsat-box-go-za-granica"] = ("Polsat Box Go za granicą: codzienny test
 <h3>VPN z serwerem w Polsce</h3>
 <!--flow:polsat-->
 <p><a class="btn" href="/porownanie-vpn">Zobacz ranking VPN z serwerem w Polsce</a></p>
-""", "prosec", brief([("Konto", "Wymagane"), ("Nasz pakiet", "Polsat Lovers, 20 zł"), ("Test dostępu", "Codziennie"), ("Test odtwarzania", "Wkrótce")],
+""", "prosec", brief([("Konto", "Wymagane"), ("Nasz pakiet", "Polsat Lovers, 20 zł"), ("Test adresu", "Codziennie"), ("Test odtwarzania", "3–6.12.2026")],
                      [("/wyniki-testow", "Wszystkie wyniki"), ("/tvp-vod-za-granica", "TVP VOD za granicą"), ("/porownanie-vpn", "Porównanie VPN")]))
     + pbg_cta(),
     "article", [("/", "Polska telewizja za granicą"), ("/polsat-box-go-za-granica", "Polsat Box Go")])
@@ -2301,7 +2343,7 @@ PAGES["/prywatnosc"] = ("Prywatność | Polski Streaming",
     "page", [("/", "Polska telewizja za granicą"), ("/prywatnosc", "Prywatność")])
 
 EXTRA_CSS = """
-.pic{margin:20px 0 24px}.pic img{display:block;width:100%;height:auto;border-radius:10px}.pic figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+td.ok{color:var(--ok);font-weight:700;text-align:center}td.bad{color:var(--bad);font-weight:700;text-align:center}.pic{margin:20px 0 24px}.pic img{display:block;width:100%;height:auto;border-radius:10px}.pic figcaption{font-size:12px;color:var(--muted);margin-top:6px}
 /* today box on /wyniki-testow */
 .tdy{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:22px 24px}
 .tbig{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:6px}

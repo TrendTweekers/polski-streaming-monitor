@@ -1,0 +1,34 @@
+{
+ "channel": "Polsat (kanał na żywo)",
+ "note": "Zalogowane konto Polsat Lovers, serwer VPN w Polsce, test ok. 19:15",
+ "days": {
+  "2026-12-03": {
+   "nord": "blocked",
+   "proton": "blocked",
+   "protonfree": "blocked",
+   "surf": "blocked",
+   "pia": "blocked"
+  },
+  "2026-12-04": {
+   "nord": "ok",
+   "proton": "ok",
+   "protonfree": "blocked",
+   "surf": "noload",
+   "pia": "ok"
+  },
+  "2026-12-05": {
+   "nord": "ok",
+   "proton": "ok",
+   "protonfree": "blocked",
+   "surf": "noload",
+   "pia": "ok"
+  },
+  "2026-12-06": {
+   "nord": "blocked",
+   "proton": "ok",
+   "protonfree": "blocked",
+   "surf": "noload",
+   "pia": "ok"
+  }
+ }
+}
