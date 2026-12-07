@@ -19,7 +19,7 @@ CHECKED = "16.11.2026"
 PRICED = "3.12.2026"  # prices and Black Friday offers read from the provider pages (out/bf.py)
 PUBLISHED = "2026-11-10"
 MODIFIED = "2026-11-10"
-PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-07", "/skoki-narciarskie-za-granica": "2026-12-03"}  # pages changed after MODIFIED
+PAGE_MOD = {"/polsat-box-go-za-granica": "2026-12-07", "/skoki-narciarskie-za-granica": "2026-12-07", "/turniej-czterech-skoczni-za-granica": "2026-12-07"}  # pages changed after MODIFIED
 INDEXABLE = True  # set True when the owner opens the site to search engines
 # Pages kept out of search until they have enough substance of their own.
 NOINDEX = {"/wyniki-testow", "/prywatnosc", "/odznaka"}
@@ -919,7 +919,8 @@ def guides_grid():
                      ("/tvp-sport-za-granica", "Jak oglądać TVP Sport za granicą", "Materiały wideo a transmisje na żywo, wynik testu i liczby z pomiarów."),
                      ("/tvp-na-zywo-za-granica", "TVP 1 i TVP 2 na żywo za granicą", "Test z USA: co jest zablokowane, co gra bez VPN i dwie próby przez VPN."),
                      ("/polsat-box-go-za-granica", "Jak oglądać Polsat Box Go za granicą", "Co działa w Unii Europejskiej i pakiet dla widzów za granicą."),
-                     ("/skoki-narciarskie-za-granica", "Skoki narciarskie za granicą", "Wisła i Zakopane w TVP, Turniej Czterech Skoczni w TVN i Eurosporcie, ceny i test.")]),
+                     ("/skoki-narciarskie-za-granica", "Skoki narciarskie za granicą", "Zakopane w TVP, Puchar Świata w Eurosporcie, TVN i Playerze, ceny i test."),
+                     ("/turniej-czterech-skoczni-za-granica", "Turniej Czterech Skoczni za granicą", "Godziny konkursów kobiet i mężczyzn, czas w Twoim kraju, nadawcy i test Playera.")]),
         ("Komunikaty błędów", [("/tvp-vod-material-niedostepny-w-twoim-kraju", "TVP VOD: „materiał jest niedostępny w Twoim kraju”", "Jak wygląda komunikat, skąd się bierze i trzy wyjścia."),
                                ("/player-niedostepny-w-twojej-lokalizacji", "„Player jest niedostępny w Twojej lokalizacji”", "Blokada całego serwisu poza Unią i co da się zrobić."),
                                ("/tvp-sport-material-niedostepny", "TVP Sport: „materiał jest niedostępny”", "Trzy wersje komunikatu i próba przed meczem.")]),
@@ -1992,11 +1993,11 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
     "Skoki narciarskie za granicą w sezonie 2026/27: Wisła i Zakopane w TVP, Turniej Czterech Skoczni w TVN, Eurosporcie i Playerze. Ceny i codzienny test VPN.",
     band('<a href="/">Polska telewizja za granicą</a> / Skoki narciarskie', "Skoki narciarskie za granicą: gdzie oglądać",
          "Konkursy w Polsce pokazuje TVP, a zagraniczne Eurosport, TVN, Player i HBO Max. Codziennie testujemy TVP Sport i Player przez VPN z serwerem w Polsce.",
-         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>3 grudnia 2026</b></span><span>Ostatni test: <b id="last">{LAST}</b></span></div>',
+         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>7 grudnia 2026</b></span><span>Ostatni test: <b id="last">{LAST}</b></span></div>',
          figure='<div><img class="hero" src="/img/skoki-hero.webp" srcset="/img/skoki-hero-sm.webp 887w, /img/skoki-hero.webp 1672w" sizes="(max-width:820px) 100vw, 640px" width="1672" height="836" '
                 'alt="Skoki narciarskie: skoczek w locie podczas wieczornego konkursu Pucharu Świata"><div class="credit">Ilustracja. To nie jest zdjęcie z zawodów.</div></div>')
     + prose("""
-<p class="answer"><b>Krótka odpowiedź.</b> Wisłę (4–6 grudnia) i Zakopane (16–17 stycznia) obejrzysz za darmo w TVP Sport i na sport.tvp.pl, ale tylko z polskim adresem IP. Turniej Czterech Skoczni i inne konkursy za granicą pokazują Eurosport 1, TVN, Player i HBO Max. Z zagranicy masz trzy drogi: pakiet kupiony w Polsce na krótki wyjazd w UE, Player International albo VPN z serwerem w Polsce.</p>
+<p class="answer"><b>Krótka odpowiedź.</b> Konkursy w Zakopanem (16–17 stycznia) obejrzysz za darmo w TVP Sport i na sport.tvp.pl, ale tylko z polskim adresem IP. Turniej Czterech Skoczni i inne konkursy za granicą pokazują Eurosport 1, TVN, Player i HBO Max. Z zagranicy masz trzy drogi: pakiet kupiony w Polsce na krótki wyjazd w UE, Player International albo VPN z serwerem w Polsce.</p>
 
 <h2>Kto pokazuje skoki w sezonie 2026/27</h2>
 <div class="scrollx keep"><table class="mini3"><thead><tr><th>Zawody</th><th>Telewizja</th><th>Internet</th></tr></thead><tbody>
@@ -2011,9 +2012,8 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
 <h2>Najbliższe konkursy</h2>
 <figure class="pic"><img src="/img/skoki-kibice.webp" width="600" height="334" loading="lazy" alt="Kibice z biało-czerwonymi flagami pod skocznią podczas konkursu Pucharu Świata"><figcaption>Ilustracja. To nie jest zdjęcie z zawodów.</figcaption></figure>
 <ul>
-  <li><b>Wisła, 4–6 grudnia:</b> kobiety w piątek i sobotę, mężczyźni w sobotę i niedzielę. TVP.</li>
   <li><b>Titisee-Neustadt, 11–13 grudnia</b> i <b>Engelberg, 19–20 grudnia:</b> Eurosport, Player, HBO Max.</li>
-  <li><b>Turniej Czterech Skoczni, mężczyźni:</b> 29.12 Oberstdorf, 1.01 Garmisch-Partenkirchen, 3.01 Innsbruck, 6.01 Bischofshofen.</li>
+  <li><b>Turniej Czterech Skoczni, mężczyźni:</b> 29.12 Oberstdorf, 1.01 Garmisch-Partenkirchen, 3.01 Innsbruck, 6.01 Bischofshofen. Godziny i nadawców zebraliśmy na stronie <a href="/turniej-czterech-skoczni-za-granica">Turniej Czterech Skoczni za granicą</a>.</li>
   <li><b>Turniej Czterech Skoczni, kobiety:</b> 28.12, 31.12, 2.01 i 5.01.</li>
   <li><b>Zakopane, 16–17 stycznia:</b> konkurs drużynowy i indywidualny. TVP.</li>
 </ul>
@@ -2036,14 +2036,14 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
 <p>Player odsyła wtedy do pakietu Player International. Na jego liście kanałów na żywo nie ma TVN ani Eurosportu, więc skoków z TVN i Eurosportu w nim nie ma.</p>
 <h3>3. VPN z serwerem w Polsce</h3>
 <!--flow:tvpsport-->
-<p>Z polskim adresem IP TVP Sport i Player działają jak w kraju. Dla konkursów w Wiśle i Zakopanem nie potrzebujesz żadnego pakietu. Jeśli zobaczysz komunikat o niedostępności w Twoim kraju, <a href="/tvp-sport-material-niedostepny">tu opisujemy, co zrobić</a>.</p>
-""", "prosec", brief([("Wisła i Zakopane", "TVP Sport, bez opłat"), ("Turniej Czterech Skoczni", "Eurosport 1, TVN, Player, HBO Max"), ("Najbliższe zawody", "Wisła, 4–6 grudnia"), ("Nasz test", "TVP Sport i Player, codziennie")],
-                     [("/tvp-sport-za-granica", "TVP Sport za granicą"), ("/player-za-granica", "Player za granicą"), ("/porownanie-vpn", "Ranking VPN")]))
-    + svc_result("tvpsport", "TVP Sport", "Bot włącza najnowszy materiał wideo z sport.tvp.pl i sprawdza, czy gra. To ten sam serwis, który pokaże konkursy w Wiśle i Zakopanem.")
+<p>Z polskim adresem IP TVP Sport i Player działają jak w kraju. Dla konkursów w Zakopanem nie potrzebujesz żadnego pakietu. Jeśli zobaczysz komunikat o niedostępności w Twoim kraju, <a href="/tvp-sport-material-niedostepny">tu opisujemy, co zrobić</a>.</p>
+""", "prosec", brief([("Wisła i Zakopane", "TVP Sport, bez opłat"), ("Turniej Czterech Skoczni", "Eurosport 1, TVN, Player, HBO Max"), ("Najbliższe zawody", "Titisee-Neustadt, 11–13 grudnia"), ("Nasz test", "TVP Sport i Player, codziennie")],
+                     [("/turniej-czterech-skoczni-za-granica", "Turniej Czterech Skoczni"), ("/tvp-sport-za-granica", "TVP Sport za granicą"), ("/porownanie-vpn", "Ranking VPN")]))
+    + svc_result("tvpsport", "TVP Sport", "Bot włącza najnowszy materiał wideo z sport.tvp.pl i sprawdza, czy gra. To ten sam serwis, który pokaże konkursy w Zakopanem.")
     + svc_result("player", "Player", "Bot włącza najnowszy darmowy odcinek „Faktów” bez logowania i sprawdza, czy gra 60 sekund.")
     + prose('<p class="note">Testujemy codziennie materiały wideo z TVP Sport i Playera, a nie transmisje skoków na żywo. Transmisje na żywo sprawdzimy podczas Turnieju Czterech Skoczni i dopiszemy wynik na tej stronie.</p>', "prosec")
     + ski_cta()
-    + steps("Jak obejrzeć konkurs w Wiśle z zagranicy", "TVP Sport nie wymaga konta.", [
+    + steps("Jak obejrzeć konkurs w Zakopanem z zagranicy", "TVP Sport nie wymaga konta.", [
         ("Włącz VPN i wybierz serwer w Polsce", "TVP Sport sprawdza adres IP przy starcie transmisji, więc VPN musi działać wcześniej."),
         ("Otwórz sport.tvp.pl", "Transmisje są w dziale z relacjami na żywo i w aplikacji TVP Sport."),
         ("Wybierz transmisję ze skoków", "Kwalifikacje i konkursy kobiet są zwykle w TVP Sport, konkursy mężczyzn także w TVP1."),
@@ -2052,8 +2052,106 @@ PAGES["/skoki-narciarskie-za-granica"] = ("Skoki narciarskie za granicą: gdzie 
            ("Kto pokazuje Turniej Czterech Skoczni 2026/27?", "Eurosport 1 i TVN, a w internecie Player i HBO Max. Konkursy mężczyzn: 29 grudnia Oberstdorf, 1 stycznia Garmisch-Partenkirchen, 3 stycznia Innsbruck, 6 stycznia Bischofshofen."),
            ("Czy Player International ma skoki narciarskie?", "Na liście kanałów na żywo Player International nie ma TVN ani Eurosportu. Są TVN24, iTVN i iTVN Extra."),
            ("Czy pakiet Playera działa na wyjeździe?", "Tak, w całej Unii Europejskiej, w Norwegii, Islandii i Liechtensteinie, jeśli pakiet kupiono w Polsce. Przy stałym pobycie za granicą Player odsyła do Player International."),
-           ("Kiedy są skoki w Wiśle?", "4–6 grudnia 2026. Kobiety skaczą w piątek i sobotę, mężczyźni w sobotę i niedzielę. Pokazuje TVP.")]),
+           ("Kiedy są skoki w Zakopanem?", "16–17 stycznia 2027: konkurs drużynowy i indywidualny. Pokazuje TVP.")]),
     "article", [("/", "Polska telewizja za granicą"), ("/skoki-narciarskie-za-granica", "Skoki narciarskie")])
+
+
+TCS_ROWS = [
+    ("28.12", "pon.", "Oberstdorf", [("Kwalifikacje kobiet", "13:30"), ("Konkurs kobiet", "15:15"), ("Kwalifikacje mężczyzn", "17:45")]),
+    ("29.12", "wt.", "Oberstdorf", [("Konkurs mężczyzn", "16:30")]),
+    ("31.12", "czw.", "Garmisch-Partenkirchen", [("Kwalifikacje kobiet", "12:15"), ("Konkurs kobiet", "14:00"), ("Kwalifikacje mężczyzn", "16:30")]),
+    ("1.01", "pt.", "Garmisch-Partenkirchen", [("Konkurs mężczyzn", "16:30")]),
+    ("2.01", "sob.", "Innsbruck", [("Kwalifikacje kobiet", "13:30"), ("Konkurs kobiet", "15:30"), ("Kwalifikacje mężczyzn", "17:45")]),
+    ("3.01", "niedz.", "Innsbruck", [("Konkurs mężczyzn", "16:30")]),
+    ("5.01", "wt.", "Bischofshofen", [("Kwalifikacje kobiet", "12:15"), ("Konkurs kobiet", "14:15"), ("Kwalifikacje mężczyzn", "16:40")]),
+    ("6.01", "śr.", "Bischofshofen", [("Konkurs mężczyzn", "16:30")]),
+]
+
+
+def tcs_table():
+    rows = ""
+    for d, wd, place, evs in TCS_ROWS:
+        ev = "<br>".join((f"<b>{n}</b>" if n.startswith("Konkurs") else n) + f" {t}" for n, t in evs)
+        rows += f"<tr><td><b>{d}</b> {wd}<br><small class=\"muted\">{place}</small></td><td>{ev}</td></tr>"
+    return f'<div class="scrollx keep"><table class="mini3"><thead><tr><th>Dzień i miejsce</th><th>Godzina (czas polski)</th></tr></thead><tbody>{rows}</tbody></table></div>'
+
+
+def tcs_cta():
+    """Partner buttons for paid VPNs where Player worked in the last test. Ranking order, never commission order."""
+    rows = ""
+    for p in sorted([x for x in tested() if x["id"] in RANK and x.get("plan") == "plan płatny"], key=lambda x: RANK[x["id"]]):
+        r = p["services"].get("player")
+        if not r or shown(p, r) not in ("ok", "okr"):
+            continue
+        pid, pr = p["id"], PROFILE[p["id"]]
+        url = next(f[2] for f in FACTS if f[0] == pid)
+        rows += (f'<div class="prow"><img src="{LOGOS[pid]}" alt="" width="34" height="34"><b>{AFF_NAMES[pid]}</b>'
+                 f'<span><em>Player</em>działał w teście {LAST[:10]}</span><span><em>Cena</em>{pr["price"]} {pr["unit"]}</span>'
+                 f'<span class="pcta"><a class="btn" {plink(pid, url)}>Zobacz ofertę {AFF_NAMES[pid]}</a>{aff_note(pid)}</span></div>')
+    if not rows:
+        return ""
+    return f"""<section class="results"><div class="wrap narrowpad">
+  <div class="shead"><h2>VPN, z którymi działał Player</h2><p>Płatne VPN, z którymi Player zagrał w ostatnim teście. Kolejność jak w <a href="/porownanie-vpn">rankingu</a>.</p></div>
+  <div class="pstrip">{rows}</div>
+</div></section>"""
+
+
+PAGES["/turniej-czterech-skoczni-za-granica"] = ("Turniej Czterech Skoczni za granicą 2026/27: gdzie oglądać, godziny | Polski Streaming",
+    "Turniej Czterech Skoczni 2026/27 za granicą: terminy i godziny konkursów kobiet i mężczyzn, czas w UK, USA i Australii, gdzie oglądać i nasz test Playera przez VPN.",
+    band('<a href="/">Polska telewizja za granicą</a> / <a href="/skoki-narciarskie-za-granica">Skoki narciarskie</a> / Turniej Czterech Skoczni', "Turniej Czterech Skoczni za granicą",
+         "75. Turniej Czterech Skoczni trwa od 28 grudnia do 6 stycznia, a kobiety skaczą w nim pierwszy raz. Tu masz wszystkie godziny, nadawców i nasz codzienny test Playera z zagranicy.",
+         f'<div class="when mono">{BYLINE}<span>Aktualizacja: <b>7 grudnia 2026</b></span><span>Ostatni test: <b id="last">{LAST}</b></span></div>',
+         figure='<div><img class="hero" src="/img/skoki-gory.webp" width="1206" height="335" alt="Skoczek narciarski w locie nad skocznią w Alpach"><div class="credit">Ilustracja. To nie jest zdjęcie z zawodów.</div></div>')
+    + prose(f"""
+<p class="answer"><b>Krótka odpowiedź.</b> Konkursy mężczyzn są 29 grudnia, 1, 3 i 6 stycznia, zawsze o 16:30 czasu polskiego. W dwóch poprzednich sezonach Turniej pokazywały TVN i Eurosport 1, a w internecie Player i HBO Max. TVP nie pokazuje Turnieju. Z zagranicy potrzebujesz pakietu z Polski na wyjazd w UE albo VPN z serwerem w Polsce.</p>
+
+<h2>Terminy i godziny Turnieju 2026/27</h2>
+{tcs_table()}
+<p>Przed każdym konkursem mężczyzn jest seria próbna o 15:00. Kobiety mają swój pierwszy Turniej Czterech Skoczni: skaczą zawsze dzień przed mężczyznami, na tych samych skoczniach.</p>
+<p class="muted small">Godziny według organizatora: <a href="https://www.vierschanzentournee.com/en/oberstdorf/" target="_blank" rel="nofollow noopener">Oberstdorf</a>, <a href="https://www.vierschanzentournee.com/en/garmisch-partenkirchen/" target="_blank" rel="nofollow noopener">Garmisch-Partenkirchen</a>, <a href="https://www.vierschanzentournee.com/en/innsbruck/" target="_blank" rel="nofollow noopener">Innsbruck</a>, <a href="https://www.vierschanzentournee.com/en/bischofshofen/" target="_blank" rel="nofollow noopener">Bischofshofen</a>. Turniej kobiet: <a href="https://www.fis-ski.com/ski-jumping/news/2025-26/first-womens-four-hills-tournament-confirmed-at-fis-spring-meetings" target="_blank" rel="nofollow noopener">FIS</a>. Sprawdzone 7.12.2026.</p>
+
+<h2>O której to u Ciebie</h2>
+<p>Konkursy mężczyzn startują o 16:30 czasu polskiego. Tak wygląda to w krajach, gdzie mieszka najwięcej Polaków:</p>
+<div class="scrollx keep"><table class="mini3"><thead><tr><th>Kraj</th><th>Konkurs mężczyzn</th></tr></thead><tbody>
+<tr><td>Niemcy, Holandia, Belgia, Norwegia, Szwecja, Austria, Francja, Hiszpania, Włochy</td><td>16:30</td></tr>
+<tr><td>Wielka Brytania, Irlandia, Portugalia</td><td>15:30</td></tr>
+<tr><td>USA (Nowy Jork, Chicago)</td><td>10:30 w Nowym Jorku, 9:30 w Chicago</td></tr>
+<tr><td>Kanada (Toronto)</td><td>10:30</td></tr>
+<tr><td>Australia (Sydney)</td><td>2:30 w nocy, następnego dnia</td></tr>
+</tbody></table></div>
+
+<h2>Kto pokazuje Turniej</h2>
+<div class="scrollx keep"><table class="mini3"><thead><tr><th>Sezon</th><th>Telewizja</th><th>Internet</th></tr></thead><tbody>
+<tr><td><b>2024/25</b></td><td>TVN i Eurosport 1 (kwalifikacje tylko Eurosport 1)</td><td>Player, Max</td></tr>
+<tr><td><b>2025/26</b></td><td>TVN, Eurosport 1</td><td>Player, HBO Max</td></tr>
+<tr><td><b>2026/27</b></td><td>Cały sezon Pucharu Świata jest w Eurosporcie, a konkursy także w TVN</td><td>Player, HBO Max</td></tr>
+</tbody></table></div>
+<p>Nadawcy nie ogłosili jeszcze osobno planu transmisji Turnieju 2026/27. Dopiszemy go tutaj, gdy się pojawi. TVP ma prawa tylko do konkursów w Polsce, czyli Wisły i Zakopanego.</p>
+<p class="muted small">Źródła: <a href="https://gsmonline.pl/artykuly/startuje-73-turniej-czterech-skoczni-transmisje-w-tvn-eurosport-1-i-max" target="_blank" rel="nofollow noopener">GSMONLINE, 27.12.2024</a>, <a href="https://www.tvp.info/90691644/turniej-czterech-skoczni-20252026-terminarz-kiedy-i-o-ktorej-godzinie-sa-konkursy-gdzie-je-ogladac" target="_blank" rel="nofollow noopener">tvp.info o Turnieju 2025/26</a>, <a href="https://www.flashscore.pl/wiadomosci/puchar-swiata-w-skokach-narciarskich-2026-27-kalendarz-transmisja-kadra/Chqk1LBC/" target="_blank" rel="nofollow noopener">Flashscore o sezonie 2026/27</a>.</p>
+
+<h2>Ile to kosztuje</h2>
+<p>TVN jest kanałem ogólnodostępnym w Polsce, ale w internecie oglądasz go w Playerze, gdzie kanały na żywo są płatną opcją. HBO Max kosztuje od 29,99 zł za miesiąc, a pakiet dodatkowy Sport 15 zł za miesiąc. Wszystkie ceny Playera i HBO Max zebraliśmy na stronie <a href="/skoki-narciarskie-za-granica">Skoki narciarskie za granicą</a>.</p>
+
+<h2>Oglądasz z zagranicy</h2>
+<p><b>Wyjazd w Unii Europejskiej.</b> Pakiet Playera albo HBO Max kupiony w Polsce działa podczas wyjazdu w UE, a Player podaje też Norwegię, Islandię i Liechtenstein. To zasada z rozporządzenia 2017/1128.</p>
+<p><b>Wielka Brytania, USA, Kanada, Australia.</b> Tu ta zasada nie działa. W Wielkiej Brytanii rząd pisze wprost, że rozporządzenie o przenośności „no longer applies” od końca okresu przejściowego (<a href="https://www.gov.uk/guidance/cross-border-portability-of-online-content-services-after-the-transition-period" target="_blank" rel="nofollow noopener">gov.uk</a>). Player International nie ma na liście kanałów TVN ani Eurosportu.</p>
+<p><b>VPN z serwerem w Polsce.</b> Z polskim adresem IP Player działa jak w kraju. Codziennie sprawdzamy to przez każdy VPN, wynik jest niżej.</p>
+""", "prosec", brief([("Mężczyźni", "29.12, 1.01, 3.01, 6.01, 16:30"), ("Kobiety", "28.12, 31.12, 2.01, 5.01"), ("Telewizja", "TVN, Eurosport 1"), ("Internet", "Player, HBO Max"), ("Nasz test", "Player, codziennie")],
+                     [("/skoki-narciarskie-za-granica", "Skoki narciarskie za granicą"), ("/player-za-granica", "Player za granicą"), ("/porownanie-vpn", "Ranking VPN")]))
+    + svc_result("player", "Player", "Bot włącza najnowszy darmowy odcinek „Faktów” bez logowania i sprawdza, czy gra 60 sekund. To ten sam serwis, w którym będą transmisje TVN i Eurosportu.")
+    + prose('<p class="note">Testujemy codziennie materiał wideo z Playera, a nie transmisję skoków na żywo. Transmisję na żywo sprawdzimy 28 i 29 grudnia w Oberstdorfie i dopiszemy wynik na tej stronie.</p>', "prosec")
+    + tcs_cta()
+    + steps("Jak obejrzeć Turniej z zagranicy w Playerze", "Potrzebujesz konta Player z kanałami na żywo.", [
+        ("Kup pakiet z kanałami na żywo", "Zrób to przed 28 grudnia, żeby nie szukać płatności w dniu konkursu."),
+        ("Włącz VPN z serwerem w Polsce", "Player sprawdza adres IP przy starcie transmisji, więc VPN musi działać wcześniej."),
+        ("Otwórz kanał TVN albo Eurosport 1", "Kwalifikacje były w poprzednich latach tylko w Eurosporcie 1."),
+        ("Gdy obraz się nie włączy, odśwież stronę", "W naszych testach czasem pomagało jedno odświeżenie albo zmiana serwera na inny polski.")])
+    + faq([("Kiedy jest Turniej Czterech Skoczni 2026/27?", "Mężczyźni: 29 grudnia Oberstdorf, 1 stycznia Garmisch-Partenkirchen, 3 stycznia Innsbruck, 6 stycznia Bischofshofen, zawsze o 16:30. Kobiety: 28 i 31 grudnia, 2 i 5 stycznia."),
+           ("Czy TVP pokazuje Turniej Czterech Skoczni?", "Nie. TVP ma prawa do konkursów w Polsce. Turniej w poprzednich sezonach pokazywały TVN i Eurosport 1, a w internecie Player i HBO Max."),
+           ("O której jest konkurs w Wielkiej Brytanii?", "O 15:30 czasu brytyjskiego, bo konkursy mężczyzn startują o 16:30 czasu polskiego."),
+           ("Czy kobiety startują w Turnieju Czterech Skoczni?", "Tak, w sezonie 2026/27 pierwszy raz. Skaczą dzień przed mężczyznami, na tych samych czterech skoczniach."),
+           ("Czy Player działa w Wielkiej Brytanii?", "Zasada przenośności z UE nie obowiązuje w Wielkiej Brytanii. Player International nie ma TVN ani Eurosportu. Z VPN z serwerem w Polsce Player działa jak w kraju, co codziennie sprawdzamy.")]),
+    "article", [("/", "Polska telewizja za granicą"), ("/skoki-narciarskie-za-granica", "Skoki narciarskie"), ("/turniej-czterech-skoczni-za-granica", "Turniej Czterech Skoczni")])
 
 PAGES["/promocje-vpn"] = ("Promocje VPN na Black Friday 2026: ceny sprawdzone " + PRICED + " | Polski Streaming",
     "Promocje VPN na Black Friday 2026: NordVPN, Surfshark, Proton VPN, CyberGhost i ExpressVPN. Cena w promocji, cena bez promocji, ile płacisz z góry i ile po pierwszym okresie.",
