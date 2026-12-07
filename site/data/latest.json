@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "started_at": "2026-12-06T06:40:02+01:00",
+ "date": "2026-12-07",
+ "started_at": "2026-12-07T06:40:46+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T06:40:19+01:00",
+     "tested_at": "2026-12-07T06:41:01+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.9,
-     "wait_seconds": 186,
+     "wait_seconds": 161,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-07/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T06:44:38+01:00",
+     "tested_at": "2026-12-07T06:44:55+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 31,
+     "played_seconds": 60.8,
+     "wait_seconds": 35,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-06/nord-player.webp"
+     "shot": "data/shots/2026-12-07/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T06:46:21+01:00",
-     "url": "https://sport.tvp.pl/96895069/kinga-seweryn-po-przegranych-barazach-takie-momenty-nas-zbuduja-wideo",
-     "played_seconds": 60.7,
-     "wait_seconds": 50,
+     "tested_at": "2026-12-07T06:46:42+01:00",
+     "url": "https://sport.tvp.pl/96905933/jan-urban-po-losowaniu-eliminacji-euro-2028-wolalbym-hiszpanie-wideo",
+     "played_seconds": 60.9,
+     "wait_seconds": 71,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,18 +55,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T06:50:55+01:00",
+     "tested_at": "2026-12-07T06:53:04+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-07/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T06:51:10+01:00",
+     "tested_at": "2026-12-07T06:53:18+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-06/nord-polsat.webp"
+     "shot": "data/shots/2026-12-07/nord-polsat.webp"
     }
    },
    "exit": {
@@ -75,7 +75,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 61.5
+   "speed_mbps": 71.6
   },
   {
    "id": "proton",
@@ -87,39 +87,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T06:51:44+01:00",
+     "tested_at": "2026-12-07T06:53:51+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 151,
+     "played_seconds": 60.7,
+     "wait_seconds": 95,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-07/proton-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-06T07:01:14+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-07T06:56:56+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 41,
-     "resolution": "640x360",
+     "played_seconds": 60.5,
+     "wait_seconds": 25,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-06/proton-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-07/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:03:08+01:00",
-     "url": "https://sport.tvp.pl/96895069/kinga-seweryn-po-przegranych-barazach-takie-momenty-nas-zbuduja-wideo",
+     "tested_at": "2026-12-07T06:58:49+01:00",
+     "url": "https://sport.tvp.pl/96905933/jan-urban-po-losowaniu-eliminacji-euro-2028-wolalbym-hiszpanie-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -127,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:04:36+01:00",
+     "tested_at": "2026-12-07T07:02:07+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-07/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:04:51+01:00",
+     "tested_at": "2026-12-07T07:02:26+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-06/proton-polsat.webp"
+     "shot": "data/shots/2026-12-07/proton-polsat.webp"
     }
    },
    "exit": {
@@ -147,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 67.6
+   "speed_mbps": 77.9
   },
   {
    "id": "protonfree",
@@ -159,38 +158,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:05:25+01:00",
+     "tested_at": "2026-12-07T07:03:25+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 50,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.8,
+     "wait_seconds": 75,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-06/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-07/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:07:28+01:00",
+     "tested_at": "2026-12-07T07:09:06+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 56,
-     "resolution": "640x360",
+     "played_seconds": 60.5,
+     "wait_seconds": 25,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-06/protonfree-player.webp"
+     "shot": "data/shots/2026-12-07/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:09:37+01:00",
-     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-07T07:10:59+01:00",
+     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -198,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:18:05+01:00",
+     "tested_at": "2026-12-07T07:18:48+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-07/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:18:20+01:00",
+     "tested_at": "2026-12-07T07:19:08+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-06/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-07/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -218,7 +218,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 69.9
+   "speed_mbps": 78.1
   },
   {
    "id": "surf",
@@ -230,38 +230,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:18:55+01:00",
+     "tested_at": "2026-12-07T07:20:07+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 186,
+     "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-07/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:23:14+01:00",
+     "tested_at": "2026-12-07T07:24:15+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 41,
+     "wait_seconds": 25,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-06/surf-player.webp"
+     "shot": "data/shots/2026-12-07/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:25:08+01:00",
-     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 55,
+     "tested_at": "2026-12-07T07:25:53+01:00",
+     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 75,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -269,27 +269,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:27:22+01:00",
+     "tested_at": "2026-12-07T07:28:26+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-07/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:27:37+01:00",
+     "tested_at": "2026-12-07T07:28:41+01:00",
      "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-06/surf-polsat.webp"
+     "vpn_flag": true,
+     "shot": "data/shots/2026-12-07/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.134.212.x",
+    "ip": "138.199.17.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS60068 Datacamp Limited"
    },
-   "speed_mbps": 58.5
+   "speed_mbps": 71.7
   },
   {
    "id": "expr",
@@ -301,39 +301,39 @@
     "tvpvod": {
      "status": "unstable",
      "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-06T07:31:15+01:00",
+     "tested_at": "2026-12-07T07:32:45+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 15,
+     "played_seconds": 60.8,
+     "wait_seconds": 75,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/expr-tvpvod.webp",
+     "shot": "data/shots/2026-12-07/expr-tvpvod.webp",
      "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:32:44+01:00",
+     "tested_at": "2026-12-07T07:35:31+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 40,
-     "resolution": "640x360",
+     "played_seconds": 60.6,
+     "wait_seconds": 25,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-06/expr-player.webp"
+     "shot": "data/shots/2026-12-07/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:34:40+01:00",
-     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 10,
+     "tested_at": "2026-12-07T07:37:27+01:00",
+     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -341,18 +341,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:37:37+01:00",
+     "tested_at": "2026-12-07T07:40:56+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-07/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:37:52+01:00",
+     "tested_at": "2026-12-07T07:41:10+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-06/expr-polsat.webp"
+     "shot": "data/shots/2026-12-07/expr-polsat.webp"
     }
    },
    "exit": {
@@ -361,7 +361,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 80.2
+   "speed_mbps": 81.4
   },
   {
    "id": "cybr",
@@ -371,41 +371,42 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-06T07:38:51+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-07T07:46:23+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
      "played_seconds": 60.8,
-     "wait_seconds": 111,
+     "wait_seconds": 100,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-06/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-07/cybr-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-06T07:47:41+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-07T07:51:19+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 35,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-06/cybr-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-07/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:49:29+01:00",
-     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-07T07:53:12+01:00",
+     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -413,18 +414,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:50:57+01:00",
+     "tested_at": "2026-12-07T07:54:35+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-07/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T07:51:12+01:00",
+     "tested_at": "2026-12-07T07:54:50+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-06/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-07/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -433,7 +434,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 82.9
+   "speed_mbps": 93.6
   },
   {
    "id": "pia",
@@ -445,36 +446,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:51:50+01:00",
+     "tested_at": "2026-12-07T07:55:25+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
      "played_seconds": 60.8,
-     "wait_seconds": 75,
+     "wait_seconds": 40,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-06/pia-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-07/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-06T07:57:11+01:00",
+     "tested_at": "2026-12-07T07:58:29+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-06/pia-player.webp",
+     "shot": "data/shots/2026-12-07/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-06T07:58:23+01:00",
-     "url": "https://sport.tvp.pl/96895062/monika-kobylinska-ocenila-porazke-polek-w-meczu-z-francuzkami-na-me-zabily-nas-bledy-wlasne-wideo",
+     "tested_at": "2026-12-07T07:59:42+01:00",
+     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-06/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-07/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -482,18 +482,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T08:00:27+01:00",
+     "tested_at": "2026-12-07T08:01:19+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-06/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-07/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-06T08:00:41+01:00",
+     "tested_at": "2026-12-07T08:01:34+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-06/pia-polsat.webp"
+     "shot": "data/shots/2026-12-07/pia-polsat.webp"
     }
    },
    "exit": {
@@ -502,7 +502,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 59.6
+   "speed_mbps": 70.6
   }
  ],
  "services": [
@@ -537,5 +537,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-06T08:01:02+01:00"
+ "finished_at": "2026-12-07T08:01:55+01:00"
 }
