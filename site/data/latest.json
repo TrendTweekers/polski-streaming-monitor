@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "started_at": "2026-12-07T06:40:46+01:00",
+ "date": "2026-12-08",
+ "started_at": "2026-12-08T00:18:10+01:00",
  "runner": {
   "country": "US"
  },
@@ -14,40 +14,38 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-07T06:41:01+01:00",
+     "status": "blocked",
+     "reason": "Serwis pokazał błąd odtwarzania",
+     "tested_at": "2026-12-08T00:25:47+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 161,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-07/nord-tvpvod.webp"
+     "kind": "player",
+     "reloaded": true,
+     "shot": "data/shots/2026-12-08/nord-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T06:44:55+01:00",
+     "tested_at": "2026-12-08T00:33:17+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 35,
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-07/nord-player.webp"
+     "shot": "data/shots/2026-12-08/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T06:46:42+01:00",
-     "url": "https://sport.tvp.pl/96905933/jan-urban-po-losowaniu-eliminacji-euro-2028-wolalbym-hiszpanie-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 71,
+     "tested_at": "2026-12-08T00:35:10+01:00",
+     "url": "https://sport.tvp.pl/96923844/zwyciezcy-turnieju-z-orlika-na-stadion-zameldowali-siew-porto-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,27 +53,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T06:53:04+01:00",
+     "tested_at": "2026-12-08T00:39:42+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-08/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T06:53:18+01:00",
+     "tested_at": "2026-12-08T00:39:57+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-07/nord-polsat.webp"
+     "shot": "data/shots/2026-12-08/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.160.x",
+    "ip": "187.15.161.x",
     "city": "Warsaw",
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 71.6
+   "speed_mbps": 50.4
   },
   {
    "id": "proton",
@@ -87,38 +85,40 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T06:53:51+01:00",
+     "tested_at": "2026-12-08T00:40:34+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
      "played_seconds": 60.7,
-     "wait_seconds": 95,
+     "wait_seconds": 115,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-07/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-08/proton-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-07T06:56:56+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania), druga udana",
+     "tested_at": "2026-12-08T00:47:27+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 25,
+     "played_seconds": 60.6,
+     "wait_seconds": 30,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-07/proton-player.webp"
+     "shot": "data/shots/2026-12-08/proton-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T06:58:49+01:00",
-     "url": "https://sport.tvp.pl/96905933/jan-urban-po-losowaniu-eliminacji-euro-2028-wolalbym-hiszpanie-wideo",
-     "played_seconds": 60.6,
+     "tested_at": "2026-12-08T00:49:26+01:00",
+     "url": "https://sport.tvp.pl/96923844/zwyciezcy-turnieju-z-orlika-na-stadion-zameldowali-siew-porto-wideo",
+     "played_seconds": 60.5,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -126,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:02:07+01:00",
+     "tested_at": "2026-12-08T00:52:19+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-08/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:02:26+01:00",
+     "tested_at": "2026-12-08T00:52:34+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-07/proton-polsat.webp"
+     "shot": "data/shots/2026-12-08/proton-polsat.webp"
     }
    },
    "exit": {
@@ -146,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 77.9
+   "speed_mbps": 53.7
   },
   {
    "id": "protonfree",
@@ -158,39 +158,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:03:25+01:00",
+     "tested_at": "2026-12-08T00:53:37+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.8,
-     "wait_seconds": 75,
+     "played_seconds": 60.7,
+     "wait_seconds": 126,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-07/protonfree-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-08/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:09:06+01:00",
+     "tested_at": "2026-12-08T00:56:58+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 25,
-     "resolution": "960x540",
+     "played_seconds": 60.7,
+     "wait_seconds": 46,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-07/protonfree-player.webp"
+     "shot": "data/shots/2026-12-08/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:10:59+01:00",
-     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
+     "tested_at": "2026-12-08T00:58:58+01:00",
+     "url": "https://sport.tvp.pl/96923537/rafal-juc-z-nba-do-wisly-krakow-cieszy-mnie-to-wyzwanie-z-jaroslawem-krolewskim-patrzymy-w-tym-samym-kierunku-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -198,18 +197,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:18:48+01:00",
+     "tested_at": "2026-12-08T01:06:59+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-08/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:19:08+01:00",
+     "tested_at": "2026-12-08T01:07:21+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-07/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-08/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -218,7 +217,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 78.1
+   "speed_mbps": 53.8
   },
   {
    "id": "surf",
@@ -230,38 +229,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:20:07+01:00",
+     "tested_at": "2026-12-08T01:07:59+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 176,
+     "wait_seconds": 181,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-08/surf-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-07T07:24:15+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-08T01:17:59+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 25,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-07/surf-player.webp"
+     "shot": "data/shots/2026-12-08/surf-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:25:53+01:00",
-     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 75,
+     "tested_at": "2026-12-08T01:19:52+01:00",
+     "url": "https://sport.tvp.pl/96923537/rafal-juc-z-nba-do-wisly-krakow-cieszy-mnie-to-wyzwanie-z-jaroslawem-krolewskim-patrzymy-w-tym-samym-kierunku-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 70,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -269,27 +269,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:28:26+01:00",
+     "tested_at": "2026-12-08T01:22:27+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-08/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:28:41+01:00",
+     "tested_at": "2026-12-08T01:22:42+01:00",
      "country": "PL",
-     "vpn_flag": true,
-     "shot": "data/shots/2026-12-07/surf-polsat.webp"
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-08/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "138.199.17.x",
+    "ip": "45.134.212.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS60068 Datacamp Limited"
+    "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 71.7
+   "speed_mbps": 46.4
   },
   {
    "id": "expr",
@@ -299,41 +299,41 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-07T07:32:45+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-08T01:23:28+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 75,
-     "resolution": "1920x1080",
-     "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/expr-tvpvod.webp",
-     "attempts": 2
+     "reloaded": true,
+     "played_seconds": 60.6,
+     "wait_seconds": 10,
+     "resolution": "800x450",
+     "drm": false,
+     "shot": "data/shots/2026-12-08/expr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:35:31+01:00",
+     "tested_at": "2026-12-08T01:26:30+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 25,
-     "resolution": "960x540",
+     "played_seconds": 60.7,
+     "wait_seconds": 56,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-07/expr-player.webp"
+     "shot": "data/shots/2026-12-08/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:37:27+01:00",
-     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
+     "tested_at": "2026-12-08T01:28:41+01:00",
+     "url": "https://sport.tvp.pl/96923537/rafal-juc-z-nba-do-wisly-krakow-cieszy-mnie-to-wyzwanie-z-jaroslawem-krolewskim-patrzymy-w-tym-samym-kierunku-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -341,18 +341,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:40:56+01:00",
+     "tested_at": "2026-12-08T01:30:11+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-08/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:41:10+01:00",
+     "tested_at": "2026-12-08T01:30:26+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-07/expr-polsat.webp"
+     "shot": "data/shots/2026-12-08/expr-polsat.webp"
     }
    },
    "exit": {
@@ -361,7 +361,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 81.4
+   "speed_mbps": 53.3
   },
   {
    "id": "cybr",
@@ -371,42 +371,37 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-07T07:46:23+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.8,
-     "wait_seconds": 100,
-     "resolution": "1920x1080",
-     "drm": false,
-     "shot": "data/shots/2026-12-07/cybr-tvpvod.webp",
-     "attempts": 2
-    },
-    "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:51:19+01:00",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "tested_at": "2026-12-08T01:31:11+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
-     "resolution": "640x360",
-     "drm": true,
+     "wait_seconds": 41,
+     "resolution": "1920x1080",
+     "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/cybr-player.webp"
+     "shot": "data/shots/2026-12-08/cybr-tvpvod.webp"
+    },
+    "player": {
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-08T01:38:51+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-08/cybr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:53:12+01:00",
-     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
-     "played_seconds": 60.6,
+     "tested_at": "2026-12-08T01:44:46+01:00",
+     "url": "https://sport.tvp.pl/96923537/rafal-juc-z-nba-do-wisly-krakow-cieszy-mnie-to-wyzwanie-z-jaroslawem-krolewskim-patrzymy-w-tym-samym-kierunku-wideo",
+     "played_seconds": 60.5,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -414,18 +409,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:54:35+01:00",
+     "tested_at": "2026-12-08T01:46:18+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-08/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T07:54:50+01:00",
+     "tested_at": "2026-12-08T01:46:33+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-07/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-08/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -434,7 +429,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 93.6
+   "speed_mbps": 67.8
   },
   {
    "id": "pia",
@@ -446,35 +441,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:55:25+01:00",
+     "tested_at": "2026-12-08T01:47:14+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 40,
+     "wait_seconds": 101,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-08/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-07T07:58:29+01:00",
+     "tested_at": "2026-12-08T01:51:21+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-07/pia-player.webp",
+     "shot": "data/shots/2026-12-08/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-07T07:59:42+01:00",
-     "url": "https://sport.tvp.pl/96905649/robert-lewandowski-zagra-w-el-euro-2028-sam-powinien-zadecydowac-wideo",
-     "played_seconds": 60.7,
-     "wait_seconds": 20,
+     "tested_at": "2026-12-08T01:52:34+01:00",
+     "url": "https://sport.tvp.pl/96923537/rafal-juc-z-nba-do-wisly-krakow-cieszy-mnie-to-wyzwanie-z-jaroslawem-krolewskim-patrzymy-w-tym-samym-kierunku-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 30,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-07/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-08/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -482,18 +477,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T08:01:19+01:00",
+     "tested_at": "2026-12-08T01:54:28+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-07/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-08/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-07T08:01:34+01:00",
+     "tested_at": "2026-12-08T01:54:43+01:00",
      "country": "PL",
      "vpn_flag": true,
-     "shot": "data/shots/2026-12-07/pia-polsat.webp"
+     "shot": "data/shots/2026-12-08/pia-polsat.webp"
     }
    },
    "exit": {
@@ -502,7 +497,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 70.6
+   "speed_mbps": 48.9
   }
  ],
  "services": [
@@ -537,5 +532,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-07T08:01:55+01:00"
+ "finished_at": "2026-12-08T01:55:05+01:00"
 }
