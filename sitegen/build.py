@@ -2227,7 +2227,7 @@ def write_badges():
 
 def badge_code(file, target, alt):
     import html as _h
-    code = (f'<a href="{DOMAIN}{target}"><img src="{DOMAIN}/odznaka/{file}.svg" '
+    code = (f'<a href="{DOMAIN}{target}" rel="nofollow"><img src="{DOMAIN}/odznaka/{file}.svg" '
             f'alt="{alt}" loading="lazy"></a>')
     return f'<textarea class="bcode" readonly rows="3" onclick="this.select()">{_h.escape(code)}</textarea>'
 
