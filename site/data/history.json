@@ -728,13 +728,13 @@
   },
   "2026-12-08": {
    "nord": {
-    "tvpvod": "blocked",
+    "tvpvod": "ok",
     "player": "ok",
     "tvpsport": "ok"
    },
    "proton": {
-    "tvpvod": "okr",
-    "player": "okr",
+    "tvpvod": "ok",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "protonfree": {
@@ -748,13 +748,13 @@
     "tvpsport": "ok"
    },
    "expr": {
-    "tvpvod": "okr",
+    "tvpvod": "ok",
     "player": "ok",
     "tvpsport": "ok"
    },
    "cybr": {
     "tvpvod": "ok",
-    "player": "blocked",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "pia": {
