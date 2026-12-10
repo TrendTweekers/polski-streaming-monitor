@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "started_at": "2026-12-09T01:02:45+01:00",
+ "date": "2026-12-10",
+ "started_at": "2026-12-10T01:19:33+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:03:01+01:00",
+     "tested_at": "2026-12-10T01:19:55+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.9,
-     "wait_seconds": 181,
+     "wait_seconds": 202,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-10/nord-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-09T01:07:16+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył",
+     "tested_at": "2026-12-10T01:26:31+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 40,
-     "resolution": "640x360",
+     "played_seconds": 2.5,
+     "wait_seconds": 45,
+     "resolution": "320x180",
      "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-09/nord-player.webp"
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-10/nord-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:09:09+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
+     "tested_at": "2026-12-10T01:28:33+01:00",
+     "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
      "played_seconds": 60.9,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-10/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,27 +56,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:13:49+01:00",
+     "tested_at": "2026-12-10T01:33:14+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-09/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-10/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:14:04+01:00",
+     "tested_at": "2026-12-10T01:33:29+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/nord-polsat.webp"
+     "shot": "data/shots/2026-12-10/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.160.x",
+    "ip": "187.15.161.x",
     "city": "Warsaw",
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 57.4
+   "speed_mbps": 48.6
   },
   {
    "id": "proton",
@@ -85,43 +86,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-09T01:19:46+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T01:34:06+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.9,
-     "wait_seconds": 100,
+     "played_seconds": 60.8,
+     "wait_seconds": 86,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-09/proton-tvpvod.webp",
-     "attempts": 2
+     "kind": null,
+     "shot": "data/shots/2026-12-10/proton-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania), druga udana",
-     "tested_at": "2026-12-09T01:26:27+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T01:37:03+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 25,
-     "resolution": "960x540",
+     "played_seconds": 52.7,
+     "wait_seconds": 35,
+     "resolution": "320x180",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-09/proton-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-10/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:28:21+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-10T01:39:08+01:00",
+     "url": "https://sport.tvp.pl/96959941/me-pilkarek-recznych-joanna-gadzina-odskoczylysmy-ale-to-bylo-ciezkie-spotkanie-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 15,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-10/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -129,18 +127,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:31:48+01:00",
+     "tested_at": "2026-12-10T01:47:18+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-09/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-10/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:32:03+01:00",
+     "tested_at": "2026-12-10T01:47:33+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/proton-polsat.webp"
+     "shot": "data/shots/2026-12-10/proton-polsat.webp"
     }
    },
    "exit": {
@@ -149,7 +147,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 60.7
+   "speed_mbps": 52.0
   },
   {
    "id": "protonfree",
@@ -161,57 +159,56 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:33:04+01:00",
+     "tested_at": "2026-12-10T01:48:56+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 61.0,
-     "wait_seconds": 80,
-     "resolution": "1920x1080",
+     "played_seconds": 60.8,
+     "wait_seconds": 43,
+     "resolution": "400x225",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-10/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:35:39+01:00",
+     "tested_at": "2026-12-10T01:52:28+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 46,
+     "played_seconds": 76.4,
+     "wait_seconds": 74,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-09/protonfree-player.webp"
+     "shot": "data/shots/2026-12-10/protonfree-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-09T01:37:39+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 5,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-09/protonfree-tvpsport.webp"
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-10T01:55:54+01:00",
+     "url": "https://sport.tvp.pl/96954385/patryk-peciak-pol-rok-temu-nie-wiedzialem-czy-dalej-grac-wideo",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-10/protonfree-tvpsport.webp",
+     "attempts": 2
     }
    },
    "checks": {
     "wppilot": {
-     "status": "ok",
-     "reason": null,
-     "kind": null,
-     "tested_at": "2026-12-09T01:39:08+01:00",
-     "country": "PL",
-     "shot": "data/shots/2026-12-09/protonfree-wppilot.webp"
+     "status": "none",
+     "reason": "Serwis nie podał lokalizacji",
+     "kind": "bot",
+     "tested_at": "2026-12-10T02:23:44+01:00",
+     "country": null,
+     "shot": "data/shots/2026-12-10/protonfree-wppilot.webp",
+     "attempts": 2
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:39:23+01:00",
+     "tested_at": "2026-12-10T02:24:05+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-10/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -220,7 +217,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 62.7
+   "speed_mbps": 23.7
   },
   {
    "id": "surf",
@@ -230,38 +227,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "blocked",
-     "reason": "Serwis pokazał błąd odtwarzania",
-     "tested_at": "2026-12-09T01:48:15+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T02:24:59+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": "player",
-     "reloaded": true,
-     "shot": "data/shots/2026-12-09/surf-tvpvod.webp",
-     "attempts": 2
+     "played_seconds": 60.8,
+     "wait_seconds": 51,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-10/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:53:38+01:00",
+     "tested_at": "2026-12-10T02:27:04+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 40,
+     "played_seconds": 60.9,
+     "wait_seconds": 41,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-09/surf-player.webp"
+     "shot": "data/shots/2026-12-10/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:55:33+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
+     "tested_at": "2026-12-10T02:29:00+01:00",
+     "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
      "played_seconds": 60.9,
-     "wait_seconds": 60,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-10/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -269,27 +268,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:57:58+01:00",
+     "tested_at": "2026-12-10T02:33:28+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-09/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-10/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T01:58:13+01:00",
+     "tested_at": "2026-12-10T02:33:43+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/surf-polsat.webp"
+     "shot": "data/shots/2026-12-10/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.134.212.x",
+    "ip": "45.128.38.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS9009 M247 Europe SRL"
    },
-   "speed_mbps": 57.2
+   "speed_mbps": 49.9
   },
   {
    "id": "expr",
@@ -301,35 +300,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T01:58:58+01:00",
+     "tested_at": "2026-12-10T02:34:29+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.9,
-     "wait_seconds": 111,
+     "wait_seconds": 51,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/expr-tvpvod.webp"
+     "shot": "data/shots/2026-12-10/expr-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-09T02:07:51+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-10T02:42:30+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-09/expr-player.webp",
+     "played_seconds": 60.8,
+     "wait_seconds": 62,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-10/expr-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T02:13:39+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-10T02:44:47+01:00",
+     "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-10/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -337,18 +340,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T02:15:09+01:00",
+     "tested_at": "2026-12-10T02:46:19+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-09/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-10/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T02:15:24+01:00",
+     "tested_at": "2026-12-10T02:46:34+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/expr-polsat.webp"
+     "shot": "data/shots/2026-12-10/expr-polsat.webp"
     }
    },
    "exit": {
@@ -357,7 +360,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 67.7
+   "speed_mbps": 54.9
   },
   {
    "id": "cybr",
@@ -369,35 +372,36 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T02:15:58+01:00",
+     "tested_at": "2026-12-10T02:47:22+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 61.0,
-     "wait_seconds": 96,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.9,
+     "wait_seconds": 136,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-09/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-10/cybr-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-09T02:24:34+01:00",
+     "tested_at": "2026-12-10T02:58:08+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "kind": "timeout",
-     "shot": "data/shots/2026-12-09/cybr-player.webp",
+     "shot": "data/shots/2026-12-10/cybr-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T02:30:20+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
-     "played_seconds": 60.8,
+     "tested_at": "2026-12-10T03:04:06+01:00",
+     "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-10/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -405,18 +409,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T02:31:57+01:00",
+     "tested_at": "2026-12-10T03:05:44+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-09/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-10/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T02:32:12+01:00",
+     "tested_at": "2026-12-10T03:05:59+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-10/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -425,7 +429,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 69.0
+   "speed_mbps": 40.0
   },
   {
    "id": "pia",
@@ -437,35 +441,36 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T02:32:50+01:00",
+     "tested_at": "2026-12-10T03:06:40+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 50,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.9,
+     "wait_seconds": 80,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-09/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-10/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-09T02:36:06+01:00",
+     "tested_at": "2026-12-10T03:12:45+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-09/pia-player.webp",
+     "shot": "data/shots/2026-12-10/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-09T02:37:19+01:00",
-     "url": "https://sport.tvp.pl/96944086/polskie-szczypiornistki-powalcza-o-awans-na-me-2026-w-meczu-z-wyspami-owczymi-czeka-nas-nie-lada-wyzwanie-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 50,
+     "tested_at": "2026-12-10T03:13:58+01:00",
+     "url": "https://sport.tvp.pl/96959941/me-pilkarek-recznych-joanna-gadzina-odskoczylysmy-ale-to-bylo-ciezkie-spotkanie-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 45,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-09/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-10/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -473,18 +478,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T02:39:27+01:00",
+     "tested_at": "2026-12-10T03:23:37+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-09/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-10/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-09T02:39:42+01:00",
+     "tested_at": "2026-12-10T03:23:52+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-09/pia-polsat.webp"
+     "shot": "data/shots/2026-12-10/pia-polsat.webp"
     }
    },
    "exit": {
@@ -493,7 +498,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 57.0
+   "speed_mbps": 48.9
   }
  ],
  "services": [
@@ -528,5 +533,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-09T02:40:04+01:00"
+ "finished_at": "2026-12-10T03:24:14+01:00"
 }
