@@ -803,7 +803,7 @@
   "2026-12-10": {
    "nord": {
     "tvpvod": "ok",
-    "player": "blocked",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "proton": {
@@ -814,25 +814,25 @@
    "protonfree": {
     "tvpvod": "ok",
     "player": "ok",
-    "tvpsport": "blocked"
+    "tvpsport": "ok"
    },
    "surf": {
-    "tvpvod": "ok",
+    "tvpvod": "okr",
     "player": "ok",
     "tvpsport": "ok"
    },
    "expr": {
     "tvpvod": "ok",
-    "player": "okr",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "cybr": {
     "tvpvod": "okr",
-    "player": "blocked",
+    "player": "ok",
     "tvpsport": "ok"
    },
    "pia": {
-    "tvpvod": "okr",
+    "tvpvod": "ok",
     "player": "blocked",
     "tvpsport": "ok"
    }
@@ -1395,7 +1395,7 @@
     "polsat": "ok"
    },
    "protonfree": {
-    "wppilot": "none",
+    "wppilot": "ok",
     "polsat": "ok"
    },
    "surf": {

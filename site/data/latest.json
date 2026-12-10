@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "started_at": "2026-12-10T01:19:33+01:00",
+ "started_at": "2026-12-10T03:25:14+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,35 +16,34 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:19:55+01:00",
+     "tested_at": "2026-12-10T03:25:28+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 202,
+     "played_seconds": 61.0,
+     "wait_seconds": 171,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
      "shot": "data/shots/2026-12-10/nord-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył",
-     "tested_at": "2026-12-10T01:26:31+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T03:29:33+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 2.5,
-     "wait_seconds": 45,
-     "resolution": "320x180",
+     "played_seconds": 60.9,
+     "wait_seconds": 40,
+     "resolution": "640x360",
      "drm": true,
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-10/nord-player.webp",
-     "attempts": 2
+     "kind": null,
+     "shot": "data/shots/2026-12-10/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:28:33+01:00",
+     "tested_at": "2026-12-10T03:31:26+01:00",
      "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 55,
+     "played_seconds": 61.1,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -56,7 +55,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T01:33:14+01:00",
+     "tested_at": "2026-12-10T03:37:08+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-10/nord-wppilot.webp"
     },
@@ -64,7 +63,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T01:33:29+01:00",
+     "tested_at": "2026-12-10T03:37:23+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/nord-polsat.webp"
@@ -76,7 +75,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 48.6
+   "speed_mbps": 68.3
   },
   {
    "id": "proton",
@@ -88,10 +87,10 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:34:06+01:00",
+     "tested_at": "2026-12-10T03:37:56+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 86,
+     "played_seconds": 60.9,
+     "wait_seconds": 111,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -100,7 +99,7 @@
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:37:03+01:00",
+     "tested_at": "2026-12-10T03:41:17+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 52.7,
      "wait_seconds": 35,
@@ -112,10 +111,10 @@
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:39:08+01:00",
-     "url": "https://sport.tvp.pl/96959941/me-pilkarek-recznych-joanna-gadzina-odskoczylysmy-ale-to-bylo-ciezkie-spotkanie-wideo",
+     "tested_at": "2026-12-10T03:43:10+01:00",
+     "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
      "played_seconds": 60.7,
-     "wait_seconds": 15,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -127,7 +126,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T01:47:18+01:00",
+     "tested_at": "2026-12-10T03:46:15+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-10/proton-wppilot.webp"
     },
@@ -135,7 +134,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T01:47:33+01:00",
+     "tested_at": "2026-12-10T03:46:29+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/proton-polsat.webp"
@@ -147,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 52.0
+   "speed_mbps": 76.5
   },
   {
    "id": "protonfree",
@@ -159,11 +158,11 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:48:56+01:00",
+     "tested_at": "2026-12-10T03:47:29+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 43,
-     "resolution": "400x225",
+     "played_seconds": 61.0,
+     "wait_seconds": 141,
+     "resolution": "1920x1080",
      "drm": false,
      "kind": null,
      "shot": "data/shots/2026-12-10/protonfree-tvpvod.webp"
@@ -171,41 +170,42 @@
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T01:52:28+01:00",
+     "tested_at": "2026-12-10T03:51:03+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 76.4,
-     "wait_seconds": 74,
+     "played_seconds": 60.9,
+     "wait_seconds": 56,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-10/protonfree-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-10/protonfree-player.webp"
     },
     "tvpsport": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-10T01:55:54+01:00",
-     "url": "https://sport.tvp.pl/96954385/patryk-peciak-pol-rok-temu-nie-wiedzialem-czy-dalej-grac-wideo",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-10/protonfree-tvpsport.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T03:53:11+01:00",
+     "url": "https://sport.tvp.pl/96959884/magda-balsam-po-awansie-do-rundy-glownej-me-chce-zebysmy-marzyly-o-zwyciestwach-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 5,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-10/protonfree-tvpsport.webp"
     }
    },
    "checks": {
     "wppilot": {
-     "status": "none",
-     "reason": "Serwis nie podał lokalizacji",
-     "kind": "bot",
-     "tested_at": "2026-12-10T02:23:44+01:00",
-     "country": null,
-     "shot": "data/shots/2026-12-10/protonfree-wppilot.webp",
-     "attempts": 2
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-10T04:05:24+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-10/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T02:24:05+01:00",
+     "tested_at": "2026-12-10T04:05:44+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/protonfree-polsat.webp"
@@ -217,7 +217,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 23.7
+   "speed_mbps": 76.6
   },
   {
    "id": "surf",
@@ -229,22 +229,23 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T02:24:59+01:00",
+     "tested_at": "2026-12-10T04:06:18+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 51,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.9,
+     "wait_seconds": 15,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
      "shot": "data/shots/2026-12-10/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T02:27:04+01:00",
+     "tested_at": "2026-12-10T04:10:58+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.9,
-     "wait_seconds": 41,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
@@ -253,10 +254,10 @@
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T02:29:00+01:00",
+     "tested_at": "2026-12-10T04:12:52+01:00",
      "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
-     "played_seconds": 60.9,
-     "wait_seconds": 50,
+     "played_seconds": 60.8,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -268,7 +269,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T02:33:28+01:00",
+     "tested_at": "2026-12-10T04:21:47+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-10/surf-wppilot.webp"
     },
@@ -276,19 +277,19 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T02:33:43+01:00",
+     "tested_at": "2026-12-10T04:22:02+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.128.38.x",
+    "ip": "185.246.208.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS9009 M247 Europe SRL"
+    "org": "AS60068 Datacamp Limited"
    },
-   "speed_mbps": 49.9
+   "speed_mbps": 69.6
   },
   {
    "id": "expr",
@@ -300,34 +301,33 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T02:34:29+01:00",
+     "tested_at": "2026-12-10T04:22:41+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 51,
+     "played_seconds": 61.0,
+     "wait_seconds": 35,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
      "shot": "data/shots/2026-12-10/expr-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-10T02:42:30+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T04:24:31+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 62,
+     "played_seconds": 60.9,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-10/expr-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-10/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T02:44:47+01:00",
+     "tested_at": "2026-12-10T04:26:25+01:00",
      "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
-     "played_seconds": 60.8,
+     "played_seconds": 60.9,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
@@ -340,7 +340,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T02:46:19+01:00",
+     "tested_at": "2026-12-10T04:27:54+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-10/expr-wppilot.webp"
     },
@@ -348,7 +348,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T02:46:34+01:00",
+     "tested_at": "2026-12-10T04:28:08+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/expr-polsat.webp"
@@ -360,7 +360,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 54.9
+   "speed_mbps": 89.1
   },
   {
    "id": "cybr",
@@ -372,31 +372,34 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T02:47:22+01:00",
+     "tested_at": "2026-12-10T04:28:42+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
      "played_seconds": 60.9,
-     "wait_seconds": 136,
+     "wait_seconds": 65,
      "resolution": "1920x1080",
      "drm": false,
      "shot": "data/shots/2026-12-10/cybr-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-10T02:58:08+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-10T04:34:08+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-10/cybr-player.webp",
-     "attempts": 2
+     "played_seconds": 60.9,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-10/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T03:04:06+01:00",
-     "url": "https://sport.tvp.pl/96960067/paulina-uscinowicz-o-kolejnych-meczach-polek-w-me-pilkarek-recznych-zawsze-jest-cos-do-ugrania-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-10T04:36:02+01:00",
+     "url": "https://sport.tvp.pl/96959941/me-pilkarek-recznych-joanna-gadzina-odskoczylysmy-ale-to-bylo-ciezkie-spotkanie-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
@@ -409,7 +412,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T03:05:44+01:00",
+     "tested_at": "2026-12-10T04:44:51+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-10/cybr-wppilot.webp"
     },
@@ -417,7 +420,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T03:05:59+01:00",
+     "tested_at": "2026-12-10T04:45:06+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/cybr-polsat.webp"
@@ -429,7 +432,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 40.0
+   "speed_mbps": 95.3
   },
   {
    "id": "pia",
@@ -441,20 +444,19 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T03:06:40+01:00",
+     "tested_at": "2026-12-10T04:45:42+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
      "played_seconds": 60.9,
-     "wait_seconds": 80,
+     "wait_seconds": 60,
      "resolution": "1920x1080",
      "drm": false,
+     "kind": null,
      "shot": "data/shots/2026-12-10/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-10T03:12:45+01:00",
+     "tested_at": "2026-12-10T04:49:08+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "shot": "data/shots/2026-12-10/pia-player.webp",
@@ -463,10 +465,10 @@
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-10T03:13:58+01:00",
+     "tested_at": "2026-12-10T04:50:20+01:00",
      "url": "https://sport.tvp.pl/96959941/me-pilkarek-recznych-joanna-gadzina-odskoczylysmy-ale-to-bylo-ciezkie-spotkanie-wideo",
      "played_seconds": 60.8,
-     "wait_seconds": 45,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -478,7 +480,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T03:23:37+01:00",
+     "tested_at": "2026-12-10T04:51:43+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-10/pia-wppilot.webp"
     },
@@ -486,7 +488,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-10T03:23:52+01:00",
+     "tested_at": "2026-12-10T04:51:57+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-10/pia-polsat.webp"
@@ -498,7 +500,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 48.9
+   "speed_mbps": 67.7
   }
  ],
  "services": [
@@ -533,5 +535,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-10T03:24:14+01:00"
+ "finished_at": "2026-12-10T04:52:18+01:00"
 }
