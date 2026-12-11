@@ -300,10 +300,68 @@
    "name": "ExpressVPN",
    "plan": "plan płatny",
    "server": "ExpressVPN Polska",
-   "tested": false,
-   "services": {},
-   "checks": {},
-   "note": "Adres IP serwera VPN nie jest polski"
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-11T01:03:47+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.7,
+     "wait_seconds": 45,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-11/expr-tvpvod.webp"
+    },
+    "player": {
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-11T01:11:32+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-11/expr-player.webp",
+     "attempts": 2
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-11T01:17:20+01:00",
+     "url": "https://sport.tvp.pl/96983746/artur-manista-o-sydney-hobart-najtrudniejsze-regaty-w-jakich-wzialem-udzial-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 5,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-11/expr-tvpsport.webp"
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-11T01:18:55+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-11/expr-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-11T01:19:10+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-11/expr-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "188.212.135.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
+   },
+   "speed_mbps": 59.4
   },
   {
    "id": "cybr",

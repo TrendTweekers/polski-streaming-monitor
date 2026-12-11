@@ -21,7 +21,11 @@ jobs:
     outputs:
       run: ${{ steps.g.outputs.run }}
     steps:
+      # ref: main = the newest commit, not the one the run was queued on. Without it a queued
+      # second run reads yesterday's latest.json and tests again (happened 10 and 11 Dec).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: g
         run: |
           last=$(python -c "import json;print(json.load(open('site/data/latest.json'))['date'])")

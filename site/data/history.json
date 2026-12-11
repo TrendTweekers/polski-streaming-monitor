@@ -867,6 +867,11 @@
     "tvpvod": "ok",
     "player": "blocked",
     "tvpsport": "okr"
+   },
+   "expr": {
+    "tvpvod": "ok",
+    "player": "blocked",
+    "tvpsport": "ok"
    }
   }
  },
@@ -1469,6 +1474,10 @@
     "polsat": "ok"
    },
    "pia": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   },
+   "expr": {
     "wppilot": "ok",
     "polsat": "ok"
    }
