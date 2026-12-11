@@ -628,12 +628,12 @@
 "vpn": false,
 "c": "PL"
 },
-"surf": {
+"protonfree": {
 "s": "ok",
 "vpn": false,
 "c": "PL"
 },
-"expr": {
+"surf": {
 "s": "ok",
 "vpn": false,
 "c": "PL"

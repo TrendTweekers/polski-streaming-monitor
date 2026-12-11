@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "started_at": "2026-12-11T00:15:44+01:00",
+ "started_at": "2026-12-11T01:49:20+01:00",
  "runner": {
   "country": "US"
  },
@@ -14,33 +14,37 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-11T00:16:12+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-11T01:56:30+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 191,
+     "played_seconds": 60.8,
+     "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-11/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-11/nord-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-11T00:26:21+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-11T02:00:39+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-11/nord-player.webp",
-     "attempts": 2
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-11/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T00:32:08+01:00",
-     "url": "https://sport.tvp.pl/96983746/artur-manista-o-sydney-hobart-najtrudniejsze-regaty-w-jakich-wzialem-udzial-wideo",
-     "played_seconds": 60.7,
-     "wait_seconds": 65,
+     "tested_at": "2026-12-11T02:02:33+01:00",
+     "url": "https://sport.tvp.pl/96983705/zwyciezcy-z-orlika-na-stadion-w-porto-sprawdzili-sie-na-tle-rowiesnikow-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -52,7 +56,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T00:36:50+01:00",
+     "tested_at": "2026-12-11T02:14:51+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-11/nord-wppilot.webp"
     },
@@ -60,7 +64,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T00:37:05+01:00",
+     "tested_at": "2026-12-11T02:15:06+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-11/nord-polsat.webp"
@@ -72,7 +76,7 @@
     "country": "PL",
     "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 47.5
+   "speed_mbps": 49.4
   },
   {
    "id": "proton",
@@ -84,10 +88,10 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T00:37:43+01:00",
+     "tested_at": "2026-12-11T02:15:43+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 71,
+     "played_seconds": 60.8,
+     "wait_seconds": 76,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -96,11 +100,11 @@
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T00:40:24+01:00",
+     "tested_at": "2026-12-11T02:18:14+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 30,
-     "resolution": "960x540",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
      "shot": "data/shots/2026-12-11/proton-player.webp"
@@ -108,10 +112,10 @@
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T00:42:24+01:00",
-     "url": "https://sport.tvp.pl/96983746/artur-manista-o-sydney-hobart-najtrudniejsze-regaty-w-jakich-wzialem-udzial-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-11T02:20:07+01:00",
+     "url": "https://sport.tvp.pl/96983724/zimowa-akademia-sportu-w-wodzislawiu-slaskim-czyli-sporty-zimowe-pod-jednym-dachem-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -123,7 +127,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T00:45:26+01:00",
+     "tested_at": "2026-12-11T02:32:23+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-11/proton-wppilot.webp"
     },
@@ -131,7 +135,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T00:45:41+01:00",
+     "tested_at": "2026-12-11T02:32:38+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-11/proton-polsat.webp"
@@ -143,17 +147,79 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 50.5
+   "speed_mbps": 53.4
   },
   {
    "id": "protonfree",
    "name": "Proton VPN",
    "plan": "plan darmowy",
    "server": "PL-FREE#1",
-   "tested": false,
-   "services": {},
-   "checks": {},
-   "note": "Serwer VPN nie odpowiadał"
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-11T02:38:01+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.8,
+     "wait_seconds": 96,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-11/protonfree-tvpvod.webp",
+     "attempts": 2
+    },
+    "player": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-11T02:40:52+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.7,
+     "wait_seconds": 45,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-11/protonfree-player.webp"
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-11T02:42:50+01:00",
+     "url": "https://sport.tvp.pl/96983724/zimowa-akademia-sportu-w-wodzislawiu-slaskim-czyli-sporty-zimowe-pod-jednym-dachem-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 50,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-11/protonfree-tvpsport.webp"
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-11T02:45:06+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-11/protonfree-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-11T02:45:21+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-11/protonfree-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "149.102.244.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS212238 Datacamp Limited"
+   },
+   "speed_mbps": 55.4
   },
   {
    "id": "surf",
@@ -163,33 +229,39 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-11T00:46:56+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-11T02:53:17+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 46,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.8,
+     "wait_seconds": 181,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-11/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-11/surf-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-11T00:54:41+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-11T03:07:20+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
      "shot": "data/shots/2026-12-11/surf-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T01:00:29+01:00",
+     "tested_at": "2026-12-11T03:09:14+01:00",
      "url": "https://sport.tvp.pl/96983746/artur-manista-o-sydney-hobart-najtrudniejsze-regaty-w-jakich-wzialem-udzial-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 50,
+     "played_seconds": 60.7,
+     "wait_seconds": 75,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -201,7 +273,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T01:02:43+01:00",
+     "tested_at": "2026-12-11T03:18:06+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-11/surf-wppilot.webp"
     },
@@ -209,87 +281,29 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T01:02:58+01:00",
+     "tested_at": "2026-12-11T03:18:21+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-11/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.128.38.x",
+    "ip": "45.134.212.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS9009 M247 Europe SRL"
+    "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 45.6
+   "speed_mbps": 44.5
   },
   {
    "id": "expr",
    "name": "ExpressVPN",
    "plan": "plan płatny",
    "server": "ExpressVPN Polska",
-   "tested": true,
-   "services": {
-    "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-11T01:03:47+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 45,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-11/expr-tvpvod.webp"
-    },
-    "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-11T01:11:32+01:00",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-11/expr-player.webp",
-     "attempts": 2
-    },
-    "tvpsport": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-11T01:17:20+01:00",
-     "url": "https://sport.tvp.pl/96983746/artur-manista-o-sydney-hobart-najtrudniejsze-regaty-w-jakich-wzialem-udzial-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 5,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-11/expr-tvpsport.webp"
-    }
-   },
-   "checks": {
-    "wppilot": {
-     "status": "ok",
-     "reason": null,
-     "kind": null,
-     "tested_at": "2026-12-11T01:18:55+01:00",
-     "country": "PL",
-     "shot": "data/shots/2026-12-11/expr-wppilot.webp"
-    },
-    "polsat": {
-     "status": "ok",
-     "reason": null,
-     "kind": null,
-     "tested_at": "2026-12-11T01:19:10+01:00",
-     "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-11/expr-polsat.webp"
-    }
-   },
-   "exit": {
-    "ip": "188.212.135.x",
-    "city": "Warsaw",
-    "country": "PL",
-    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
-   },
-   "speed_mbps": 59.4
+   "tested": false,
+   "services": {},
+   "checks": {},
+   "note": "Adres IP serwera VPN nie jest polski"
   },
   {
    "id": "cybr",
@@ -301,10 +315,10 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T01:19:46+01:00",
+     "tested_at": "2026-12-11T03:19:11+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 70,
+     "played_seconds": 60.8,
+     "wait_seconds": 95,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
@@ -313,10 +327,10 @@
     "player": {
      "status": "unstable",
      "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-11T01:28:03+01:00",
+     "tested_at": "2026-12-11T03:27:53+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 50,
+     "wait_seconds": 55,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
@@ -326,7 +340,7 @@
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T01:30:14+01:00",
+     "tested_at": "2026-12-11T03:30:01+01:00",
      "url": "https://sport.tvp.pl/96983746/artur-manista-o-sydney-hobart-najtrudniejsze-regaty-w-jakich-wzialem-udzial-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
@@ -341,7 +355,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T01:31:44+01:00",
+     "tested_at": "2026-12-11T03:31:31+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-11/cybr-wppilot.webp"
     },
@@ -349,7 +363,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T01:31:59+01:00",
+     "tested_at": "2026-12-11T03:31:47+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-11/cybr-polsat.webp"
@@ -361,7 +375,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 61.3
+   "speed_mbps": 64.8
   },
   {
    "id": "pia",
@@ -373,36 +387,36 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-11T01:32:40+01:00",
+     "tested_at": "2026-12-11T03:32:27+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
      "played_seconds": 60.7,
-     "wait_seconds": 60,
+     "wait_seconds": 51,
      "resolution": "1920x1080",
      "drm": false,
+     "kind": null,
      "shot": "data/shots/2026-12-11/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-11T01:38:14+01:00",
+     "tested_at": "2026-12-11T03:35:44+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "shot": "data/shots/2026-12-11/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-11T01:39:27+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-11T03:49:06+01:00",
      "url": "https://sport.tvp.pl/96983724/zimowa-akademia-sportu-w-wodzislawiu-slaskim-czyli-sporty-zimowe-pod-jednym-dachem-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 45,
+     "played_seconds": 60.7,
+     "wait_seconds": 35,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-11/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-11/pia-tvpsport.webp",
+     "attempts": 2
     }
    },
    "checks": {
@@ -410,7 +424,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T01:47:49+01:00",
+     "tested_at": "2026-12-11T03:51:04+01:00",
      "country": "PL",
      "shot": "data/shots/2026-12-11/pia-wppilot.webp"
     },
@@ -418,7 +432,7 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-11T01:48:04+01:00",
+     "tested_at": "2026-12-11T03:51:19+01:00",
      "country": "PL",
      "vpn_flag": false,
      "shot": "data/shots/2026-12-11/pia-polsat.webp"
@@ -430,7 +444,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 47.5
+   "speed_mbps": 50.7
   }
  ],
  "services": [
@@ -465,5 +479,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-11T01:48:26+01:00"
+ "finished_at": "2026-12-11T03:51:41+01:00"
 }
