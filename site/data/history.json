@@ -836,6 +836,38 @@
     "player": "blocked",
     "tvpsport": "ok"
    }
+  },
+  "2026-12-11": {
+   "nord": {
+    "tvpvod": "ok",
+    "player": "blocked",
+    "tvpsport": "ok"
+   },
+   "proton": {
+    "tvpvod": "ok",
+    "player": "ok",
+    "tvpsport": "ok"
+   },
+   "surf": {
+    "tvpvod": "ok",
+    "player": "blocked",
+    "tvpsport": "ok"
+   },
+   "expr": {
+    "tvpvod": "ok",
+    "player": "blocked",
+    "tvpsport": "ok"
+   },
+   "cybr": {
+    "tvpvod": "ok",
+    "player": "okr",
+    "tvpsport": "ok"
+   },
+   "pia": {
+    "tvpvod": "okr",
+    "player": "blocked",
+    "tvpsport": "ok"
+   }
   }
  },
  "checks": {
@@ -1395,6 +1427,32 @@
     "polsat": "ok"
    },
    "protonfree": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   },
+   "surf": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   },
+   "expr": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   },
+   "cybr": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   },
+   "pia": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   }
+  },
+  "2026-12-11": {
+   "nord": {
+    "wppilot": "ok",
+    "polsat": "ok"
+   },
+   "proton": {
     "wppilot": "ok",
     "polsat": "ok"
    },
