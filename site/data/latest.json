@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "started_at": "2026-12-13T00:25:37+01:00",
+ "date": "2026-12-14",
+ "started_at": "2026-12-14T00:15:27+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,35 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T00:25:54+01:00",
+     "tested_at": "2026-12-14T00:15:42+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 181,
+     "played_seconds": 60.8,
+     "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-14/nord-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-13T00:35:51+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-14T00:19:51+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-13/nord-player.webp",
-     "attempts": 2
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-14/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T00:41:37+01:00",
-     "url": "https://sport.tvp.pl/97014453/aleksander-zniszczol-to-dobry-punkt-wyjscia-mozna-wykonac-progres-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-14T00:21:44+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.9,
      "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -52,18 +55,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T00:45:54+01:00",
+     "tested_at": "2026-12-14T00:26:02+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-14/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T00:46:09+01:00",
+     "tested_at": "2026-12-14T00:26:16+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/nord-polsat.webp"
+     "shot": "data/shots/2026-12-14/nord-polsat.webp"
     }
    },
    "exit": {
@@ -72,7 +75,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 52.4
+   "speed_mbps": 60.0
   },
   {
    "id": "proton",
@@ -84,38 +87,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T00:46:43+01:00",
+     "tested_at": "2026-12-14T00:26:51+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
+     "played_seconds": 60.8,
      "wait_seconds": 75,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-14/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T00:49:28+01:00",
+     "tested_at": "2026-12-14T00:29:37+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
+     "played_seconds": 60.6,
      "wait_seconds": 25,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-13/proton-player.webp"
+     "shot": "data/shots/2026-12-14/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T00:51:22+01:00",
-     "url": "https://sport.tvp.pl/97014446/ps-w-skokach-klemens-joniak-podsumowal-sobotni-konkurs-w-titisee-neustadt-ciesza-mnie-te-cztery-punkty-wideo",
-     "played_seconds": 60.4,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-14T00:31:30+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -123,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T00:58:47+01:00",
+     "tested_at": "2026-12-14T00:34:38+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-14/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T00:59:01+01:00",
+     "tested_at": "2026-12-14T00:34:53+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/proton-polsat.webp"
+     "shot": "data/shots/2026-12-14/proton-polsat.webp"
     }
    },
    "exit": {
@@ -143,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 66.6
+   "speed_mbps": 64.6
   },
   {
    "id": "protonfree",
@@ -153,40 +156,41 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-13T01:00:02+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-14T00:39:33+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 20,
+     "played_seconds": 60.8,
+     "wait_seconds": 136,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-14/protonfree-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:01:36+01:00",
+     "tested_at": "2026-12-14T00:43:02+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 51,
-     "resolution": "640x360",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-13/protonfree-player.webp"
+     "shot": "data/shots/2026-12-14/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:03:39+01:00",
-     "url": "https://sport.tvp.pl/97014446/ps-w-skokach-klemens-joniak-podsumowal-sobotni-konkurs-w-titisee-neustadt-ciesza-mnie-te-cztery-punkty-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-14T00:44:55+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -194,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:05:10+01:00",
+     "tested_at": "2026-12-14T00:46:24+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-14/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:05:25+01:00",
+     "tested_at": "2026-12-14T00:46:38+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-14/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -226,38 +230,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:06:00+01:00",
+     "tested_at": "2026-12-14T00:47:15+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 186,
+     "played_seconds": 60.8,
+     "wait_seconds": 207,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-14/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:10:18+01:00",
+     "tested_at": "2026-12-14T00:51:55+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
+     "played_seconds": 60.7,
      "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-13/surf-player.webp"
+     "shot": "data/shots/2026-12-14/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:12:11+01:00",
-     "url": "https://sport.tvp.pl/97014453/aleksander-zniszczol-to-dobry-punkt-wyjscia-mozna-wykonac-progres-wideo",
-     "played_seconds": 60.6,
+     "tested_at": "2026-12-14T00:53:50+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -265,18 +269,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:20:33+01:00",
+     "tested_at": "2026-12-14T00:56:08+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-14/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:20:48+01:00",
+     "tested_at": "2026-12-14T00:56:24+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/surf-polsat.webp"
+     "shot": "data/shots/2026-12-14/surf-polsat.webp"
     }
    },
    "exit": {
@@ -285,7 +289,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 59.9
+   "speed_mbps": 52.7
   },
   {
    "id": "expr",
@@ -295,41 +299,41 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-13T01:21:29+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-14T01:01:26+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 181,
+     "played_seconds": 60.8,
+     "wait_seconds": 121,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/expr-tvpvod.webp"
+     "shot": "data/shots/2026-12-14/expr-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-13T01:31:29+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-14T01:04:58+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 40,
-     "resolution": "640x360",
+     "played_seconds": 60.5,
+     "wait_seconds": 30,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-13/expr-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-14/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:33:25+01:00",
-     "url": "https://sport.tvp.pl/97014453/aleksander-zniszczol-to-dobry-punkt-wyjscia-mozna-wykonac-progres-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-14T01:06:57+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -337,18 +341,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:34:53+01:00",
+     "tested_at": "2026-12-14T01:09:59+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-14/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:35:08+01:00",
+     "tested_at": "2026-12-14T01:10:14+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/expr-polsat.webp"
+     "shot": "data/shots/2026-12-14/expr-polsat.webp"
     }
    },
    "exit": {
@@ -357,7 +361,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 74.1
+   "speed_mbps": 65.0
   },
   {
    "id": "cybr",
@@ -369,38 +373,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:35:40+01:00",
+     "tested_at": "2026-12-14T01:10:57+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 60,
+     "played_seconds": 60.8,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-14/cybr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:37:54+01:00",
+     "tested_at": "2026-12-14T01:12:31+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
+     "played_seconds": 60.7,
      "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-13/cybr-player.webp"
+     "shot": "data/shots/2026-12-14/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:39:47+01:00",
-     "url": "https://sport.tvp.pl/97014423/kacper-tomasiak-zbliza-sie-do-scislej-czolowki-pucharu-swiata-to-nie-sa-duze-roznice-wideo",
-     "played_seconds": 60.4,
+     "tested_at": "2026-12-14T01:14:24+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -408,18 +412,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:50:51+01:00",
+     "tested_at": "2026-12-14T01:15:53+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-14/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:51:06+01:00",
+     "tested_at": "2026-12-14T01:16:08+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-14/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -428,7 +432,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 84.4
+   "speed_mbps": 82.4
   },
   {
    "id": "pia",
@@ -440,36 +444,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:51:44+01:00",
+     "tested_at": "2026-12-14T01:16:45+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.5,
-     "wait_seconds": 60,
+     "played_seconds": 60.7,
+     "wait_seconds": 45,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-13/pia-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-14/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-13T01:56:50+01:00",
+     "tested_at": "2026-12-14T01:19:55+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-13/pia-player.webp",
+     "shot": "data/shots/2026-12-14/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-13T01:58:02+01:00",
-     "url": "https://sport.tvp.pl/97014423/kacper-tomasiak-zbliza-sie-do-scislej-czolowki-pucharu-swiata-to-nie-sa-duze-roznice-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 35,
+     "tested_at": "2026-12-14T01:21:07+01:00",
+     "url": "https://sport.tvp.pl/97025475/szymon-sarniak-zadebiutowal-w-konkursach-pucharu-swiata-pokonal-krafta-i-lindvika-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 45,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-13/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-14/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -477,18 +480,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T01:59:55+01:00",
+     "tested_at": "2026-12-14T01:23:10+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-13/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-14/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-13T02:00:09+01:00",
+     "tested_at": "2026-12-14T01:23:25+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-13/pia-polsat.webp"
+     "shot": "data/shots/2026-12-14/pia-polsat.webp"
     }
    },
    "exit": {
@@ -497,7 +500,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 57.7
+   "speed_mbps": 63.5
   }
  ],
  "services": [
@@ -532,5 +535,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-13T02:00:31+01:00"
+ "finished_at": "2026-12-14T01:23:46+01:00"
 }
