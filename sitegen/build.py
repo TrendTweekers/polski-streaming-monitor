@@ -660,7 +660,7 @@ PROFILE = {
                  pros=["Bez limitu urządzeń", "9,49 zł za miesiąc w planie na 27 miesięcy", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Do ceny może dojść VAT"]),
     "expr": dict(tag="Najwięcej urządzeń z limitem: 14", badge="", price="ok. 10,93 zł", unit="za miesiąc (2,49 €)",
-                 terms="69,72 € za pierwsze 28 miesięcy, potem 79,95 € za rok. Cena z oferty świątecznej (2–15.12.2026), sprawdzona 2.12.2026. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
+                 terms="69,72 € za pierwsze 28 miesięcy, potem 79,95 € za rok. Cena z oferty świątecznej (2–29.12.2026), potwierdzona przez ExpressVPN 15.12.2026. Przeliczenie na złote po kursie NBP z 10.11.2026 (4,3895 zł). Bank może policzyć inaczej.",
                  pros=["Do 14 urządzeń jednocześnie", "Serwer w Warszawie", "Aplikacje na Android TV, Apple TV i Fire TV"],
                  cons=["Cena tylko w euro", "Zwrot w 30 dni tylko dla nowych klientów"]),
     "pia": dict(tag="Private Internet Access: bez limitu urządzeń", badge="", price="ok. 6,10 zł", unit="za miesiąc (1,39 €)",
