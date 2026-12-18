@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "started_at": "2026-12-17T06:40:14+01:00",
+ "date": "2026-12-18",
+ "started_at": "2026-12-18T06:40:28+01:00",
  "runner": {
   "country": "US"
  },
@@ -14,41 +14,38 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-17T06:47:22+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 161,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-17/nord-tvpvod.webp",
-     "attempts": 2
-    },
-    "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T06:51:16+01:00",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 40,
-     "resolution": "640x360",
-     "drm": true,
+     "tested_at": "2026-12-18T06:40:51+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
-     "shot": "data/shots/2026-12-17/nord-player.webp"
+     "reloaded": true,
+     "played_seconds": 60.8,
+     "wait_seconds": 181,
+     "resolution": "1920x1080",
+     "drm": false,
+     "shot": "data/shots/2026-12-18/nord-tvpvod.webp"
+    },
+    "player": {
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-18T06:54:44+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-18/nord-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T06:53:08+01:00",
-     "url": "https://sport.tvp.pl/97078772/katarzyna-wasick-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
+     "tested_at": "2026-12-18T07:00:31+01:00",
+     "url": "https://sport.tvp.pl/97085753/player-of-the-night-luka-doncic-zawodnikiem-nocy-nba-16122026-wideo",
      "played_seconds": 60.8,
-     "wait_seconds": 55,
+     "wait_seconds": 31,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-18/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -56,27 +53,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T06:57:25+01:00",
+     "tested_at": "2026-12-18T07:04:39+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-17/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-18/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T06:57:39+01:00",
+     "tested_at": "2026-12-18T07:04:54+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-17/nord-polsat.webp"
+     "shot": "data/shots/2026-12-18/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.161.x",
+    "ip": "187.15.160.x",
     "city": "Warsaw",
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 71.0
+   "speed_mbps": 40.5
   },
   {
    "id": "proton",
@@ -88,38 +85,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T06:58:12+01:00",
+     "tested_at": "2026-12-18T07:05:32+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 55,
+     "played_seconds": 60.5,
+     "wait_seconds": 21,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-18/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:00:37+01:00",
+     "tested_at": "2026-12-18T07:07:23+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 25,
+     "played_seconds": 60.6,
+     "wait_seconds": 30,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-17/proton-player.webp"
+     "shot": "data/shots/2026-12-18/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:02:30+01:00",
-     "url": "https://sport.tvp.pl/97078772/katarzyna-wasick-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
+     "tested_at": "2026-12-18T07:09:22+01:00",
+     "url": "https://sport.tvp.pl/97085753/player-of-the-night-luka-doncic-zawodnikiem-nocy-nba-16122026-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-18/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -127,18 +124,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:05:09+01:00",
+     "tested_at": "2026-12-18T07:12:16+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-17/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-18/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:05:29+01:00",
+     "tested_at": "2026-12-18T07:12:31+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-17/proton-polsat.webp"
+     "shot": "data/shots/2026-12-18/proton-polsat.webp"
     }
    },
    "exit": {
@@ -147,7 +144,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 72.6
+   "speed_mbps": 50.4
   },
   {
    "id": "protonfree",
@@ -159,36 +156,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:06:27+01:00",
+     "tested_at": "2026-12-18T07:13:35+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.8,
-     "wait_seconds": 106,
+     "played_seconds": 60.7,
+     "wait_seconds": 136,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-17/protonfree-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-18/protonfree-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-17T07:17:46+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-18T07:22:51+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-17/protonfree-player.webp",
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-18/protonfree-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:23:31+01:00",
-     "url": "https://sport.tvp.pl/97078772/katarzyna-wasick-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
+     "tested_at": "2026-12-18T07:24:44+01:00",
+     "url": "https://sport.tvp.pl/97085753/player-of-the-night-luka-doncic-zawodnikiem-nocy-nba-16122026-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-18/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -196,18 +196,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:24:59+01:00",
+     "tested_at": "2026-12-18T07:26:14+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-17/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-18/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:25:18+01:00",
+     "tested_at": "2026-12-18T07:26:29+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-17/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-18/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -216,7 +216,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 80.1
+   "speed_mbps": 50.3
   },
   {
    "id": "surf",
@@ -228,38 +228,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:26:18+01:00",
+     "tested_at": "2026-12-18T07:27:08+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.7,
-     "wait_seconds": 186,
+     "wait_seconds": 182,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-18/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:30:53+01:00",
+     "tested_at": "2026-12-18T07:31:24+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "wait_seconds": 25,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-17/surf-player.webp"
+     "shot": "data/shots/2026-12-18/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:32:46+01:00",
-     "url": "https://sport.tvp.pl/97078550/monika-kobylinska-brakuje-nam-doswiadczenia-boiskowego-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 55,
+     "tested_at": "2026-12-18T07:33:04+01:00",
+     "url": "https://sport.tvp.pl/97085753/player-of-the-night-luka-doncic-zawodnikiem-nocy-nba-16122026-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 30,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-18/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -267,27 +267,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:41:04+01:00",
+     "tested_at": "2026-12-18T07:34:57+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-17/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-18/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:41:19+01:00",
+     "tested_at": "2026-12-18T07:35:13+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-17/surf-polsat.webp"
+     "shot": "data/shots/2026-12-18/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "185.246.208.x",
+    "ip": "45.134.212.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS60068 Datacamp Limited"
+    "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 71.2
+   "speed_mbps": 44.6
   },
   {
    "id": "expr",
@@ -299,39 +299,40 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:41:57+01:00",
+     "tested_at": "2026-12-18T07:36:21+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
-     "played_seconds": 60.7,
-     "wait_seconds": 15,
+     "played_seconds": 60.5,
+     "wait_seconds": 95,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-17/expr-tvpvod.webp"
+     "shot": "data/shots/2026-12-18/expr-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-17T07:46:07+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-18T07:46:40+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 40,
+     "played_seconds": 60.7,
+     "wait_seconds": 55,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-17/expr-player.webp"
+     "shot": "data/shots/2026-12-18/expr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:48:02+01:00",
-     "url": "https://sport.tvp.pl/97078772/katarzyna-wasick-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
+     "tested_at": "2026-12-18T07:48:51+01:00",
+     "url": "https://sport.tvp.pl/97085753/player-of-the-night-luka-doncic-zawodnikiem-nocy-nba-16122026-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-18/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -339,18 +340,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:55:18+01:00",
+     "tested_at": "2026-12-18T07:50:20+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-17/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-18/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T07:55:33+01:00",
+     "tested_at": "2026-12-18T07:50:36+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-17/expr-polsat.webp"
+     "shot": "data/shots/2026-12-18/expr-polsat.webp"
     }
    },
    "exit": {
@@ -359,7 +360,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 86.5
+   "speed_mbps": 64.5
   },
   {
    "id": "cybr",
@@ -371,38 +372,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:56:04+01:00",
+     "tested_at": "2026-12-18T07:51:14+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "wait_seconds": 100,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-18/cybr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:57:58+01:00",
+     "tested_at": "2026-12-18T07:54:09+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "wait_seconds": 55,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-17/cybr-player.webp"
+     "shot": "data/shots/2026-12-18/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-17T07:59:50+01:00",
-     "url": "https://sport.tvp.pl/97078772/katarzyna-wasick-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-18T07:56:17+01:00",
+     "url": "https://sport.tvp.pl/97085753/player-of-the-night-luka-doncic-zawodnikiem-nocy-nba-16122026-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 15,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-17/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-18/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -410,18 +411,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T08:01:13+01:00",
+     "tested_at": "2026-12-18T07:57:58+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-17/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-18/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-17T08:01:28+01:00",
+     "tested_at": "2026-12-18T07:58:13+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-17/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-18/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -430,17 +431,76 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 95.5
+   "speed_mbps": 63.1
   },
   {
    "id": "pia",
    "name": "PIA",
    "plan": "plan płatny",
    "server": "PIA Warszawa",
-   "tested": false,
-   "services": {},
-   "checks": {},
-   "note": "Serwer VPN nie odpowiadał"
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-18T08:02:49+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.6,
+     "wait_seconds": 151,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-18/pia-tvpvod.webp",
+     "attempts": 2
+    },
+    "player": {
+     "status": "blocked",
+     "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
+     "tested_at": "2026-12-18T08:07:46+01:00",
+     "kind": "login_wall",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "shot": "data/shots/2026-12-18/pia-player.webp",
+     "attempts": 2
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-18T08:08:59+01:00",
+     "url": "https://sport.tvp.pl/97078772/katarzyna-wasick-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 5,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-18/pia-tvpsport.webp"
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-18T08:23:52+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-18/pia-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-18T08:24:07+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-18/pia-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "85.237.212.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
+   },
+   "speed_mbps": 48.3
   }
  ],
  "services": [
@@ -475,5 +535,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-17T08:02:00+01:00"
+ "finished_at": "2026-12-18T08:24:29+01:00"
 }
