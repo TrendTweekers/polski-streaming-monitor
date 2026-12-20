@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "started_at": "2026-12-19T06:40:03+01:00",
+ "date": "2026-12-20",
+ "started_at": "2026-12-20T06:40:34+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,39 +16,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T06:40:20+01:00",
+     "tested_at": "2026-12-20T06:40:53+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 181,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.5,
+     "wait_seconds": 171,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-19/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-20/nord-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-19T06:50:18+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T06:48:43+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 40,
+     "played_seconds": 60.7,
+     "wait_seconds": 35,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-19/nord-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-20/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T06:52:11+01:00",
-     "url": "https://sport.tvp.pl/97116499/mistrzostwa-polski-w-padlu-znamy-finalistow-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-20T06:50:30+01:00",
+     "url": "https://sport.tvp.pl/97129892/zuzanna-witych-nominowana-w-plebiscycie-ps-sylwetka-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-20/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -56,27 +56,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T06:56:51+01:00",
+     "tested_at": "2026-12-20T06:54:56+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-19/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-20/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T06:57:05+01:00",
+     "tested_at": "2026-12-20T06:55:10+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-19/nord-polsat.webp"
+     "shot": "data/shots/2026-12-20/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.162.x",
+    "ip": "187.15.163.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS137409 GSL Networks Pty LTD"
+    "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 49.0
+   "speed_mbps": 68.3
   },
   {
    "id": "proton",
@@ -86,41 +86,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-19T07:00:50+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T06:55:43+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.4,
-     "wait_seconds": 95,
+     "played_seconds": 60.6,
+     "wait_seconds": 105,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/proton-tvpvod.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-20/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:03:56+01:00",
+     "tested_at": "2026-12-20T06:58:58+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.4,
-     "wait_seconds": 30,
+     "played_seconds": 60.5,
+     "wait_seconds": 25,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-19/proton-player.webp"
+     "shot": "data/shots/2026-12-20/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:05:55+01:00",
-     "url": "https://sport.tvp.pl/97116499/mistrzostwa-polski-w-padlu-znamy-finalistow-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-20T07:00:51+01:00",
+     "url": "https://sport.tvp.pl/97129892/zuzanna-witych-nominowana-w-plebiscycie-ps-sylwetka-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-20/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -128,18 +127,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:07:25+01:00",
+     "tested_at": "2026-12-20T07:03:39+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-19/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-20/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:07:39+01:00",
+     "tested_at": "2026-12-20T07:03:53+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-19/proton-polsat.webp"
+     "shot": "data/shots/2026-12-20/proton-polsat.webp"
     }
    },
    "exit": {
@@ -148,7 +147,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 53.6
+   "speed_mbps": 74.2
   },
   {
    "id": "protonfree",
@@ -158,39 +157,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "blocked",
-     "reason": "Serwis pokazał błąd odtwarzania",
-     "tested_at": "2026-12-19T07:12:58+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T07:04:52+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": "player",
-     "reloaded": true,
-     "shot": "data/shots/2026-12-19/protonfree-tvpvod.webp",
-     "attempts": 2
+     "played_seconds": 60.4,
+     "wait_seconds": 55,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-20/protonfree-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-19T07:22:25+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T07:07:17+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.4,
-     "wait_seconds": 30,
+     "played_seconds": 60.5,
+     "wait_seconds": 25,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-19/protonfree-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-20/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:24:24+01:00",
-     "url": "https://sport.tvp.pl/97116499/mistrzostwa-polski-w-padlu-znamy-finalistow-wideo",
-     "played_seconds": 60.6,
+     "tested_at": "2026-12-20T07:09:10+01:00",
+     "url": "https://sport.tvp.pl/97129892/zuzanna-witych-nominowana-w-plebiscycie-ps-sylwetka-wideo",
+     "played_seconds": 60.4,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-20/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -198,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:25:53+01:00",
+     "tested_at": "2026-12-20T07:12:04+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-19/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-20/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:26:08+01:00",
+     "tested_at": "2026-12-20T07:12:23+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-19/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-20/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -218,7 +218,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 53.3
+   "speed_mbps": 78.3
   },
   {
    "id": "surf",
@@ -230,38 +230,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:27:29+01:00",
+     "tested_at": "2026-12-20T07:13:23+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.3,
-     "wait_seconds": 190,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.7,
+     "wait_seconds": 171,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-19/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-20/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:32:11+01:00",
+     "tested_at": "2026-12-20T07:21:13+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.4,
-     "wait_seconds": 30,
-     "resolution": "960x540",
+     "played_seconds": 60.7,
+     "wait_seconds": 35,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-19/surf-player.webp"
+     "shot": "data/shots/2026-12-20/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:34:10+01:00",
-     "url": "https://sport.tvp.pl/97116499/mistrzostwa-polski-w-padlu-znamy-finalistow-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-20T07:23:00+01:00",
+     "url": "https://sport.tvp.pl/97129892/zuzanna-witych-nominowana-w-plebiscycie-ps-sylwetka-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-20/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -269,18 +270,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:37:52+01:00",
+     "tested_at": "2026-12-20T07:25:12+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-19/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-20/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:38:07+01:00",
+     "tested_at": "2026-12-20T07:25:27+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-19/surf-polsat.webp"
+     "shot": "data/shots/2026-12-20/surf-polsat.webp"
     }
    },
    "exit": {
@@ -289,17 +290,78 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 27.4
+   "speed_mbps": 72.3
   },
   {
    "id": "expr",
    "name": "ExpressVPN",
    "plan": "plan płatny",
    "server": "ExpressVPN Polska",
-   "tested": false,
-   "services": {},
-   "checks": {},
-   "note": "Serwer VPN nie odpowiadał"
+   "tested": true,
+   "services": {
+    "tvpvod": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T07:26:08+01:00",
+     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "played_seconds": 60.5,
+     "wait_seconds": 90,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-20/expr-tvpvod.webp"
+    },
+    "player": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T07:28:52+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.6,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-20/expr-player.webp"
+    },
+    "tvpsport": {
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-20T07:30:47+01:00",
+     "url": "https://sport.tvp.pl/97129892/zuzanna-witych-nominowana-w-plebiscycie-ps-sylwetka-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 5,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-20/expr-tvpsport.webp"
+    }
+   },
+   "checks": {
+    "wppilot": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-20T07:32:15+01:00",
+     "country": "PL",
+     "shot": "data/shots/2026-12-20/expr-wppilot.webp"
+    },
+    "polsat": {
+     "status": "ok",
+     "reason": null,
+     "kind": null,
+     "tested_at": "2026-12-20T07:32:29+01:00",
+     "country": "PL",
+     "vpn_flag": false,
+     "shot": "data/shots/2026-12-20/expr-polsat.webp"
+    }
+   },
+   "exit": {
+    "ip": "188.212.135.x",
+    "city": "Warsaw",
+    "country": "PL",
+    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
+   },
+   "speed_mbps": 93.9
   },
   {
    "id": "cybr",
@@ -311,38 +373,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:39:49+01:00",
+     "tested_at": "2026-12-20T07:33:01+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 116,
+     "played_seconds": 60.6,
+     "wait_seconds": 171,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-20/cybr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:43:00+01:00",
+     "tested_at": "2026-12-20T07:37:05+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 36,
+     "played_seconds": 60.6,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-19/cybr-player.webp"
+     "shot": "data/shots/2026-12-20/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:44:56+01:00",
-     "url": "https://sport.tvp.pl/97116499/mistrzostwa-polski-w-padlu-znamy-finalistow-wideo",
+     "tested_at": "2026-12-20T07:38:57+01:00",
+     "url": "https://sport.tvp.pl/97129892/zuzanna-witych-nominowana-w-plebiscycie-ps-sylwetka-wideo",
      "played_seconds": 60.5,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-20/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -350,18 +412,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:46:25+01:00",
+     "tested_at": "2026-12-20T07:40:25+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-19/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-20/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T07:46:40+01:00",
+     "tested_at": "2026-12-20T07:40:39+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-19/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-20/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -370,7 +432,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 67.5
+   "speed_mbps": 96.5
   },
   {
    "id": "pia",
@@ -382,36 +444,36 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:47:21+01:00",
+     "tested_at": "2026-12-20T07:41:15+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
-     "played_seconds": 60.5,
-     "wait_seconds": 35,
+     "played_seconds": 60.7,
+     "wait_seconds": 60,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-19/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-20/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-19T07:53:45+01:00",
+     "tested_at": "2026-12-20T07:46:00+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-19/pia-player.webp",
+     "shot": "data/shots/2026-12-20/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-19T07:54:58+01:00",
-     "url": "https://sport.tvp.pl/97114522/maciej-maciusiak-o-kacprze-tomasiaku-na-pewno-jeszcze-sa-rezerwy-wideo",
-     "played_seconds": 60.4,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-20T07:47:12+01:00",
+     "url": "https://sport.tvp.pl/97128787/maciej-maciusiak-dla-takich-chwil-jak-dzis-warto-to-robic-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-19/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-20/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -419,18 +481,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T08:14:29+01:00",
+     "tested_at": "2026-12-20T07:54:40+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-19/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-20/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-19T08:14:43+01:00",
+     "tested_at": "2026-12-20T07:54:54+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-19/pia-polsat.webp"
+     "shot": "data/shots/2026-12-20/pia-polsat.webp"
     }
    },
    "exit": {
@@ -439,7 +501,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 46.6
+   "speed_mbps": 70.9
   }
  ],
  "services": [
@@ -474,5 +536,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-19T08:15:05+01:00"
+ "finished_at": "2026-12-20T07:55:15+01:00"
 }
