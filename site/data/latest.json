@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "started_at": "2026-12-21T06:40:42+01:00",
+ "date": "2026-12-22",
+ "started_at": "2026-12-22T06:40:09+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:41:02+01:00",
+     "tested_at": "2026-12-22T06:40:25+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 171,
+     "played_seconds": 60.6,
+     "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-22/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:45:05+01:00",
+     "tested_at": "2026-12-22T06:44:33+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
+     "played_seconds": 60.6,
      "wait_seconds": 35,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-21/nord-player.webp"
+     "shot": "data/shots/2026-12-22/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:46:53+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
-     "played_seconds": 60.6,
+     "tested_at": "2026-12-22T06:46:20+01:00",
+     "url": "https://sport.tvp.pl/97160007/jakub-marciniak-i-trening-przed-regatami-sydney-hobart-wymagajacy-start-wideo",
+     "played_seconds": 60.5,
      "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-22/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,18 +55,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T06:51:09+01:00",
+     "tested_at": "2026-12-22T06:50:29+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-21/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-22/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T06:51:24+01:00",
+     "tested_at": "2026-12-22T06:50:43+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/nord-polsat.webp"
+     "shot": "data/shots/2026-12-22/nord-polsat.webp"
     }
    },
    "exit": {
@@ -75,7 +75,7 @@
     "country": "PL",
     "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 77.6
+   "speed_mbps": 71.0
   },
   {
    "id": "proton",
@@ -87,38 +87,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:51:56+01:00",
+     "tested_at": "2026-12-22T06:51:17+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.5,
-     "wait_seconds": 100,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-22/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:54:49+01:00",
+     "tested_at": "2026-12-22T06:53:37+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
+     "played_seconds": 60.4,
      "wait_seconds": 25,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-21/proton-player.webp"
+     "shot": "data/shots/2026-12-22/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:56:42+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-22T06:55:30+01:00",
+     "url": "https://sport.tvp.pl/97160007/jakub-marciniak-i-trening-przed-regatami-sydney-hobart-wymagajacy-start-wideo",
+     "played_seconds": 60.4,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-22/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -126,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T06:58:06+01:00",
+     "tested_at": "2026-12-22T06:58:09+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-21/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-22/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T06:58:25+01:00",
+     "tested_at": "2026-12-22T06:58:23+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/proton-polsat.webp"
+     "shot": "data/shots/2026-12-22/proton-polsat.webp"
     }
    },
    "exit": {
@@ -146,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 80.2
+   "speed_mbps": 73.1
   },
   {
    "id": "protonfree",
@@ -158,40 +158,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T06:58:58+01:00",
+     "tested_at": "2026-12-22T06:59:23+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.7,
-     "wait_seconds": 45,
+     "played_seconds": 60.6,
+     "wait_seconds": 120,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-21/protonfree-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-22/protonfree-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-21T07:09:13+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-22T07:08:20+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 40,
-     "resolution": "640x360",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-21/protonfree-player.webp",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-22/protonfree-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:11:05+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 10,
+     "tested_at": "2026-12-22T07:14:04+01:00",
+     "url": "https://sport.tvp.pl/97160007/jakub-marciniak-i-trening-przed-regatami-sydney-hobart-wymagajacy-start-wideo",
+     "played_seconds": 60.4,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-22/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -199,18 +194,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:12:38+01:00",
+     "tested_at": "2026-12-22T07:15:33+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-21/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-22/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:12:57+01:00",
+     "tested_at": "2026-12-22T07:15:52+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-22/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -219,7 +214,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 75.7
+   "speed_mbps": 75.4
   },
   {
    "id": "surf",
@@ -229,40 +224,41 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-21T07:13:31+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-22T07:19:04+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 176,
+     "played_seconds": 60.6,
+     "wait_seconds": 86,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-22/surf-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:17:39+01:00",
+     "tested_at": "2026-12-22T07:21:42+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "played_seconds": 60.6,
+     "wait_seconds": 25,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-21/surf-player.webp"
+     "shot": "data/shots/2026-12-22/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:19:32+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
+     "tested_at": "2026-12-22T07:23:21+01:00",
+     "url": "https://sport.tvp.pl/97160007/jakub-marciniak-i-trening-przed-regatami-sydney-hobart-wymagajacy-start-wideo",
      "played_seconds": 60.6,
-     "wait_seconds": 55,
+     "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-22/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -270,18 +266,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:21:44+01:00",
+     "tested_at": "2026-12-22T07:24:49+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-21/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-22/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:21:59+01:00",
+     "tested_at": "2026-12-22T07:25:05+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/surf-polsat.webp"
+     "shot": "data/shots/2026-12-22/surf-polsat.webp"
     }
    },
    "exit": {
@@ -290,7 +286,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 67.1
+   "speed_mbps": 67.3
   },
   {
    "id": "expr",
@@ -302,38 +298,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:22:41+01:00",
+     "tested_at": "2026-12-22T07:25:49+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.6,
-     "wait_seconds": 90,
+     "wait_seconds": 35,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/expr-tvpvod.webp"
+     "shot": "data/shots/2026-12-22/expr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:25:25+01:00",
+     "tested_at": "2026-12-22T07:27:38+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.7,
      "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-21/expr-player.webp"
+     "shot": "data/shots/2026-12-22/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:27:20+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
+     "tested_at": "2026-12-22T07:29:34+01:00",
+     "url": "https://sport.tvp.pl/97159951/klaudia-zwolinska-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
      "played_seconds": 60.5,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-22/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -341,18 +337,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:28:48+01:00",
+     "tested_at": "2026-12-22T07:40:54+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-21/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-22/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:29:03+01:00",
+     "tested_at": "2026-12-22T07:41:09+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/expr-polsat.webp"
+     "shot": "data/shots/2026-12-22/expr-polsat.webp"
     }
    },
    "exit": {
@@ -361,7 +357,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 93.3
+   "speed_mbps": 88.1
   },
   {
    "id": "cybr",
@@ -373,38 +369,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:29:34+01:00",
+     "tested_at": "2026-12-22T07:41:41+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 35,
+     "played_seconds": 60.5,
+     "wait_seconds": 61,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-22/cybr-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-21T07:31:23+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-22T07:49:39+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 40,
-     "resolution": "640x360",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-21/cybr-player.webp"
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-22/cybr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-21T07:33:15+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
+     "tested_at": "2026-12-22T07:55:25+01:00",
+     "url": "https://sport.tvp.pl/97159951/klaudia-zwolinska-nominowana-w-plebiscycie-przegladu-sportowego-na-najlepszego-sportowca-polski-2026-roku-sylwetka-wideo",
      "played_seconds": 60.5,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-21/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-22/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -412,18 +405,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:34:38+01:00",
+     "tested_at": "2026-12-22T07:56:53+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-21/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-22/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-21T07:34:53+01:00",
+     "tested_at": "2026-12-22T07:57:08+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-22/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -432,76 +425,17 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 94.6
+   "speed_mbps": 78.0
   },
   {
    "id": "pia",
    "name": "PIA",
    "plan": "plan płatny",
    "server": "PIA Warszawa",
-   "tested": true,
-   "services": {
-    "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-21T07:38:26+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 70,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-21/pia-tvpvod.webp",
-     "attempts": 2
-    },
-    "player": {
-     "status": "blocked",
-     "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-21T07:42:00+01:00",
-     "kind": "login_wall",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-21/pia-player.webp",
-     "attempts": 2
-    },
-    "tvpsport": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-21T07:43:12+01:00",
-     "url": "https://sport.tvp.pl/97143699/kacper-tomasiak-z-weekendu-jestem-zadowolony-z-niedzieli-mniej-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 15,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-21/pia-tvpsport.webp"
-    }
-   },
-   "checks": {
-    "wppilot": {
-     "status": "ok",
-     "reason": null,
-     "kind": null,
-     "tested_at": "2026-12-21T07:44:44+01:00",
-     "country": "PL",
-     "shot": "data/shots/2026-12-21/pia-wppilot.webp"
-    },
-    "polsat": {
-     "status": "ok",
-     "reason": null,
-     "kind": null,
-     "tested_at": "2026-12-21T07:44:59+01:00",
-     "country": "PL",
-     "vpn_flag": false,
-     "shot": "data/shots/2026-12-21/pia-polsat.webp"
-    }
-   },
-   "exit": {
-    "ip": "85.237.212.x",
-    "city": "Warsaw",
-    "country": "PL",
-    "org": "AS206092 F.N.S. HOLDINGS LIMITED"
-   },
-   "speed_mbps": 70.4
+   "tested": false,
+   "services": {},
+   "checks": {},
+   "note": "Serwer VPN nie odpowiadał"
   }
  ],
  "services": [
@@ -536,5 +470,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-21T07:45:20+01:00"
+ "finished_at": "2026-12-22T07:57:42+01:00"
 }
