@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "started_at": "2026-12-23T06:41:10+01:00",
+ "date": "2026-12-24",
+ "started_at": "2026-12-24T06:40:23+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T06:41:29+01:00",
+     "tested_at": "2026-12-24T06:40:38+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 186,
+     "played_seconds": 60.9,
+     "wait_seconds": 191,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-24/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T06:45:48+01:00",
+     "tested_at": "2026-12-24T06:45:01+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 41,
+     "played_seconds": 60.9,
+     "wait_seconds": 25,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-23/nord-player.webp"
+     "shot": "data/shots/2026-12-24/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T06:47:40+01:00",
-     "url": "https://sport.tvp.pl/97178957/hs-team-w-sportowym-wieczorze-na-pograniczu-amatorstwa-i-zawodowstwa-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 15,
+     "tested_at": "2026-12-24T06:46:40+01:00",
+     "url": "https://sport.tvp.pl/97203811/swieta-po-goralsku-joanna-jakiela-zdradzila-jak-spedza-boze-narodzenie-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,18 +55,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T06:51:17+01:00",
+     "tested_at": "2026-12-24T06:50:49+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-24/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T06:51:31+01:00",
+     "tested_at": "2026-12-24T06:51:03+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/nord-polsat.webp"
+     "shot": "data/shots/2026-12-24/nord-polsat.webp"
     }
    },
    "exit": {
@@ -75,7 +75,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 70.8
+   "speed_mbps": 70.6
   },
   {
    "id": "proton",
@@ -87,40 +87,36 @@
     "tvpvod": {
      "status": "unstable",
      "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-23T06:56:19+01:00",
+     "tested_at": "2026-12-24T06:54:46+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.6,
-     "wait_seconds": 125,
+     "played_seconds": 60.9,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-23/proton-tvpvod.webp",
+     "kind": null,
+     "shot": "data/shots/2026-12-24/proton-tvpvod.webp",
      "attempts": 2
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-23T07:02:15+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-24T07:02:39+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 30,
-     "resolution": "960x540",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-23/proton-player.webp"
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-24/proton-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:04:14+01:00",
-     "url": "https://sport.tvp.pl/97178957/hs-team-w-sportowym-wieczorze-na-pograniczu-amatorstwa-i-zawodowstwa-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-24T07:08:25+01:00",
+     "url": "https://sport.tvp.pl/97203811/swieta-po-goralsku-joanna-jakiela-zdradzila-jak-spedza-boze-narodzenie-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -128,18 +124,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:07:06+01:00",
+     "tested_at": "2026-12-24T07:09:49+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-24/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:07:26+01:00",
+     "tested_at": "2026-12-24T07:10:08+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/proton-polsat.webp"
+     "shot": "data/shots/2026-12-24/proton-polsat.webp"
     }
    },
    "exit": {
@@ -148,7 +144,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 78.8
+   "speed_mbps": 78.6
   },
   {
    "id": "protonfree",
@@ -158,41 +154,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-23T07:13:25+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-24T07:10:41+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 131,
+     "played_seconds": 58.6,
+     "wait_seconds": 20,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/protonfree-tvpvod.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-24/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:16:49+01:00",
+     "tested_at": "2026-12-24T07:12:40+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 30,
+     "played_seconds": 60.7,
+     "wait_seconds": 40,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-23/protonfree-player.webp"
+     "shot": "data/shots/2026-12-24/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:18:47+01:00",
-     "url": "https://sport.tvp.pl/97178725/tour-de-pologne-2027-bedzie-kolarskie-oblezenie-malborka-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-24T07:14:48+01:00",
+     "url": "https://sport.tvp.pl/97203811/swieta-po-goralsku-joanna-jakiela-zdradzila-jak-spedza-boze-narodzenie-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -200,18 +195,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:26:15+01:00",
+     "tested_at": "2026-12-24T07:17:28+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-24/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:26:35+01:00",
+     "tested_at": "2026-12-24T07:17:48+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-24/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -220,7 +215,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 75.6
+   "speed_mbps": 79.7
   },
   {
    "id": "surf",
@@ -232,39 +227,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:27:34+01:00",
+     "tested_at": "2026-12-24T07:18:48+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
-     "played_seconds": 60.7,
-     "wait_seconds": 196,
+     "played_seconds": 60.9,
+     "wait_seconds": 15,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-23/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-24/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:35:55+01:00",
+     "tested_at": "2026-12-24T07:24:23+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 40,
+     "played_seconds": 60.8,
+     "wait_seconds": 25,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-23/surf-player.webp"
+     "shot": "data/shots/2026-12-24/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:37:48+01:00",
-     "url": "https://sport.tvp.pl/97178725/tour-de-pologne-2027-bedzie-kolarskie-oblezenie-malborka-wideo",
+     "tested_at": "2026-12-24T07:26:01+01:00",
+     "url": "https://sport.tvp.pl/97203811/swieta-po-goralsku-joanna-jakiela-zdradzila-jak-spedza-boze-narodzenie-wideo",
      "played_seconds": 60.7,
-     "wait_seconds": 20,
+     "wait_seconds": 60,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -272,27 +267,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:39:25+01:00",
+     "tested_at": "2026-12-24T07:28:19+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-24/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:39:40+01:00",
+     "tested_at": "2026-12-24T07:28:34+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/surf-polsat.webp"
+     "shot": "data/shots/2026-12-24/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.134.212.x",
+    "ip": "185.246.208.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS60068 Datacamp Limited"
    },
-   "speed_mbps": 69.7
+   "speed_mbps": 73.2
   },
   {
    "id": "expr",
@@ -302,40 +297,35 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-23T07:40:21+01:00",
-     "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 90,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-23/expr-tvpvod.webp"
+     "status": "none",
+     "reason": "Błąd bota: Error",
+     "tested_at": "2026-12-24T07:29:44+01:00",
+     "kind": "bot",
+     "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:43:21+01:00",
+     "tested_at": "2026-12-24T07:30:15+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 30,
-     "resolution": "960x540",
+     "played_seconds": 60.9,
+     "wait_seconds": 25,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-23/expr-player.webp"
+     "shot": "data/shots/2026-12-24/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:45:20+01:00",
-     "url": "https://sport.tvp.pl/97178725/tour-de-pologne-2027-bedzie-kolarskie-oblezenie-malborka-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 5,
+     "tested_at": "2026-12-24T07:31:56+01:00",
+     "url": "https://sport.tvp.pl/97178957/hs-team-w-sportowym-wieczorze-na-pograniczu-amatorstwa-i-zawodowstwa-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 10,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -343,18 +333,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:48:07+01:00",
+     "tested_at": "2026-12-24T07:50:33+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-24/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T07:48:21+01:00",
+     "tested_at": "2026-12-24T07:50:48+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/expr-polsat.webp"
+     "shot": "data/shots/2026-12-24/expr-polsat.webp"
     }
    },
    "exit": {
@@ -363,7 +353,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 82.7
+   "speed_mbps": 89.9
   },
   {
    "id": "cybr",
@@ -375,38 +365,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:49:19+01:00",
+     "tested_at": "2026-12-24T07:51:22+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.7,
-     "wait_seconds": 91,
+     "played_seconds": 60.9,
+     "wait_seconds": 105,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-24/cybr-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:52:03+01:00",
+     "tested_at": "2026-12-24T07:54:21+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
-     "wait_seconds": 26,
+     "played_seconds": 60.8,
+     "wait_seconds": 25,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-23/cybr-player.webp"
+     "shot": "data/shots/2026-12-24/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T07:53:41+01:00",
+     "tested_at": "2026-12-24T07:56:00+01:00",
      "url": "https://sport.tvp.pl/97178957/hs-team-w-sportowym-wieczorze-na-pograniczu-amatorstwa-i-zawodowstwa-wideo",
-     "played_seconds": 60.6,
+     "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -414,18 +404,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T08:00:57+01:00",
+     "tested_at": "2026-12-24T07:57:23+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-24/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T08:01:11+01:00",
+     "tested_at": "2026-12-24T07:57:38+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-24/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -434,7 +424,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 92.1
+   "speed_mbps": 63.9
   },
   {
    "id": "pia",
@@ -444,38 +434,35 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-23T08:01:47+01:00",
+     "status": "blocked",
+     "reason": "Serwis pokazał błąd odtwarzania",
+     "tested_at": "2026-12-24T08:06:55+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
+     "kind": "player",
      "reloaded": true,
-     "played_seconds": 60.6,
-     "wait_seconds": 20,
-     "resolution": "640x360",
-     "drm": false,
-     "shot": "data/shots/2026-12-23/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-24/pia-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-23T08:06:24+01:00",
+     "tested_at": "2026-12-24T08:16:56+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-23/pia-player.webp",
+     "shot": "data/shots/2026-12-24/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-23T08:07:36+01:00",
-     "url": "https://sport.tvp.pl/97178957/hs-team-w-sportowym-wieczorze-na-pograniczu-amatorstwa-i-zawodowstwa-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 35,
+     "tested_at": "2026-12-24T08:18:09+01:00",
+     "url": "https://sport.tvp.pl/97203766/przy-choince-i-z-czapka-sw-mikolaja-czyli-jak-swieta-spedzaja-pilkarze-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-23/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-24/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -483,18 +470,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T08:09:28+01:00",
+     "tested_at": "2026-12-24T08:30:52+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-23/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-24/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-23T08:09:42+01:00",
+     "tested_at": "2026-12-24T08:31:07+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-23/pia-polsat.webp"
+     "shot": "data/shots/2026-12-24/pia-polsat.webp"
     }
    },
    "exit": {
@@ -503,7 +490,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 66.2
+   "speed_mbps": 71.4
   }
  ],
  "services": [
@@ -538,5 +525,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-23T08:10:03+01:00"
+ "finished_at": "2026-12-24T08:31:28+01:00"
 }
