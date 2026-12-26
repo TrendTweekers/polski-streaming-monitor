@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "started_at": "2026-12-25T06:40:11+01:00",
+ "date": "2026-12-26",
+ "started_at": "2026-12-26T06:40:35+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,35 +16,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T06:40:28+01:00",
+     "tested_at": "2026-12-26T06:40:58+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.9,
      "wait_seconds": 196,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-25/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-26/nord-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-25T06:50:40+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-26T06:49:21+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-25/nord-player.webp",
-     "attempts": 2
+     "played_seconds": 60.9,
+     "wait_seconds": 40,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-26/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T06:56:26+01:00",
+     "tested_at": "2026-12-26T06:51:16+01:00",
      "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 50,
+     "played_seconds": 60.8,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -52,18 +56,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:00:35+01:00",
+     "tested_at": "2026-12-26T06:59:06+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-26/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:00:50+01:00",
+     "tested_at": "2026-12-26T06:59:21+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/nord-polsat.webp"
+     "shot": "data/shots/2026-12-26/nord-polsat.webp"
     }
    },
    "exit": {
@@ -72,7 +76,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 52.2
+   "speed_mbps": 43.8
   },
   {
    "id": "proton",
@@ -82,38 +86,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "blocked",
-     "reason": "Serwis pokazał błąd odtwarzania",
-     "tested_at": "2026-12-25T07:02:02+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-26T07:00:00+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": "player",
-     "reloaded": true,
-     "shot": "data/shots/2026-12-25/proton-tvpvod.webp",
-     "attempts": 2
+     "played_seconds": 60.9,
+     "wait_seconds": 161,
+     "resolution": "1920x1080",
+     "drm": false,
+     "kind": null,
+     "shot": "data/shots/2026-12-26/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:07:44+01:00",
+     "tested_at": "2026-12-26T07:03:56+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 46,
+     "played_seconds": 60.8,
+     "wait_seconds": 41,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-25/proton-player.webp"
+     "shot": "data/shots/2026-12-26/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:09:42+01:00",
+     "tested_at": "2026-12-26T07:05:51+01:00",
      "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.5,
+     "played_seconds": 60.7,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -121,18 +127,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:11:06+01:00",
+     "tested_at": "2026-12-26T07:08:46+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-26/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:11:20+01:00",
+     "tested_at": "2026-12-26T07:09:01+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/proton-polsat.webp"
+     "shot": "data/shots/2026-12-26/proton-polsat.webp"
     }
    },
    "exit": {
@@ -141,7 +147,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 66.8
+   "speed_mbps": 49.4
   },
   {
    "id": "protonfree",
@@ -153,39 +159,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:11:55+01:00",
+     "tested_at": "2026-12-26T07:10:05+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 20,
+     "kind": null,
+     "reloaded": true,
+     "played_seconds": 60.9,
+     "wait_seconds": 121,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-25/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-26/protonfree-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-25T07:19:28+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-26T07:15:50+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.4,
+     "played_seconds": 60.8,
      "wait_seconds": 25,
-     "resolution": "960x540",
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-25/protonfree-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-26/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:21:21+01:00",
-     "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.4,
+     "tested_at": "2026-12-26T07:17:30+01:00",
+     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 5,
-     "resolution": "1920x1080",
+     "resolution": "2560x1440",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -193,18 +199,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:23:59+01:00",
+     "tested_at": "2026-12-26T07:36:09+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-26/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:24:13+01:00",
+     "tested_at": "2026-12-26T07:36:24+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-26/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -213,7 +219,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 66.8
+   "speed_mbps": 46.8
   },
   {
    "id": "surf",
@@ -223,41 +229,40 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-25T07:32:39+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-26T07:37:03+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 196,
+     "played_seconds": 60.8,
+     "wait_seconds": 186,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/surf-tvpvod.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-26/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:37:07+01:00",
+     "tested_at": "2026-12-26T07:41:40+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 40,
-     "resolution": "640x360",
+     "played_seconds": 60.7,
+     "wait_seconds": 30,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-25/surf-player.webp"
+     "shot": "data/shots/2026-12-26/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:39:00+01:00",
-     "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-26T07:43:40+01:00",
+     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 55,
-     "resolution": "1920x1080",
+     "resolution": "2560x1440",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -265,18 +270,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:41:13+01:00",
+     "tested_at": "2026-12-26T07:47:15+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-26/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:41:27+01:00",
+     "tested_at": "2026-12-26T07:47:30+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/surf-polsat.webp"
+     "shot": "data/shots/2026-12-26/surf-polsat.webp"
     }
    },
    "exit": {
@@ -285,7 +290,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 60.5
+   "speed_mbps": 44.2
   },
   {
    "id": "expr",
@@ -297,33 +302,33 @@
     "tvpvod": {
      "status": "none",
      "reason": "Błąd bota: Error",
-     "tested_at": "2026-12-25T07:42:38+01:00",
+     "tested_at": "2026-12-26T07:48:46+01:00",
      "kind": "bot",
      "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:43:09+01:00",
+     "tested_at": "2026-12-26T07:49:17+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.4,
-     "wait_seconds": 25,
-     "resolution": "960x540",
+     "played_seconds": 60.9,
+     "wait_seconds": 42,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-25/expr-player.webp"
+     "shot": "data/shots/2026-12-26/expr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:45:05+01:00",
-     "url": "https://sport.tvp.pl/97214259/maciej-gnatowski-przed-startem-sydney-hobart-zaloga-juz-sie-dograla-wideo",
-     "played_seconds": 60.4,
+     "tested_at": "2026-12-26T07:51:13+01:00",
+     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
+     "played_seconds": 60.7,
      "wait_seconds": 10,
-     "resolution": "1920x1080",
+     "resolution": "2560x1440",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -331,18 +336,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:52:26+01:00",
+     "tested_at": "2026-12-26T07:52:48+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-26/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T07:52:40+01:00",
+     "tested_at": "2026-12-26T07:53:04+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/expr-polsat.webp"
+     "shot": "data/shots/2026-12-26/expr-polsat.webp"
     }
    },
    "exit": {
@@ -351,7 +356,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 82.6
+   "speed_mbps": 58.2
   },
   {
    "id": "cybr",
@@ -361,41 +366,42 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-25T07:53:40+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-26T07:58:46+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
-     "played_seconds": 60.5,
-     "wait_seconds": 85,
+     "played_seconds": 60.8,
+     "wait_seconds": 151,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-25/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-26/cybr-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T07:58:25+01:00",
+     "tested_at": "2026-12-26T08:03:44+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 25,
+     "played_seconds": 60.8,
+     "wait_seconds": 51,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-25/cybr-player.webp"
+     "shot": "data/shots/2026-12-26/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T08:00:02+01:00",
-     "url": "https://sport.tvp.pl/97214259/maciej-gnatowski-przed-startem-sydney-hobart-zaloga-juz-sie-dograla-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-26T08:05:55+01:00",
+     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
-     "resolution": "1920x1080",
+     "resolution": "2560x1440",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -403,18 +409,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T08:01:31+01:00",
+     "tested_at": "2026-12-26T08:07:27+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-26/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T08:01:45+01:00",
+     "tested_at": "2026-12-26T08:07:42+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-26/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -423,7 +429,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 82.4
+   "speed_mbps": 63.2
   },
   {
    "id": "pia",
@@ -435,33 +441,33 @@
     "tvpvod": {
      "status": "blocked",
      "reason": "Serwis pokazał błąd odtwarzania",
-     "tested_at": "2026-12-25T08:11:08+01:00",
+     "tested_at": "2026-12-26T08:16:37+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": "player",
      "reloaded": true,
-     "shot": "data/shots/2026-12-25/pia-tvpvod.webp",
+     "shot": "data/shots/2026-12-26/pia-tvpvod.webp",
      "attempts": 2
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-25T08:21:08+01:00",
+     "tested_at": "2026-12-26T08:26:06+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-25/pia-player.webp",
+     "shot": "data/shots/2026-12-26/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-25T08:22:21+01:00",
-     "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.5,
+     "tested_at": "2026-12-26T08:27:19+01:00",
+     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 55,
-     "resolution": "1920x1080",
+     "resolution": "2560x1440",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-25/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-26/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -469,18 +475,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T08:30:51+01:00",
+     "tested_at": "2026-12-26T08:29:38+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-25/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-26/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-25T08:31:05+01:00",
+     "tested_at": "2026-12-26T08:29:53+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-25/pia-polsat.webp"
+     "shot": "data/shots/2026-12-26/pia-polsat.webp"
     }
    },
    "exit": {
@@ -489,7 +495,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 64.3
+   "speed_mbps": 50.5
   }
  ],
  "services": [
@@ -524,5 +530,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-25T08:31:27+01:00"
+ "finished_at": "2026-12-26T08:30:15+01:00"
 }
