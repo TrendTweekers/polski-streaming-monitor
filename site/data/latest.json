@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "started_at": "2026-12-26T06:40:35+01:00",
+ "date": "2026-12-27",
+ "started_at": "2026-12-27T06:40:12+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,39 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T06:40:58+01:00",
+     "tested_at": "2026-12-27T06:40:32+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
      "played_seconds": 60.9,
-     "wait_seconds": 196,
+     "wait_seconds": 181,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-26/nord-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-27/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T06:49:21+01:00",
+     "tested_at": "2026-12-27T06:44:47+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.9,
-     "wait_seconds": 40,
+     "played_seconds": 60.8,
+     "wait_seconds": 41,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-26/nord-player.webp"
+     "shot": "data/shots/2026-12-27/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T06:51:16+01:00",
-     "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 55,
+     "tested_at": "2026-12-27T06:46:42+01:00",
+     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
+     "played_seconds": 60.6,
+     "wait_seconds": 70,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -56,27 +55,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T06:59:06+01:00",
+     "tested_at": "2026-12-27T06:51:20+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-27/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T06:59:21+01:00",
+     "tested_at": "2026-12-27T06:51:35+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/nord-polsat.webp"
+     "shot": "data/shots/2026-12-27/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.160.x",
+    "ip": "187.15.162.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 43.8
+   "speed_mbps": 48.4
   },
   {
    "id": "proton",
@@ -88,38 +87,35 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:00:00+01:00",
+     "tested_at": "2026-12-27T06:52:12+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.9,
-     "wait_seconds": 161,
+     "played_seconds": 60.8,
+     "wait_seconds": 91,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-27/proton-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-26T07:03:56+01:00",
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-27T07:00:42+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 41,
-     "resolution": "640x360",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-26/proton-player.webp"
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-27/proton-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:05:51+01:00",
-     "url": "https://sport.tvp.pl/97211162/wesolych-swiat-polscy-sportowcy-z-zyczeniami-dla-kibicow-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-27T07:06:31+01:00",
+     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -127,18 +123,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:08:46+01:00",
+     "tested_at": "2026-12-27T07:08:02+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-27/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:09:01+01:00",
+     "tested_at": "2026-12-27T07:08:17+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/proton-polsat.webp"
+     "shot": "data/shots/2026-12-27/proton-polsat.webp"
     }
    },
    "exit": {
@@ -147,7 +143,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 49.4
+   "speed_mbps": 54.5
   },
   {
    "id": "protonfree",
@@ -159,39 +155,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:10:05+01:00",
+     "tested_at": "2026-12-27T07:09:20+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
-     "played_seconds": 60.9,
-     "wait_seconds": 121,
+     "played_seconds": 60.7,
+     "wait_seconds": 85,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-26/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-27/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:15:50+01:00",
+     "tested_at": "2026-12-27T07:15:19+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 25,
-     "resolution": "640x360",
+     "played_seconds": 60.6,
+     "wait_seconds": 30,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-26/protonfree-player.webp"
+     "shot": "data/shots/2026-12-27/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:17:30+01:00",
-     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
-     "played_seconds": 60.8,
+     "tested_at": "2026-12-27T07:17:18+01:00",
+     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
+     "played_seconds": 60.4,
      "wait_seconds": 5,
-     "resolution": "2560x1440",
+     "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -199,18 +195,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:36:09+01:00",
+     "tested_at": "2026-12-27T07:20:03+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-27/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:36:24+01:00",
+     "tested_at": "2026-12-27T07:20:18+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-27/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -219,7 +215,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 46.8
+   "speed_mbps": 52.3
   },
   {
    "id": "surf",
@@ -231,38 +227,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:37:03+01:00",
+     "tested_at": "2026-12-27T07:20:57+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 186,
+     "wait_seconds": 181,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-27/surf-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:41:40+01:00",
+     "tested_at": "2026-12-27T07:25:28+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.7,
+     "played_seconds": 60.6,
      "wait_seconds": 30,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-26/surf-player.webp"
+     "shot": "data/shots/2026-12-27/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:43:40+01:00",
-     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 55,
-     "resolution": "2560x1440",
+     "tested_at": "2026-12-27T07:27:28+01:00",
+     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 75,
+     "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -270,18 +266,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:47:15+01:00",
+     "tested_at": "2026-12-27T07:31:22+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-27/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:47:30+01:00",
+     "tested_at": "2026-12-27T07:31:37+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/surf-polsat.webp"
+     "shot": "data/shots/2026-12-27/surf-polsat.webp"
     }
    },
    "exit": {
@@ -290,7 +286,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 44.2
+   "speed_mbps": 48.0
   },
   {
    "id": "expr",
@@ -302,33 +298,34 @@
     "tvpvod": {
      "status": "none",
      "reason": "Błąd bota: Error",
-     "tested_at": "2026-12-26T07:48:46+01:00",
+     "tested_at": "2026-12-27T07:32:51+01:00",
      "kind": "bot",
      "attempts": 2
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-26T07:49:17+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-27T07:39:07+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.9,
-     "wait_seconds": 42,
+     "played_seconds": 60.8,
+     "wait_seconds": 51,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-26/expr-player.webp"
+     "shot": "data/shots/2026-12-27/expr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T07:51:13+01:00",
-     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
-     "played_seconds": 60.7,
+     "tested_at": "2026-12-27T07:41:11+01:00",
+     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
+     "played_seconds": 60.5,
      "wait_seconds": 10,
-     "resolution": "2560x1440",
+     "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/expr-tvpsport.webp"
     }
    },
    "checks": {
@@ -336,18 +333,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:52:48+01:00",
+     "tested_at": "2026-12-27T07:42:46+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-27/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T07:53:04+01:00",
+     "tested_at": "2026-12-27T07:43:01+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/expr-polsat.webp"
+     "shot": "data/shots/2026-12-27/expr-polsat.webp"
     }
    },
    "exit": {
@@ -356,7 +353,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 58.2
+   "speed_mbps": 61.0
   },
   {
    "id": "cybr",
@@ -366,42 +363,42 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
-     "tested_at": "2026-12-26T07:58:46+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-27T07:43:38+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": null,
      "reloaded": true,
      "played_seconds": 60.8,
-     "wait_seconds": 151,
+     "wait_seconds": 126,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-26/cybr-tvpvod.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-27/cybr-tvpvod.webp"
     },
     "player": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-26T08:03:44+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
+     "tested_at": "2026-12-27T07:55:30+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 51,
+     "played_seconds": 60.9,
+     "wait_seconds": 55,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-26/cybr-player.webp"
+     "shot": "data/shots/2026-12-27/cybr-player.webp",
+     "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T08:05:55+01:00",
-     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
+     "tested_at": "2026-12-27T07:57:38+01:00",
+     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
-     "resolution": "2560x1440",
+     "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -409,18 +406,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T08:07:27+01:00",
+     "tested_at": "2026-12-27T07:59:08+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-27/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T08:07:42+01:00",
+     "tested_at": "2026-12-27T07:59:23+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-27/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -429,7 +426,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 63.2
+   "speed_mbps": 67.5
   },
   {
    "id": "pia",
@@ -441,33 +438,33 @@
     "tvpvod": {
      "status": "blocked",
      "reason": "Serwis pokazał błąd odtwarzania",
-     "tested_at": "2026-12-26T08:16:37+01:00",
+     "tested_at": "2026-12-27T08:09:08+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": "player",
      "reloaded": true,
-     "shot": "data/shots/2026-12-26/pia-tvpvod.webp",
+     "shot": "data/shots/2026-12-27/pia-tvpvod.webp",
      "attempts": 2
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-26T08:26:06+01:00",
+     "tested_at": "2026-12-27T08:19:22+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-26/pia-player.webp",
+     "shot": "data/shots/2026-12-27/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-26T08:27:19+01:00",
-     "url": "https://sport.tvp.pl/97214772/sam-blaskowski-amerykanski-talent-ktory-chce-startowac-dla-polski-wideo",
-     "played_seconds": 60.8,
-     "wait_seconds": 55,
-     "resolution": "2560x1440",
+     "tested_at": "2026-12-27T08:20:35+01:00",
+     "url": "https://sport.tvp.pl/97193885/wielki-szlem-w-skokach-narciarskich-czas-na-zmiany-w-pucharze-swiata-komentarz-wideo",
+     "played_seconds": 60.7,
+     "wait_seconds": 75,
+     "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-26/pia-tvpsport.webp"
+     "shot": "data/shots/2026-12-27/pia-tvpsport.webp"
     }
    },
    "checks": {
@@ -475,18 +472,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T08:29:38+01:00",
+     "tested_at": "2026-12-27T08:29:36+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-26/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-27/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-26T08:29:53+01:00",
+     "tested_at": "2026-12-27T08:29:51+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-26/pia-polsat.webp"
+     "shot": "data/shots/2026-12-27/pia-polsat.webp"
     }
    },
    "exit": {
@@ -495,7 +492,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 50.5
+   "speed_mbps": 49.5
   }
  ],
  "services": [
@@ -530,5 +527,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-26T08:30:15+01:00"
+ "finished_at": "2026-12-27T08:30:13+01:00"
 }
