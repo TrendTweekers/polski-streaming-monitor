@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "started_at": "2026-12-27T06:40:12+01:00",
+ "date": "2026-12-28",
+ "started_at": "2026-12-28T06:40:08+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T06:40:32+01:00",
+     "tested_at": "2026-12-28T06:40:21+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.9,
-     "wait_seconds": 181,
+     "wait_seconds": 176,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-28/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T06:44:47+01:00",
+     "tested_at": "2026-12-28T06:44:30+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 41,
+     "played_seconds": 60.9,
+     "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-27/nord-player.webp"
+     "shot": "data/shots/2026-12-28/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T06:46:42+01:00",
-     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
-     "played_seconds": 60.6,
-     "wait_seconds": 70,
+     "tested_at": "2026-12-28T06:46:23+01:00",
+     "url": "https://sport.tvp.pl/97237018/reprezentanci-polski-siegali-po-laury-na-arenie-miedzynarodowej-podsumowanie-sukcesow-bialo-czerwonych-w-2026-roku-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-28/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,27 +55,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T06:51:20+01:00",
+     "tested_at": "2026-12-28T06:50:41+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-28/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T06:51:35+01:00",
+     "tested_at": "2026-12-28T06:50:56+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/nord-polsat.webp"
+     "shot": "data/shots/2026-12-28/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.162.x",
+    "ip": "187.15.160.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS137409 GSL Networks Pty LTD"
+    "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 48.4
+   "speed_mbps": 74.8
   },
   {
    "id": "proton",
@@ -87,35 +87,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T06:52:12+01:00",
+     "tested_at": "2026-12-28T06:51:29+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.8,
-     "wait_seconds": 91,
+     "wait_seconds": 80,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-28/proton-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-27T07:00:42+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-28T06:54:19+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-27/proton-player.webp",
-     "attempts": 2
+     "played_seconds": 60.7,
+     "wait_seconds": 25,
+     "resolution": "960x540",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-28/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:06:31+01:00",
-     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
+     "tested_at": "2026-12-28T06:56:13+01:00",
+     "url": "https://sport.tvp.pl/97237018/reprezentanci-polski-siegali-po-laury-na-arenie-miedzynarodowej-podsumowanie-sukcesow-bialo-czerwonych-w-2026-roku-wideo",
      "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-28/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -123,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:08:02+01:00",
+     "tested_at": "2026-12-28T06:58:52+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-28/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:08:17+01:00",
+     "tested_at": "2026-12-28T06:59:12+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/proton-polsat.webp"
+     "shot": "data/shots/2026-12-28/proton-polsat.webp"
     }
    },
    "exit": {
@@ -143,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 54.5
+   "speed_mbps": 80.2
   },
   {
    "id": "protonfree",
@@ -155,39 +158,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:09:20+01:00",
+     "tested_at": "2026-12-28T07:00:09+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
-     "played_seconds": 60.7,
-     "wait_seconds": 85,
+     "played_seconds": 60.8,
+     "wait_seconds": 35,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-27/protonfree-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-28/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:15:19+01:00",
+     "tested_at": "2026-12-28T07:01:58+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.6,
-     "wait_seconds": 30,
+     "wait_seconds": 25,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-27/protonfree-player.webp"
+     "shot": "data/shots/2026-12-28/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:17:18+01:00",
-     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
-     "played_seconds": 60.4,
+     "tested_at": "2026-12-28T07:03:51+01:00",
+     "url": "https://sport.tvp.pl/97237018/reprezentanci-polski-siegali-po-laury-na-arenie-miedzynarodowej-podsumowanie-sukcesow-bialo-czerwonych-w-2026-roku-wideo",
+     "played_seconds": 60.6,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-28/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -195,18 +197,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:20:03+01:00",
+     "tested_at": "2026-12-28T07:06:35+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-28/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:20:18+01:00",
+     "tested_at": "2026-12-28T07:06:55+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-28/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -215,7 +217,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 52.3
+   "speed_mbps": 80.4
   },
   {
    "id": "surf",
@@ -225,40 +227,41 @@
    "tested": true,
    "services": {
     "tvpvod": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-27T07:20:57+01:00",
+     "status": "unstable",
+     "reason": "Pierwsza próba nieudana (Serwis pokazał błąd odtwarzania), druga udana",
+     "tested_at": "2026-12-28T07:14:39+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.8,
-     "wait_seconds": 181,
+     "played_seconds": 60.9,
+     "wait_seconds": 171,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-28/surf-tvpvod.webp",
+     "attempts": 2
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:25:28+01:00",
+     "tested_at": "2026-12-28T07:18:43+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 30,
-     "resolution": "960x540",
+     "played_seconds": 60.9,
+     "wait_seconds": 25,
+     "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-27/surf-player.webp"
+     "shot": "data/shots/2026-12-28/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:27:28+01:00",
-     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 75,
+     "tested_at": "2026-12-28T07:20:22+01:00",
+     "url": "https://sport.tvp.pl/97237018/reprezentanci-polski-siegali-po-laury-na-arenie-miedzynarodowej-podsumowanie-sukcesow-bialo-czerwonych-w-2026-roku-wideo",
+     "played_seconds": 60.8,
+     "wait_seconds": 55,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-28/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -266,27 +269,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:31:22+01:00",
+     "tested_at": "2026-12-28T07:22:34+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-28/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:31:37+01:00",
+     "tested_at": "2026-12-28T07:22:50+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/surf-polsat.webp"
+     "shot": "data/shots/2026-12-28/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.134.212.x",
+    "ip": "185.246.208.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS60068 Datacamp Limited"
    },
-   "speed_mbps": 48.0
+   "speed_mbps": 74.1
   },
   {
    "id": "expr",
@@ -298,34 +301,30 @@
     "tvpvod": {
      "status": "none",
      "reason": "Błąd bota: Error",
-     "tested_at": "2026-12-27T07:32:51+01:00",
+     "tested_at": "2026-12-28T07:23:55+01:00",
      "kind": "bot",
      "attempts": 2
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-27T07:39:07+01:00",
-     "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.8,
-     "wait_seconds": 51,
-     "resolution": "640x360",
-     "drm": true,
-     "kind": null,
-     "shot": "data/shots/2026-12-27/expr-player.webp",
-     "attempts": 2
-    },
-    "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:41:11+01:00",
-     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
-     "played_seconds": 60.5,
-     "wait_seconds": 10,
-     "resolution": "1920x1080",
-     "drm": false,
+     "tested_at": "2026-12-28T07:24:25+01:00",
+     "url": "https://player.pl/programy-online/fakty-odcinki,516",
+     "played_seconds": 60.6,
+     "wait_seconds": 30,
+     "resolution": "960x540",
+     "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-27/expr-tvpsport.webp"
+     "shot": "data/shots/2026-12-28/expr-player.webp"
+    },
+    "tvpsport": {
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-28T07:49:08+01:00",
+     "url": "https://sport.tvp.pl/97243796/najlepsze-akcje-nba-26-grudnia-2026-zobacz-top-10-wideo",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-28/expr-tvpsport.webp",
+     "attempts": 2
     }
    },
    "checks": {
@@ -333,18 +332,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:42:46+01:00",
+     "tested_at": "2026-12-28T08:08:58+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-28/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:43:01+01:00",
+     "tested_at": "2026-12-28T08:09:12+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/expr-polsat.webp"
+     "shot": "data/shots/2026-12-28/expr-polsat.webp"
     }
    },
    "exit": {
@@ -353,7 +352,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 61.0
+   "speed_mbps": null
   },
   {
    "id": "cybr",
@@ -365,40 +364,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:43:38+01:00",
+     "tested_at": "2026-12-28T08:10:12+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "kind": null,
-     "reloaded": true,
      "played_seconds": 60.8,
-     "wait_seconds": 126,
+     "wait_seconds": 121,
      "resolution": "1920x1080",
      "drm": false,
-     "shot": "data/shots/2026-12-27/cybr-tvpvod.webp"
+     "kind": null,
+     "shot": "data/shots/2026-12-28/cybr-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-27T07:55:30+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-28T08:13:26+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.9,
-     "wait_seconds": 55,
+     "played_seconds": 60.8,
+     "wait_seconds": 41,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-27/cybr-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-28/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-27T07:57:38+01:00",
-     "url": "https://sport.tvp.pl/97237354/kacper-tomasiak-faworytem-do-wygranej-w-plebiscycie-na-najlepszego-sportowca-polski-na-igrzyskach-byl-kompletny-wideo",
-     "played_seconds": 60.6,
+     "tested_at": "2026-12-28T08:15:20+01:00",
+     "url": "https://sport.tvp.pl/97237018/reprezentanci-polski-siegali-po-laury-na-arenie-miedzynarodowej-podsumowanie-sukcesow-bialo-czerwonych-w-2026-roku-wideo",
+     "played_seconds": 60.8,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-27/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-28/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -406,18 +403,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:59:08+01:00",
+     "tested_at": "2026-12-28T08:18:48+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-28/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T07:59:23+01:00",
+     "tested_at": "2026-12-28T08:19:02+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-28/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -426,7 +423,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 67.5
+   "speed_mbps": 74.2
   },
   {
    "id": "pia",
@@ -438,33 +435,30 @@
     "tvpvod": {
      "status": "blocked",
      "reason": "Serwis pokazał błąd odtwarzania",
-     "tested_at": "2026-12-27T08:09:08+01:00",
+     "tested_at": "2026-12-28T08:27:45+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "kind": "player",
      "reloaded": true,
-     "shot": "data/shots/2026-12-27/pia-tvpvod.webp",
+     "shot": "data/shots/2026-12-28/pia-tvpvod.webp",
      "attempts": 2
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-27T08:19:22+01:00",
+     "tested_at": "2026-12-28T08:37:30+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-27/pia-player.webp",
+     "shot": "data/shots/2026-12-28/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
-     "status": "ok",
-     "reason": null,
-     "tested_at": "2026-12-27T08:20:35+01:00",
-     "url": "https://sport.tvp.pl/97193885/wielki-szlem-w-skokach-narciarskich-czas-na-zmiany-w-pucharze-swiata-komentarz-wideo",
-     "played_seconds": 60.7,
-     "wait_seconds": 75,
-     "resolution": "1920x1080",
-     "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-27/pia-tvpsport.webp"
+     "status": "blocked",
+     "reason": "Film nie ruszył w ciągu 330 s",
+     "tested_at": "2026-12-28T09:01:48+01:00",
+     "url": "https://sport.tvp.pl/97243796/najlepsze-akcje-nba-26-grudnia-2026-zobacz-top-10-wideo",
+     "kind": "timeout",
+     "shot": "data/shots/2026-12-28/pia-tvpsport.webp",
+     "attempts": 2
     }
    },
    "checks": {
@@ -472,18 +466,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T08:29:36+01:00",
+     "tested_at": "2026-12-28T09:22:49+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-27/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-28/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-27T08:29:51+01:00",
+     "tested_at": "2026-12-28T09:23:04+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-27/pia-polsat.webp"
+     "shot": "data/shots/2026-12-28/pia-polsat.webp"
     }
    },
    "exit": {
@@ -492,7 +486,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 49.5
+   "speed_mbps": null
   }
  ],
  "services": [
@@ -527,5 +521,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-27T08:30:13+01:00"
+ "finished_at": "2026-12-28T09:23:51+01:00"
 }
