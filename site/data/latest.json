@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "started_at": "2026-12-30T06:40:06+01:00",
+ "date": "2026-12-31",
+ "started_at": "2026-12-31T06:40:07+01:00",
  "runner": {
   "country": "US"
  },
@@ -16,38 +16,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T06:40:22+01:00",
+     "tested_at": "2026-12-31T06:40:24+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 171,
+     "played_seconds": 60.5,
+     "wait_seconds": 175,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/nord-tvpvod.webp"
+     "shot": "data/shots/2026-12-31/nord-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T06:44:26+01:00",
+     "tested_at": "2026-12-31T06:44:32+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
+     "played_seconds": 60.5,
      "wait_seconds": 40,
      "resolution": "640x360",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-30/nord-player.webp"
+     "shot": "data/shots/2026-12-31/nord-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T06:46:19+01:00",
-     "url": "https://sport.tvp.pl/97280227/maciej-maciusiak-ocenil-6-miejsce-kacpra-tomasiaka-bardzo-solidny-wystep-ale-jest-niedosyt-wideo",
+     "tested_at": "2026-12-31T06:46:24+01:00",
+     "url": "https://sport.tvp.pl/97299081/kamil-kalinowski-to-zwiastuje-mistrza-polski-dla-torunia-wideo",
      "played_seconds": 60.5,
      "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/nord-tvpsport.webp"
+     "shot": "data/shots/2026-12-31/nord-tvpsport.webp"
     }
    },
    "checks": {
@@ -55,27 +55,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T06:50:28+01:00",
+     "tested_at": "2026-12-31T06:50:33+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/nord-wppilot.webp"
+     "shot": "data/shots/2026-12-31/nord-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T06:50:42+01:00",
+     "tested_at": "2026-12-31T06:50:48+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/nord-polsat.webp"
+     "shot": "data/shots/2026-12-31/nord-polsat.webp"
     }
    },
    "exit": {
-    "ip": "187.15.163.x",
+    "ip": "187.15.162.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS137409 GSL Networks Pty LTD"
    },
-   "speed_mbps": 54.6
+   "speed_mbps": 59.6
   },
   {
    "id": "proton",
@@ -87,38 +87,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T06:51:18+01:00",
+     "tested_at": "2026-12-31T06:51:23+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.5,
-     "wait_seconds": 70,
+     "played_seconds": 60.4,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/proton-tvpvod.webp"
+     "shot": "data/shots/2026-12-31/proton-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T06:53:59+01:00",
+     "tested_at": "2026-12-31T06:53:43+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 35,
+     "played_seconds": 60.4,
+     "wait_seconds": 30,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-30/proton-player.webp"
+     "shot": "data/shots/2026-12-31/proton-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T06:56:02+01:00",
-     "url": "https://sport.tvp.pl/97280639/pawel-wasek-po-zajeciu-24-miejsca-w-oberstdorfie-mozna-bylo-wyciagnac-wiecej-z-tego-konkursu-wideo",
-     "played_seconds": 60.4,
-     "wait_seconds": 45,
+     "tested_at": "2026-12-31T06:55:42+01:00",
+     "url": "https://sport.tvp.pl/97299081/kamil-kalinowski-to-zwiastuje-mistrza-polski-dla-torunia-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/proton-tvpsport.webp"
+     "shot": "data/shots/2026-12-31/proton-tvpsport.webp"
     }
    },
    "checks": {
@@ -126,18 +126,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T07:04:25+01:00",
+     "tested_at": "2026-12-31T06:58:46+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/proton-wppilot.webp"
+     "shot": "data/shots/2026-12-31/proton-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T07:04:40+01:00",
+     "tested_at": "2026-12-31T06:59:01+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/proton-polsat.webp"
+     "shot": "data/shots/2026-12-31/proton-polsat.webp"
     }
    },
    "exit": {
@@ -146,7 +146,7 @@
     "country": "PL",
     "org": "AS208172 Proton AG"
    },
-   "speed_mbps": 58.2
+   "speed_mbps": 60.9
   },
   {
    "id": "protonfree",
@@ -158,38 +158,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T07:05:42+01:00",
+     "tested_at": "2026-12-31T07:00:01+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
      "played_seconds": 60.5,
-     "wait_seconds": 115,
+     "wait_seconds": 15,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-30/protonfree-tvpvod.webp"
+     "shot": "data/shots/2026-12-31/protonfree-tvpvod.webp"
     },
     "player": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T07:09:08+01:00",
+     "tested_at": "2026-12-31T07:02:27+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
      "played_seconds": 60.4,
-     "wait_seconds": 25,
+     "wait_seconds": 30,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-30/protonfree-player.webp"
+     "shot": "data/shots/2026-12-31/protonfree-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T07:11:02+01:00",
-     "url": "https://sport.tvp.pl/97280227/maciej-maciusiak-ocenil-6-miejsce-kacpra-tomasiaka-bardzo-solidny-wystep-ale-jest-niedosyt-wideo",
-     "played_seconds": 60.4,
+     "tested_at": "2026-12-31T07:04:25+01:00",
+     "url": "https://sport.tvp.pl/97299057/andrij-denyskin-mamy-bramkarza-ktory-kazdego-dnia-udowadnia-ze-jest-kotem-wideo",
+     "played_seconds": 60.5,
      "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/protonfree-tvpsport.webp"
+     "shot": "data/shots/2026-12-31/protonfree-tvpsport.webp"
     }
    },
    "checks": {
@@ -197,18 +198,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T07:18:27+01:00",
+     "tested_at": "2026-12-31T07:11:59+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/protonfree-wppilot.webp"
+     "shot": "data/shots/2026-12-31/protonfree-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T07:18:42+01:00",
+     "tested_at": "2026-12-31T07:12:13+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/protonfree-polsat.webp"
+     "shot": "data/shots/2026-12-31/protonfree-polsat.webp"
     }
    },
    "exit": {
@@ -217,7 +218,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 60.1
+   "speed_mbps": 66.9
   },
   {
    "id": "surf",
@@ -229,39 +230,38 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T07:19:44+01:00",
+     "tested_at": "2026-12-31T07:13:14+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
-     "played_seconds": 60.6,
-     "wait_seconds": 191,
+     "played_seconds": 60.5,
+     "wait_seconds": 85,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/surf-tvpvod.webp"
+     "shot": "data/shots/2026-12-31/surf-tvpvod.webp"
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-30T07:29:53+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-31T07:16:08+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.6,
-     "wait_seconds": 40,
-     "resolution": "640x360",
+     "played_seconds": 60.4,
+     "wait_seconds": 30,
+     "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-30/surf-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-31/surf-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T07:31:47+01:00",
-     "url": "https://sport.tvp.pl/97280227/maciej-maciusiak-ocenil-6-miejsce-kacpra-tomasiaka-bardzo-solidny-wystep-ale-jest-niedosyt-wideo",
+     "tested_at": "2026-12-31T07:18:09+01:00",
+     "url": "https://sport.tvp.pl/97299057/andrij-denyskin-mamy-bramkarza-ktory-kazdego-dnia-udowadnia-ze-jest-kotem-wideo",
      "played_seconds": 60.5,
-     "wait_seconds": 60,
+     "wait_seconds": 50,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/surf-tvpsport.webp"
+     "shot": "data/shots/2026-12-31/surf-tvpsport.webp"
     }
    },
    "checks": {
@@ -269,27 +269,27 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T07:34:05+01:00",
+     "tested_at": "2026-12-31T07:21:54+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/surf-wppilot.webp"
+     "shot": "data/shots/2026-12-31/surf-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T07:34:20+01:00",
+     "tested_at": "2026-12-31T07:22:09+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/surf-polsat.webp"
+     "shot": "data/shots/2026-12-31/surf-polsat.webp"
     }
    },
    "exit": {
-    "ip": "45.134.212.x",
+    "ip": "45.128.38.x",
     "city": "Warsaw",
     "country": "PL",
-    "org": "AS212238 Datacamp Limited"
+    "org": "AS9009 M247 Europe SRL"
    },
-   "speed_mbps": 54.2
+   "speed_mbps": 64.4
   },
   {
    "id": "expr",
@@ -301,30 +301,29 @@
     "tvpvod": {
      "status": "none",
      "reason": "Błąd bota: Error",
-     "tested_at": "2026-12-30T07:35:33+01:00",
+     "tested_at": "2026-12-31T07:23:48+01:00",
      "kind": "bot",
      "attempts": 2
     },
     "player": {
-     "status": "unstable",
-     "reason": "Pierwsza próba nieudana (Film nie ruszył w ciągu 330 s), druga udana",
-     "tested_at": "2026-12-30T07:42:11+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-31T07:24:18+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "played_seconds": 60.5,
-     "wait_seconds": 30,
+     "played_seconds": 60.4,
+     "wait_seconds": 35,
      "resolution": "960x540",
      "drm": true,
      "kind": null,
-     "shot": "data/shots/2026-12-30/expr-player.webp",
-     "attempts": 2
+     "shot": "data/shots/2026-12-31/expr-player.webp"
     },
     "tvpsport": {
      "status": "blocked",
      "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-30T08:07:15+01:00",
-     "url": "https://sport.tvp.pl/97262716/tribeca-loyal-zwyciezca-regat-sydney-hobart-polacy-wciaz-walcza-wideo",
+     "tested_at": "2026-12-31T07:51:09+01:00",
+     "url": "https://sport.tvp.pl/97280227/maciej-maciusiak-ocenil-6-miejsce-kacpra-tomasiaka-bardzo-solidny-wystep-ale-jest-niedosyt-wideo",
      "kind": "timeout",
-     "shot": "data/shots/2026-12-30/expr-tvpsport.webp",
+     "shot": "data/shots/2026-12-31/expr-tvpsport.webp",
      "attempts": 2
     }
    },
@@ -333,18 +332,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T08:26:56+01:00",
+     "tested_at": "2026-12-31T08:11:00+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/expr-wppilot.webp"
+     "shot": "data/shots/2026-12-31/expr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T08:27:11+01:00",
+     "tested_at": "2026-12-31T08:11:14+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/expr-polsat.webp"
+     "shot": "data/shots/2026-12-31/expr-polsat.webp"
     }
    },
    "exit": {
@@ -353,7 +352,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 68.9
+   "speed_mbps": 75.4
   },
   {
    "id": "cybr",
@@ -365,35 +364,39 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T08:28:13+01:00",
+     "tested_at": "2026-12-31T08:12:14+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
+     "kind": null,
+     "reloaded": true,
      "played_seconds": 60.5,
-     "wait_seconds": 71,
+     "wait_seconds": 40,
      "resolution": "1920x1080",
      "drm": false,
-     "kind": null,
-     "shot": "data/shots/2026-12-30/cybr-tvpvod.webp"
+     "shot": "data/shots/2026-12-31/cybr-tvpvod.webp"
     },
     "player": {
-     "status": "blocked",
-     "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-30T08:36:22+01:00",
+     "status": "ok",
+     "reason": null,
+     "tested_at": "2026-12-31T08:16:15+01:00",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "kind": "timeout",
-     "shot": "data/shots/2026-12-30/cybr-player.webp",
-     "attempts": 2
+     "played_seconds": 60.6,
+     "wait_seconds": 51,
+     "resolution": "640x360",
+     "drm": true,
+     "kind": null,
+     "shot": "data/shots/2026-12-31/cybr-player.webp"
     },
     "tvpsport": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T08:42:09+01:00",
-     "url": "https://sport.tvp.pl/97280227/maciej-maciusiak-ocenil-6-miejsce-kacpra-tomasiaka-bardzo-solidny-wystep-ale-jest-niedosyt-wideo",
-     "played_seconds": 60.4,
-     "wait_seconds": 15,
+     "tested_at": "2026-12-31T08:18:18+01:00",
+     "url": "https://sport.tvp.pl/97299081/kamil-kalinowski-to-zwiastuje-mistrza-polski-dla-torunia-wideo",
+     "played_seconds": 60.5,
+     "wait_seconds": 5,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/cybr-tvpsport.webp"
+     "shot": "data/shots/2026-12-31/cybr-tvpsport.webp"
     }
    },
    "checks": {
@@ -401,18 +404,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T08:45:44+01:00",
+     "tested_at": "2026-12-31T08:21:43+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/cybr-wppilot.webp"
+     "shot": "data/shots/2026-12-31/cybr-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T08:45:59+01:00",
+     "tested_at": "2026-12-31T08:21:58+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/cybr-polsat.webp"
+     "shot": "data/shots/2026-12-31/cybr-polsat.webp"
     }
    },
    "exit": {
@@ -421,7 +424,7 @@
     "country": "PL",
     "org": "AS212238 Datacamp Limited"
    },
-   "speed_mbps": 64.4
+   "speed_mbps": 77.1
   },
   {
    "id": "pia",
@@ -433,31 +436,31 @@
     "tvpvod": {
      "status": "ok",
      "reason": null,
-     "tested_at": "2026-12-30T08:46:38+01:00",
+     "tested_at": "2026-12-31T08:22:35+01:00",
      "url": "https://vod.tvp.pl/programy,88/jeden-z-dziesieciu-odcinki,274174/odcinek-3660,S01E3660,3586618",
      "played_seconds": 60.5,
-     "wait_seconds": 171,
+     "wait_seconds": 175,
      "resolution": "1920x1080",
      "drm": false,
      "kind": null,
-     "shot": "data/shots/2026-12-30/pia-tvpvod.webp"
+     "shot": "data/shots/2026-12-31/pia-tvpvod.webp"
     },
     "player": {
      "status": "blocked",
      "reason": "Serwis pokazał tylko przycisk logowania, bez przycisku odtwarzania",
-     "tested_at": "2026-12-30T08:51:55+01:00",
+     "tested_at": "2026-12-31T08:27:56+01:00",
      "kind": "login_wall",
      "url": "https://player.pl/programy-online/fakty-odcinki,516",
-     "shot": "data/shots/2026-12-30/pia-player.webp",
+     "shot": "data/shots/2026-12-31/pia-player.webp",
      "attempts": 2
     },
     "tvpsport": {
      "status": "blocked",
      "reason": "Film nie ruszył w ciągu 330 s",
-     "tested_at": "2026-12-30T09:18:05+01:00",
-     "url": "https://sport.tvp.pl/97262716/tribeca-loyal-zwyciezca-regat-sydney-hobart-polacy-wciaz-walcza-wideo",
+     "tested_at": "2026-12-31T08:53:40+01:00",
+     "url": "https://sport.tvp.pl/97280227/maciej-maciusiak-ocenil-6-miejsce-kacpra-tomasiaka-bardzo-solidny-wystep-ale-jest-niedosyt-wideo",
      "kind": "timeout",
-     "shot": "data/shots/2026-12-30/pia-tvpsport.webp",
+     "shot": "data/shots/2026-12-31/pia-tvpsport.webp",
      "attempts": 2
     }
    },
@@ -466,18 +469,18 @@
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T09:38:34+01:00",
+     "tested_at": "2026-12-31T09:14:34+01:00",
      "country": "PL",
-     "shot": "data/shots/2026-12-30/pia-wppilot.webp"
+     "shot": "data/shots/2026-12-31/pia-wppilot.webp"
     },
     "polsat": {
      "status": "ok",
      "reason": null,
      "kind": null,
-     "tested_at": "2026-12-30T09:38:49+01:00",
+     "tested_at": "2026-12-31T09:14:48+01:00",
      "country": "PL",
      "vpn_flag": false,
-     "shot": "data/shots/2026-12-30/pia-polsat.webp"
+     "shot": "data/shots/2026-12-31/pia-polsat.webp"
     }
    },
    "exit": {
@@ -486,7 +489,7 @@
     "country": "PL",
     "org": "AS206092 F.N.S. HOLDINGS LIMITED"
    },
-   "speed_mbps": 54.1
+   "speed_mbps": 62.9
   }
  ],
  "services": [
@@ -521,5 +524,5 @@
    "name": "Polsat Box Go"
   }
  ],
- "finished_at": "2026-12-30T09:39:11+01:00"
+ "finished_at": "2026-12-31T09:15:09+01:00"
 }
